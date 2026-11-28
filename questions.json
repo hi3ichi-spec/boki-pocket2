@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "0.2.0",
+  "datasetVersion": "0.3.0",
   "questions": [
     {
       "id": "CPA1-C04-E03-R01",
@@ -61,7 +61,9 @@
       },
       "explanation": "時価比率240:560＝3:7。建物700×3/10＝210、土地700×7/10＝490。新築のために解体する建物を購入した場合とは区別する。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C04-E03-R02",
@@ -118,7 +120,9 @@
       },
       "explanation": "既存建物は利用目的ではないため、購入対価全額を土地の取得原価とする。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C04-E03-R03",
@@ -175,7 +179,9 @@
       },
       "explanation": "土地を目的の用途で使うために必要な解体・整地費は土地の取得原価。40＋20＝60。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C04-E22-R01",
@@ -217,7 +223,9 @@
       },
       "explanation": "残存耐用年数＝10－4＝6年。資本的支出＝200×2/(6＋2)＝50。残り150は修繕費。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C06-E01-R01",
@@ -265,7 +273,9 @@
       },
       "explanation": "引当金は将来の支出というだけで無条件に計上するのではない。当期以前の事象に起因し、発生可能性と合理的見積可能性を満たすかが鍵。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C07-E01-R01",
@@ -321,7 +331,9 @@
       },
       "explanation": "売上原価100＋620－150＝570。売上総利益900－570＝330。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C08-E02-R01",
@@ -363,7 +375,9 @@
       },
       "explanation": "先入先出法では期末在庫は新しい層から構成される。実地数量不足2個は古い層から減るとみなす本教材の扱いで、2×10＝20。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C08-E06-R01",
@@ -426,7 +440,9 @@
       },
       "explanation": "売価合計＝100＋620＋260＋40－10－30＋20＝1,000、原価合計＝80＋620＝700。原価率70％。期末実地原価100×70％＝70。正味売却価額66なので評価損4。期末帳簿売価＝1,000－850＝150であり、減耗の検討にもつながる。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C10-E07-R02",
@@ -489,7 +505,9 @@
       },
       "explanation": "取得時は500を有価証券に計上し、支払った現金預金を減額する。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C10-E07-R03",
@@ -552,7 +570,9 @@
       },
       "explanation": "前期末時価560−取得原価500＝評価益60。前期末の帳簿価額は560。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C10-E07-R04",
@@ -615,7 +635,9 @@
       },
       "explanation": "洗替方式は前期末の評価仕訳を逆仕訳する。帳簿価額は取得原価500に戻り、評価損益は借方60。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C10-E07-R05",
@@ -674,7 +696,9 @@
       },
       "explanation": "当期中に売買・その他の取引がないため仕訳はない。期首再振替や期末評価とは区別する。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C10-E07-R06",
@@ -737,7 +761,9 @@
       },
       "explanation": "洗替後の帳簿価額500から時価590への評価差額90を計上。当期の評価損益は90−60＝30（貸方）。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C10-E07-R07",
@@ -796,7 +822,9 @@
       },
       "explanation": "切放方式では前期末時価560を引き継ぐ。洗替方式のように取得原価500には戻さない。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C10-E07-R01",
@@ -859,7 +887,9 @@
       },
       "explanation": "切放方式は前期末評価後の帳簿価額560を引き継ぐ。590－560＝30の評価益。当期首に戻す洗替方式とは区別。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C10-E07-R08",
@@ -955,7 +985,9 @@
       },
       "explanation": "洗替方式：当期首に60の評価益を取り消すので整理前は500・評価損益−60。整理時に90の益を計上して590・評価損益30となる。切放方式：整理前は560・評価損益0、整理時に30を計上して590・評価損益30となる。両方式の最終的なBSと当期PLは同じ。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C10-E09-R01",
@@ -999,7 +1031,9 @@
       },
       "explanation": "差額60を残存5年間にわたり均等配分＝12。利払によるクーポン利息とは別に有価証券利息を増加させ、債券の帳簿価額を引き上げる。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C10-E12-R01",
@@ -1049,7 +1083,9 @@
       },
       "explanation": "部分純資産直入法は評価差益を純資産、評価差損を当期損益に計上する。全部純資産直入法とは異なる。税効果は設問で除外。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C11-E10-R01",
@@ -1102,7 +1138,9 @@
       },
       "explanation": "必要残高800×5％＝40。既存貸方10を控除して繰入30。貸倒引当金40を新規に積むわけではない。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C11-E15-R01",
@@ -1144,7 +1182,9 @@
       },
       "explanation": "800－200＝600を回収不能リスク対象とし、600×40％＝240。担保は取得時の評価額でなく期末に見込まれる回収額を使用。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C13-E01-R01",
@@ -1192,7 +1232,9 @@
       },
       "explanation": "720÷800＝90％、3÷4＝75％。教材記載の旧判断基準のいずれも充足。2024年公表の新リース基準との適用時期・試験対象は別途照合が必要。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C15-E02-R01",
@@ -1252,7 +1294,9 @@
       },
       "explanation": "帳簿価額900－200＝700、割引前将来CF＝100×4＋20＝420。420＜700につき認識。回収可能価額=max(使用価値420,正味売却価額390)＝420、損失700－420＝280。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C16-E03-R01",
@@ -1310,7 +1354,9 @@
       },
       "explanation": "期末DTA＝100×30％＝30、前期末DTA＝80×30％＝24。増加6を法人税等調整額の貸方に計上する。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "CPA1-C16-E08-R01",
@@ -1369,7 +1415,9 @@
       },
       "explanation": "評価差益600－500＝100。税効果による繰延税金負債30、税効果控除後の評価差額金70。貸借100で一致する。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "ORIG-001",
@@ -1413,7 +1461,9 @@
       },
       "explanation": "機械を使用可能な状態にするための据付・試運転費用は取得原価に含める。400＋60＋20＝480。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "ORIG-002",
@@ -1452,7 +1502,9 @@
       },
       "explanation": "減損の兆候があるだけでは損失を認識しない。割引前将来CF650が帳簿価額600以上であり、認識判定で止まる。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "ORIG-003",
@@ -1485,7 +1537,9 @@
       },
       "explanation": "4月～9月の6か月相当額240×6/12＝120を前払費用とする。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "ORIG-004",
@@ -1532,7 +1586,9 @@
       },
       "explanation": "Aは350－300＝＋50、Bは170－200＝△30。全部純資産直入法では損益処理せず、原則として純資産に反映する。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
     },
     {
       "id": "ORIG-005",
@@ -1579,7 +1635,1860 @@
       },
       "explanation": "必要引当額500×4％＝20、繰入20－10＝10。備品の未償却残高400－100＝300を残存3年で配分、当期償却100。",
       "created": "2026-11-28",
-      "updated": "2026-11-28"
+      "updated": "2026-11-28",
+      "archived": true,
+      "archiveReason": "旧教科書例題または独自問題。学習データ保護のため保持"
+    },
+    {
+      "id": "CPA-WB1-2-1-S01",
+      "version": 1,
+      "title": "問題2-1｜空欄1",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則①",
+      "tags": [
+        "空欄1"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 12,
+        "pdfPage": 26,
+        "bookPages": "12–13",
+        "pdfPages": "26–27",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-1",
+        "sourceTopic": "一般原則①",
+        "covered": "空欄1",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-1-S02",
+          "CPA-WB1-2-1-S03",
+          "CPA-WB1-2-1-S04",
+          "CPA-WB1-2-1-S05",
+          "CPA-WB1-2-1-S06",
+          "CPA-WB1-2-1-S07",
+          "CPA-WB1-2-1-S08",
+          "CPA-WB1-2-1-S09",
+          "CPA-WB1-2-1-S10"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+      "sourceSubquestion": "空欄1",
+      "groupOrder": 1,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "財政状態と並んで、真実な報告が要求される企業の状態は？",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "経営成績"
+        }
+      },
+      "explanation": "教材の空欄1は「経営成績」。企業会計原則の一般原則と他の原則を区別する。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-1-S02",
+      "version": 1,
+      "title": "問題2-1｜空欄2",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則①",
+      "tags": [
+        "空欄2"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 12,
+        "pdfPage": 26,
+        "bookPages": "12–13",
+        "pdfPages": "26–27",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-1",
+        "sourceTopic": "一般原則①",
+        "covered": "空欄2",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-1-S01",
+          "CPA-WB1-2-1-S03",
+          "CPA-WB1-2-1-S04",
+          "CPA-WB1-2-1-S05",
+          "CPA-WB1-2-1-S06",
+          "CPA-WB1-2-1-S07",
+          "CPA-WB1-2-1-S08",
+          "CPA-WB1-2-1-S09",
+          "CPA-WB1-2-1-S10"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+      "sourceSubquestion": "空欄2",
+      "groupOrder": 2,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "すべての取引を正確に帳簿に記録する原則の名称は？",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "正規の簿記"
+        }
+      },
+      "explanation": "教材の空欄2は「正規の簿記」。企業会計原則の一般原則と他の原則を区別する。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-1-S03",
+      "version": 1,
+      "title": "問題2-1｜空欄3",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則①",
+      "tags": [
+        "空欄3"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 12,
+        "pdfPage": 26,
+        "bookPages": "12–13",
+        "pdfPages": "26–27",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-1",
+        "sourceTopic": "一般原則①",
+        "covered": "空欄3",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-1-S01",
+          "CPA-WB1-2-1-S02",
+          "CPA-WB1-2-1-S04",
+          "CPA-WB1-2-1-S05",
+          "CPA-WB1-2-1-S06",
+          "CPA-WB1-2-1-S07",
+          "CPA-WB1-2-1-S08",
+          "CPA-WB1-2-1-S09",
+          "CPA-WB1-2-1-S10"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+      "sourceSubquestion": "空欄3",
+      "groupOrder": 3,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "資本取引から生じた剰余金を何と呼ぶ？",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "資本剰余金"
+        }
+      },
+      "explanation": "教材の空欄3は「資本剰余金」。企業会計原則の一般原則と他の原則を区別する。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-1-S04",
+      "version": 1,
+      "title": "問題2-1｜空欄4",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則①",
+      "tags": [
+        "空欄4"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 12,
+        "pdfPage": 26,
+        "bookPages": "12–13",
+        "pdfPages": "26–27",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-1",
+        "sourceTopic": "一般原則①",
+        "covered": "空欄4",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-1-S01",
+          "CPA-WB1-2-1-S02",
+          "CPA-WB1-2-1-S03",
+          "CPA-WB1-2-1-S05",
+          "CPA-WB1-2-1-S06",
+          "CPA-WB1-2-1-S07",
+          "CPA-WB1-2-1-S08",
+          "CPA-WB1-2-1-S09",
+          "CPA-WB1-2-1-S10"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+      "sourceSubquestion": "空欄4",
+      "groupOrder": 4,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "損益取引などから生じた剰余金を何と呼ぶ？",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "利益剰余金"
+        }
+      },
+      "explanation": "教材の空欄4は「利益剰余金」。企業会計原則の一般原則と他の原則を区別する。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-1-S05",
+      "version": 1,
+      "title": "問題2-1｜空欄5",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則①",
+      "tags": [
+        "空欄5"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 12,
+        "pdfPage": 26,
+        "bookPages": "12–13",
+        "pdfPages": "26–27",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-1",
+        "sourceTopic": "一般原則①",
+        "covered": "空欄5",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-1-S01",
+          "CPA-WB1-2-1-S02",
+          "CPA-WB1-2-1-S03",
+          "CPA-WB1-2-1-S04",
+          "CPA-WB1-2-1-S06",
+          "CPA-WB1-2-1-S07",
+          "CPA-WB1-2-1-S08",
+          "CPA-WB1-2-1-S09",
+          "CPA-WB1-2-1-S10"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+      "sourceSubquestion": "空欄5",
+      "groupOrder": 5,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "財務諸表は利害関係者が誤解しないよう何性を満たすか？（「性」を除く）",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "明瞭"
+        }
+      },
+      "explanation": "教材の空欄5は「明瞭」。企業会計原則の一般原則と他の原則を区別する。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-1-S06",
+      "version": 1,
+      "title": "問題2-1｜空欄6",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則①",
+      "tags": [
+        "空欄6"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 12,
+        "pdfPage": 26,
+        "bookPages": "12–13",
+        "pdfPages": "26–27",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-1",
+        "sourceTopic": "一般原則①",
+        "covered": "空欄6",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-1-S01",
+          "CPA-WB1-2-1-S02",
+          "CPA-WB1-2-1-S03",
+          "CPA-WB1-2-1-S04",
+          "CPA-WB1-2-1-S05",
+          "CPA-WB1-2-1-S07",
+          "CPA-WB1-2-1-S08",
+          "CPA-WB1-2-1-S09",
+          "CPA-WB1-2-1-S10"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+      "sourceSubquestion": "空欄6",
+      "groupOrder": 6,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "会計処理を毎期同じ原則・手続で適用する何性か？（「性」を除く）",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "継続"
+        }
+      },
+      "explanation": "教材の空欄6は「継続」。企業会計原則の一般原則と他の原則を区別する。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-1-S07",
+      "version": 1,
+      "title": "問題2-1｜空欄7",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則①",
+      "tags": [
+        "空欄7"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 12,
+        "pdfPage": 26,
+        "bookPages": "12–13",
+        "pdfPages": "26–27",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-1",
+        "sourceTopic": "一般原則①",
+        "covered": "空欄7",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-1-S01",
+          "CPA-WB1-2-1-S02",
+          "CPA-WB1-2-1-S03",
+          "CPA-WB1-2-1-S04",
+          "CPA-WB1-2-1-S05",
+          "CPA-WB1-2-1-S06",
+          "CPA-WB1-2-1-S08",
+          "CPA-WB1-2-1-S09",
+          "CPA-WB1-2-1-S10"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+      "sourceSubquestion": "空欄7",
+      "groupOrder": 7,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "正当な理由なくみだりに行ってはならない会計処理の行為は？",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "変更"
+        }
+      },
+      "explanation": "教材の空欄7は「変更」。企業会計原則の一般原則と他の原則を区別する。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-1-S08",
+      "version": 1,
+      "title": "問題2-1｜空欄8",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則①",
+      "tags": [
+        "空欄8"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 12,
+        "pdfPage": 26,
+        "bookPages": "12–13",
+        "pdfPages": "26–27",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-1",
+        "sourceTopic": "一般原則①",
+        "covered": "空欄8",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-1-S01",
+          "CPA-WB1-2-1-S02",
+          "CPA-WB1-2-1-S03",
+          "CPA-WB1-2-1-S04",
+          "CPA-WB1-2-1-S05",
+          "CPA-WB1-2-1-S06",
+          "CPA-WB1-2-1-S07",
+          "CPA-WB1-2-1-S09",
+          "CPA-WB1-2-1-S10"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+      "sourceSubquestion": "空欄8",
+      "groupOrder": 8,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "不利な影響に備える会計処理に関わる原則は？",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "保守主義"
+        }
+      },
+      "explanation": "教材の空欄8は「保守主義」。企業会計原則の一般原則と他の原則を区別する。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-1-S09",
+      "version": 1,
+      "title": "問題2-1｜空欄9",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則①",
+      "tags": [
+        "空欄9"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 12,
+        "pdfPage": 26,
+        "bookPages": "12–13",
+        "pdfPages": "26–27",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-1",
+        "sourceTopic": "一般原則①",
+        "covered": "空欄9",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-1-S01",
+          "CPA-WB1-2-1-S02",
+          "CPA-WB1-2-1-S03",
+          "CPA-WB1-2-1-S04",
+          "CPA-WB1-2-1-S05",
+          "CPA-WB1-2-1-S06",
+          "CPA-WB1-2-1-S07",
+          "CPA-WB1-2-1-S08",
+          "CPA-WB1-2-1-S10"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+      "sourceSubquestion": "空欄9",
+      "groupOrder": 9,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "保守主義の原則が求める「適当に何な処理」か？",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "健全"
+        }
+      },
+      "explanation": "教材の空欄9は「健全」。企業会計原則の一般原則と他の原則を区別する。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-1-S10",
+      "version": 1,
+      "title": "問題2-1｜空欄10",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則①",
+      "tags": [
+        "空欄10"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 12,
+        "pdfPage": 26,
+        "bookPages": "12–13",
+        "pdfPages": "26–27",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-1",
+        "sourceTopic": "一般原則①",
+        "covered": "空欄10",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-1-S01",
+          "CPA-WB1-2-1-S02",
+          "CPA-WB1-2-1-S03",
+          "CPA-WB1-2-1-S04",
+          "CPA-WB1-2-1-S05",
+          "CPA-WB1-2-1-S06",
+          "CPA-WB1-2-1-S07",
+          "CPA-WB1-2-1-S08",
+          "CPA-WB1-2-1-S09"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-1",
+      "sourceSubquestion": "空欄10",
+      "groupOrder": 10,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "提出目的ごとの財務諸表の内容は共通の会計記録に基づくという何性か？（「性」を除く）",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "単一"
+        }
+      },
+      "explanation": "教材の空欄10は「単一」。企業会計原則の一般原則と他の原則を区別する。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-2-S01",
+      "version": 1,
+      "title": "問題2-2｜判断⑴～⑺の⑴から1",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則②",
+      "tags": [
+        "判断⑴～⑺の⑴から1"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-2",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 14,
+        "pdfPage": 28,
+        "bookPages": "14–15",
+        "pdfPages": "28–29",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-2",
+        "sourceTopic": "一般原則②",
+        "covered": "判断⑴～⑺の第1設問",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-2-S02",
+          "CPA-WB1-2-2-S03",
+          "CPA-WB1-2-2-S04",
+          "CPA-WB1-2-2-S05",
+          "CPA-WB1-2-2-S06",
+          "CPA-WB1-2-2-S07"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-2",
+      "sourceSubquestion": "判断⑴～⑺：1",
+      "groupOrder": 1,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "真実性の原則における真実は、見積りや会計方針の選択余地を一切認めない絶対的真実である。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "相対的真実。見積りや判断が介入する。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-2-S02",
+      "version": 1,
+      "title": "問題2-2｜判断⑴～⑺の⑴から2",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則②",
+      "tags": [
+        "判断⑴～⑺の⑴から2"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-2",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 14,
+        "pdfPage": 28,
+        "bookPages": "14–15",
+        "pdfPages": "28–29",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-2",
+        "sourceTopic": "一般原則②",
+        "covered": "判断⑴～⑺の第2設問",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-2-S01",
+          "CPA-WB1-2-2-S03",
+          "CPA-WB1-2-2-S04",
+          "CPA-WB1-2-2-S05",
+          "CPA-WB1-2-2-S06",
+          "CPA-WB1-2-2-S07"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-2",
+      "sourceSubquestion": "判断⑴～⑺：2",
+      "groupOrder": 2,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "保守主義は認められるが、過度に慎重な処理で会計情報を歪めることまでは認められない。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "○"
+      },
+      "explanation": "過度の保守主義は真実な報告を歪める。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-2-S03",
+      "version": 1,
+      "title": "問題2-2｜判断⑴～⑺の⑴から3",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則②",
+      "tags": [
+        "判断⑴～⑺の⑴から3"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-2",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 14,
+        "pdfPage": 28,
+        "bookPages": "14–15",
+        "pdfPages": "28–29",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-2",
+        "sourceTopic": "一般原則②",
+        "covered": "判断⑴～⑺の第3設問",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-2-S01",
+          "CPA-WB1-2-2-S02",
+          "CPA-WB1-2-2-S04",
+          "CPA-WB1-2-2-S05",
+          "CPA-WB1-2-2-S06",
+          "CPA-WB1-2-2-S07"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-2",
+      "sourceSubquestion": "判断⑴～⑺：3",
+      "groupOrder": 3,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "費用を資本取引として処理しても期間損益が歪まないため、容認される。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "適正な期間損益の算定を歪める。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-2-S04",
+      "version": 1,
+      "title": "問題2-2｜判断⑴～⑺の⑴から4",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則②",
+      "tags": [
+        "判断⑴～⑺の⑴から4"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-2",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 14,
+        "pdfPage": 28,
+        "bookPages": "14–15",
+        "pdfPages": "28–29",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-2",
+        "sourceTopic": "一般原則②",
+        "covered": "判断⑴～⑺の第4設問",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-2-S01",
+          "CPA-WB1-2-2-S02",
+          "CPA-WB1-2-2-S03",
+          "CPA-WB1-2-2-S05",
+          "CPA-WB1-2-2-S06",
+          "CPA-WB1-2-2-S07"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-2",
+      "sourceSubquestion": "判断⑴～⑺：4",
+      "groupOrder": 4,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "公正妥当でない方法から公正妥当な方法へ変更する場合、継続性の原則上の正当な理由の有無が問題となる。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "不適切な会計処理からの是正は当然の変更である。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-2-S05",
+      "version": 1,
+      "title": "問題2-2｜判断⑴～⑺の⑴から5",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則②",
+      "tags": [
+        "判断⑴～⑺の⑴から5"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-2",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 14,
+        "pdfPage": 28,
+        "bookPages": "14–15",
+        "pdfPages": "28–29",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-2",
+        "sourceTopic": "一般原則②",
+        "covered": "判断⑴～⑺の第5設問",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-2-S01",
+          "CPA-WB1-2-2-S02",
+          "CPA-WB1-2-2-S03",
+          "CPA-WB1-2-2-S04",
+          "CPA-WB1-2-2-S06",
+          "CPA-WB1-2-2-S07"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-2",
+      "sourceSubquestion": "判断⑴～⑺：5",
+      "groupOrder": 5,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "決算日後の事象なら重要性にかかわらずすべて財務諸表に注記する必要がある。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "重要な後発事象のみ注記対象となる。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-2-S06",
+      "version": 1,
+      "title": "問題2-2｜判断⑴～⑺の⑴から6",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則②",
+      "tags": [
+        "判断⑴～⑺の⑴から6"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-2",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 14,
+        "pdfPage": 28,
+        "bookPages": "14–15",
+        "pdfPages": "28–29",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-2",
+        "sourceTopic": "一般原則②",
+        "covered": "判断⑴～⑺の第6設問",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-2-S01",
+          "CPA-WB1-2-2-S02",
+          "CPA-WB1-2-2-S03",
+          "CPA-WB1-2-2-S04",
+          "CPA-WB1-2-2-S05",
+          "CPA-WB1-2-2-S07"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-2",
+      "sourceSubquestion": "判断⑴～⑺：6",
+      "groupOrder": 6,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "同じ会計記録に基づくものであれば、提出目的に応じて財務諸表の形式を変えてよい。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "○"
+      },
+      "explanation": "形式が異なっても内容は信頼できる記録に基づく。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-2-2-S07",
+      "version": 1,
+      "title": "問題2-2｜判断⑴～⑺の⑴から7",
+      "subject": "商業簿記・会計学",
+      "topic": "一般原則②",
+      "tags": [
+        "判断⑴～⑺の⑴から7"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-2",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 14,
+        "pdfPage": 28,
+        "bookPages": "14–15",
+        "pdfPages": "28–29",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-2",
+        "sourceTopic": "一般原則②",
+        "covered": "判断⑴～⑺の第7設問",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-2-S01",
+          "CPA-WB1-2-2-S02",
+          "CPA-WB1-2-2-S03",
+          "CPA-WB1-2-2-S04",
+          "CPA-WB1-2-2-S05",
+          "CPA-WB1-2-2-S06"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-2",
+      "sourceSubquestion": "判断⑴～⑺：7",
+      "groupOrder": 7,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "重要性が乏しい項目について、簡便な会計処理が合理的に許容される場合がある。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "○"
+      },
+      "explanation": "重要性の原則による簡便処理が許される。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-3-1-S01",
+      "version": 1,
+      "title": "問題3-1｜現金実査の訂正",
+      "subject": "商業簿記・会計学",
+      "topic": "現金過不足",
+      "tags": [
+        "現金実査の訂正"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-3-1",
+        "chapter": "第3章 現金預金",
+        "bookPage": 24,
+        "pdfPage": 38,
+        "bookPages": "24–25",
+        "pdfPages": "38–39",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題3-1",
+        "sourceTopic": "現金過不足",
+        "covered": "実査・訂正と振替",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-3-1-S02",
+          "CPA-WB1-3-1-S03"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-3-1",
+      "sourceSubquestion": "現金実査の訂正",
+      "groupOrder": 1,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "決算整理前：現金843、受取手形600。実査資料：通貨500、小切手300（うち先日付30）、未記帳の配当金領収証15、期日到来済み利札20、未記帳営業費領収書8。先日付小切手は現金計上済み。期日到来済み利札は記帳済み。現金実査額と、先日付小切手の振替額・営業費未記帳額を求める。（元資料の金額を100分の1にした演習単位）",
+      "form": {
+        "cells": [
+          {
+            "key": "c1",
+            "label": "現金実査額"
+          },
+          {
+            "key": "c2",
+            "label": "先日付小切手から受取手形への振替額"
+          },
+          {
+            "key": "c3",
+            "label": "未記帳の営業費"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c1": 805,
+          "c2": 30,
+          "c3": 8
+        }
+      },
+      "explanation": "実査額=500+(300-30)+15+20=805。期日未到来の小切手30は現金から受取手形へ振替。営業費の未記帳分8は現金を減少させる。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-3-1-S02",
+      "version": 1,
+      "title": "問題3-1｜現金過不足の原因調査",
+      "subject": "商業簿記・会計学",
+      "topic": "現金過不足",
+      "tags": [
+        "現金過不足の原因調査"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-3-1",
+        "chapter": "第3章 現金預金",
+        "bookPage": 24,
+        "pdfPage": 38,
+        "bookPages": "24–25",
+        "pdfPages": "38–39",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題3-1",
+        "sourceTopic": "現金過不足",
+        "covered": "原因調査と正味雑損",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-3-1-S01",
+          "CPA-WB1-3-1-S03"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-3-1",
+      "sourceSubquestion": "現金過不足の原因調査",
+      "groupOrder": 2,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "決算整理前の現金過不足20（借方残高）。調査により支払利息35の記帳漏れと、受取配当金8の記帳漏れが判明した。原因調査後の雑益（または雑損）の正味額と、実査による現金雑損15との相殺後の雑損額を求める。（演習単位）",
+      "form": {
+        "cells": [
+          {
+            "key": "c1",
+            "label": "現金過不足の原因不明分（雑益は正・雑損は負）"
+          },
+          {
+            "key": "c2",
+            "label": "最終的な雑損額"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c1": 7,
+          "c2": 8
+        }
+      },
+      "explanation": "現金過不足の借方20を消去するため、借方に支払利息35、貸方に受取配当金8と現金過不足20、差額雑益7。現金実査時の雑損15と相殺して雑損8。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-3-1-S03",
+      "version": 1,
+      "title": "問題3-1｜決算整理後残高試算表",
+      "subject": "商業簿記・会計学",
+      "topic": "現金過不足",
+      "tags": [
+        "決算整理後残高試算表"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-3-1",
+        "chapter": "第3章 現金預金",
+        "bookPage": 24,
+        "pdfPage": 38,
+        "bookPages": "24–25",
+        "pdfPages": "38–39",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題3-1",
+        "sourceTopic": "現金過不足",
+        "covered": "決算整理後T/B全7科目",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-3-1-S01",
+          "CPA-WB1-3-1-S02"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-3-1",
+      "sourceSubquestion": "決算整理後残高試算表",
+      "groupOrder": 3,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "上記訂正を踏まえて、決算整理後残高試算表の各勘定残高を記入。期首残高：現金843、受取手形600、受取配当金18、有価証券利息20、営業費56、支払利息30、現金過不足（借方）20。小切手300（うち先日付30）、未記帳配当金15、未記帳営業費8、支払利息漏れ35、受取配当金漏れ8。期日到来利札20は記帳済み。（演習単位）",
+      "form": {
+        "cells": [
+          {
+            "key": "c1",
+            "label": "現金"
+          },
+          {
+            "key": "c2",
+            "label": "受取手形"
+          },
+          {
+            "key": "c3",
+            "label": "受取配当金"
+          },
+          {
+            "key": "c4",
+            "label": "有価証券利息"
+          },
+          {
+            "key": "c5",
+            "label": "営業費"
+          },
+          {
+            "key": "c6",
+            "label": "支払利息"
+          },
+          {
+            "key": "c7",
+            "label": "雑損"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c1": 805,
+          "c2": 630,
+          "c3": 41,
+          "c4": 20,
+          "c5": 64,
+          "c6": 65,
+          "c7": 8
+        }
+      },
+      "explanation": "現金805、受取手形600+30=630、配当18+15+8=41、利息20、営業費56+8=64、支払利息30+35=65、雑損15-7=8。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-4-1-S01",
+      "version": 1,
+      "title": "問題4-1｜建設仮勘定の分類",
+      "subject": "商業簿記・会計学",
+      "topic": "建設仮勘定・圧縮記帳",
+      "tags": [
+        "建設仮勘定の分類"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-4-1",
+        "chapter": "第4章 有形固定資産",
+        "bookPage": 30,
+        "pdfPage": 44,
+        "bookPages": "30–31",
+        "pdfPages": "44–45",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題4-1",
+        "sourceTopic": "建設仮勘定・圧縮記帳",
+        "covered": "建設仮勘定全5項目の配分",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-4-1-S02",
+          "CPA-WB1-4-1-S03",
+          "CPA-WB1-4-1-S04"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-4-1",
+      "sourceSubquestion": "建設仮勘定の分類",
+      "groupOrder": 1,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "建設仮勘定740の内訳：土地購入364・登記36、建物工事250・登記10、舗装80。2月4日完成、翌日使用開始。土地、建物、構築物に振り替える額を計算する。（元資料の金額を100分の1にした演習単位）",
+      "form": {
+        "cells": [
+          {
+            "key": "c1",
+            "label": "土地へ"
+          },
+          {
+            "key": "c2",
+            "label": "建物へ"
+          },
+          {
+            "key": "c3",
+            "label": "構築物へ"
+          },
+          {
+            "key": "c4",
+            "label": "建設仮勘定の振替後残高"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c1": 400,
+          "c2": 260,
+          "c3": 80,
+          "c4": 0
+        }
+      },
+      "explanation": "土地364+36=400。建物250+10=260。舗装80は構築物。合計740。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-4-1-S02",
+      "version": 1,
+      "title": "問題4-1｜補助金と圧縮記帳",
+      "subject": "商業簿記・会計学",
+      "topic": "建設仮勘定・圧縮記帳",
+      "tags": [
+        "補助金と圧縮記帳"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-4-1",
+        "chapter": "第4章 有形固定資産",
+        "bookPage": 30,
+        "pdfPage": 44,
+        "bookPages": "30–31",
+        "pdfPages": "44–45",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題4-1",
+        "sourceTopic": "建設仮勘定・圧縮記帳",
+        "covered": "国庫補助金及び直接減額方式",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-4-1-S01",
+          "CPA-WB1-4-1-S03",
+          "CPA-WB1-4-1-S04"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-4-1",
+      "sourceSubquestion": "補助金と圧縮記帳",
+      "groupOrder": 2,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "建物に対する国庫補助金80は「仮受金」に計上済み。直接減額方式を採用。計上する受贈益、圧縮損、圧縮後の建物新規取得分を求める。（演習単位）",
+      "form": {
+        "cells": [
+          {
+            "key": "c1",
+            "label": "国庫補助金受贈益"
+          },
+          {
+            "key": "c2",
+            "label": "固定資産圧縮損"
+          },
+          {
+            "key": "c3",
+            "label": "圧縮後建物増加額"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c1": 80,
+          "c2": 80,
+          "c3": 180
+        }
+      },
+      "explanation": "仮受金80を国庫補助金受贈益に振替。同額の圧縮損80を計上し建物260-80=180とする。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-4-1-S03",
+      "version": 1,
+      "title": "問題4-1｜減価償却・決算整理後T/B",
+      "subject": "商業簿記・会計学",
+      "topic": "建設仮勘定・圧縮記帳",
+      "tags": [
+        "減価償却・決算整理後T/B"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-4-1",
+        "chapter": "第4章 有形固定資産",
+        "bookPage": 30,
+        "pdfPage": 44,
+        "bookPages": "30–31",
+        "pdfPages": "44–45",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題4-1",
+        "sourceTopic": "建設仮勘定・圧縮記帳",
+        "covered": "償却期間の判定および整理後T/B",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-4-1-S01",
+          "CPA-WB1-4-1-S02",
+          "CPA-WB1-4-1-S04"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-4-1",
+      "sourceSubquestion": "減価償却・決算整理後T/B",
+      "groupOrder": 3,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "整理前残高：建物1,200（累計額468）、構築物400（累計額135）、土地1,320、建設仮勘定740、仮受金80。建設仮勘定の配分は土地400、建物260、構築物80。補助金80を建物から直接減額。建物：定額30年・残存10%、構築物：定額8年・残存10%。新資産は2月5日供用開始（2か月償却）。決算整理後残高試算表の全科目を埋める。（演習単位、小数第1位まで）",
+      "form": {
+        "cells": [
+          {
+            "key": "c1",
+            "label": "建物"
+          },
+          {
+            "key": "c2",
+            "label": "建物減価償却累計額"
+          },
+          {
+            "key": "c3",
+            "label": "構築物"
+          },
+          {
+            "key": "c4",
+            "label": "構築物減価償却累計額"
+          },
+          {
+            "key": "c5",
+            "label": "土地"
+          },
+          {
+            "key": "c6",
+            "label": "国庫補助金受贈益"
+          },
+          {
+            "key": "c7",
+            "label": "減価償却費"
+          },
+          {
+            "key": "c8",
+            "label": "固定資産圧縮損"
+          },
+          {
+            "key": "c9",
+            "label": "建設仮勘定"
+          },
+          {
+            "key": "c10",
+            "label": "仮受金"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c1": 1380,
+          "c2": 504.9,
+          "c3": 480,
+          "c4": 181.5,
+          "c5": 1720,
+          "c6": 80,
+          "c7": 83.4,
+          "c8": 80,
+          "c9": 0,
+          "c10": 0
+        }
+      },
+      "explanation": "建物償却=1,200×0.9/30+180×0.9/30×2/12=36.9、構築物=400×0.9/8+80×0.9/8×2/12=46.5。合計83.4。累計額504.9と181.5。土地1,720、建物1,380、構築物480。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-20-1-S01",
+      "version": 1,
+      "title": "問題20-1｜取得時と初期認識",
+      "subject": "商業簿記・会計学",
+      "topic": "資産除去債務",
+      "tags": [
+        "取得時と初期認識"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-20-1",
+        "chapter": "第20章 資産除去債務",
+        "bookPage": 228,
+        "pdfPage": 242,
+        "bookPages": "228–229",
+        "pdfPages": "242–243",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題20-1",
+        "sourceTopic": "資産除去債務",
+        "covered": "X4年取得時仕訳・割引現在価値",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-20-1-S02",
+          "CPA-WB1-20-1-S03",
+          "CPA-WB1-20-1-S04"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-20-1",
+      "sourceSubquestion": "取得時と初期認識",
+      "groupOrder": 1,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "X4年4月1日に建物6,809円を現金購入。使用後の法的除去義務あり、3年後支払見込800円、割引率5%。定額法、耐用年数3年、残存0。円未満四捨五入。取得時に認識する除去債務と建物取得原価を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "c1",
+            "label": "当初資産除去債務"
+          },
+          {
+            "key": "c2",
+            "label": "当初建物帳簿価額"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c1": 691,
+          "c2": 7500
+        }
+      },
+      "explanation": "800÷1.05³=691（円未満四捨五入）。建物は6,809+691=7,500。借方建物7,500／貸方現金預金6,809・資産除去債務691。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-20-1-S02",
+      "version": 1,
+      "title": "問題20-1｜X5年3月期の調整",
+      "subject": "商業簿記・会計学",
+      "topic": "資産除去債務",
+      "tags": [
+        "X5年3月期の調整"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-20-1",
+        "chapter": "第20章 資産除去債務",
+        "bookPage": 228,
+        "pdfPage": 242,
+        "bookPages": "228–229",
+        "pdfPages": "242–243",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題20-1",
+        "sourceTopic": "資産除去債務",
+        "covered": "X5年末仕訳と債務残高",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-20-1-S01",
+          "CPA-WB1-20-1-S03",
+          "CPA-WB1-20-1-S04"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-20-1",
+      "sourceSubquestion": "X5年3月期の調整",
+      "groupOrder": 2,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "取得時の建物7,500円、資産除去債務691円。耐用年数3年・定額法、割引率5%。X5年3月31日の減価償却費、時の経過による利息費用、決算後債務残高を求める。（円未満四捨五入）",
+      "form": {
+        "cells": [
+          {
+            "key": "c1",
+            "label": "X5年減価償却費"
+          },
+          {
+            "key": "c2",
+            "label": "X5年利息費用"
+          },
+          {
+            "key": "c3",
+            "label": "X5年末資産除去債務"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c1": 2500,
+          "c2": 35,
+          "c3": 726
+        }
+      },
+      "explanation": "減価償却7,500/3=2,500。時の経過=691×5%=35。資産除去債務726。借方減価償却費／貸方累計額、借方利息費用／貸方資産除去債務。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-20-1-S03",
+      "version": 1,
+      "title": "問題20-1｜X6年3月期の財務諸表",
+      "subject": "商業簿記・会計学",
+      "topic": "資産除去債務",
+      "tags": [
+        "X6年3月期の財務諸表"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-20-1",
+        "chapter": "第20章 資産除去債務",
+        "bookPage": 228,
+        "pdfPage": 242,
+        "bookPages": "228–229",
+        "pdfPages": "242–243",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題20-1",
+        "sourceTopic": "資産除去債務",
+        "covered": "X6年3月期の全5解答欄",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-20-1-S01",
+          "CPA-WB1-20-1-S02",
+          "CPA-WB1-20-1-S04"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-20-1",
+      "sourceSubquestion": "X6年3月期の財務諸表",
+      "groupOrder": 3,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "当初建物7,500円、X5年末資産除去債務726円。年5%・定額3年・残存0。X6年3月期の財務諸表に計上する建物（取得価額）、減価償却累計額（控除は正の絶対額）、資産除去債務、当期減価償却費、当期利息費用を求める。（円未満四捨五入）",
+      "form": {
+        "cells": [
+          {
+            "key": "c1",
+            "label": "建物取得価額"
+          },
+          {
+            "key": "c2",
+            "label": "減価償却累計額（控除額）"
+          },
+          {
+            "key": "c3",
+            "label": "資産除去債務"
+          },
+          {
+            "key": "c4",
+            "label": "当期減価償却費"
+          },
+          {
+            "key": "c5",
+            "label": "当期利息費用"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c1": 7500,
+          "c2": 5000,
+          "c3": 762,
+          "c4": 2500,
+          "c5": 36
+        }
+      },
+      "explanation": "利息726×5%=36。債務残高726+36=762。累計額2,500×2=5,000（B/S表示は△5,000）。当期費用2,500、36。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-4-1-S04",
+      "version": 1,
+      "title": "問題4-1｜建設仮勘定の振替仕訳",
+      "subject": "商業簿記・会計学",
+      "topic": "建設仮勘定・圧縮記帳",
+      "tags": [
+        "建設仮勘定の振替仕訳"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-4-1",
+        "chapter": "第4章 有形固定資産",
+        "bookPage": 30,
+        "pdfPage": 44,
+        "bookPages": "30–31",
+        "pdfPages": "44–45",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題4-1",
+        "sourceTopic": "建設仮勘定・圧縮記帳",
+        "covered": "建設仮勘定の振替仕訳",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-4-1-S01",
+          "CPA-WB1-4-1-S02",
+          "CPA-WB1-4-1-S03"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-4-1",
+      "sourceSubquestion": "建設仮勘定の振替仕訳",
+      "groupOrder": 4,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "建設仮勘定740には土地取得・登記400、建物建設・登記260、敷地舗装80が含まれる。完成・供用開始に伴う振替仕訳を示しなさい。（演習単位）",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "土地",
+            "amount": 400
+          },
+          {
+            "account": "建物",
+            "amount": 260
+          },
+          {
+            "account": "構築物",
+            "amount": 80
+          }
+        ],
+        "credit": [
+          {
+            "account": "建設仮勘定",
+            "amount": 740
+          }
+        ]
+      },
+      "explanation": "土地・建物・構築物を資産の実態により分類し、合計740の建設仮勘定を振替。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-20-1-S04",
+      "version": 1,
+      "title": "問題20-1｜X4年4月1日の取得仕訳",
+      "subject": "商業簿記・会計学",
+      "topic": "資産除去債務",
+      "tags": [
+        "X4年4月1日の取得仕訳"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-20-1",
+        "chapter": "第20章 資産除去債務",
+        "bookPage": 228,
+        "pdfPage": 242,
+        "bookPages": "228–229",
+        "pdfPages": "242–243",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題20-1",
+        "sourceTopic": "資産除去債務",
+        "covered": "X4年4月1日の取得仕訳",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-20-1-S01",
+          "CPA-WB1-20-1-S02",
+          "CPA-WB1-20-1-S03"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-20-1",
+      "sourceSubquestion": "X4年4月1日の取得仕訳",
+      "groupOrder": 4,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "数値と教材解答の照合済／最新基準未確認",
+      "prompt": "X4年4月1日に建物を6,809円で購入し現金預金で支払った。3年後の法的除去義務は800円、割引率は5%、円未満は四捨五入。建物取得と資産除去債務の当初認識を1つの複合仕訳にしなさい。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "建物",
+            "amount": 7500
+          }
+        ],
+        "credit": [
+          {
+            "account": "現金預金",
+            "amount": 6809
+          },
+          {
+            "account": "資産除去債務",
+            "amount": 691
+          }
+        ]
+      },
+      "explanation": "除去債務は800÷1.05³≒691。建物の取得原価は6,809+691=7,500。",
+      "created": "2026-11-29",
+      "updated": "2026-11-29"
     }
-  ]
+  ],
+  "archivePolicy": "Legacy items retained with archived=true; excluded from normal study."
 }
