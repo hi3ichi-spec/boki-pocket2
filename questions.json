@@ -1,0 +1,846 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "0.1.0",
+  "questions": [
+    {
+      "id": "CPA1-C04-E03-R01",
+      "version": 1,
+      "title": "建物付き土地の一括取得",
+      "subject": "商業簿記・会計学",
+      "topic": "一括取得原価配分",
+      "tags": [
+        "一括取得原価配分"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C04-E03",
+        "chapter": "第4章 有形固定資産",
+        "bookPage": 77,
+        "pdfPage": 99,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "社屋として使う建物と土地を一括して700で取得し、当座預金から支払った。独立した時価は建物240、土地560。取得時の仕訳を示しなさい。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "建物",
+            "amount": 210
+          },
+          {
+            "account": "土地",
+            "amount": 490
+          }
+        ],
+        "credit": [
+          {
+            "account": "当座預金",
+            "amount": 700
+          }
+        ]
+      },
+      "explanation": "時価比率240:560＝3:7。建物700×3/10＝210、土地700×7/10＝490。新築のために解体する建物を購入した場合とは区別する。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C04-E22-R01",
+      "version": 1,
+      "title": "改良支出の資本的支出額",
+      "subject": "商業簿記・会計学",
+      "topic": "資本的支出",
+      "tags": [
+        "資本的支出"
+      ],
+      "type": "amount",
+      "difficulty": 4,
+      "recommendedImportance": 3,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C04-E22",
+        "chapter": "第4章 有形固定資産",
+        "bookPage": 103,
+        "pdfPage": 125,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "帳簿上の建物は当初耐用年数10年で、4年が経過した。修繕200により耐用年数が2年延びる。支出のうち延長年数に見合う金額を資本的支出とする場合、その金額は？",
+      "form": {},
+      "answer": {
+        "value": 50
+      },
+      "explanation": "残存耐用年数＝10－4＝6年。資本的支出＝200×2/(6＋2)＝50。残り150は修繕費。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C06-E01-R01",
+      "version": 1,
+      "title": "修繕引当金の要件",
+      "subject": "商業簿記・会計学",
+      "topic": "引当金",
+      "tags": [
+        "引当金"
+      ],
+      "type": "choice",
+      "difficulty": 2,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C06-E01",
+        "chapter": "第6章 引当金",
+        "bookPage": 124,
+        "pdfPage": 146,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "翌期に予定する修繕工事について、当期以前の使用による損耗に対応し、発生可能性が高く、金額を合理的に見積もれる場合の当期末処理は？",
+      "form": {
+        "options": [
+          "計上する",
+          "翌期まで一切計上しない",
+          "固定資産に必ず計上する"
+        ]
+      },
+      "answer": {
+        "value": "計上する"
+      },
+      "explanation": "引当金は将来の支出というだけで無条件に計上するのではない。当期以前の事象に起因し、発生可能性と合理的見積可能性を満たすかが鍵。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C07-E01-R01",
+      "version": 1,
+      "title": "売上原価と売上総利益",
+      "subject": "商業簿記・会計学",
+      "topic": "売上原価",
+      "tags": [
+        "売上原価"
+      ],
+      "type": "table",
+      "difficulty": 2,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C07-E01",
+        "chapter": "第7章 商品売買",
+        "bookPage": 132,
+        "pdfPage": 154,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "期首商品100、当期仕入620、期末商品150、売上高900。棚卸減耗・評価損なし。売上原価と売上総利益をそれぞれ入力。",
+      "form": {
+        "cells": [
+          {
+            "key": "cost",
+            "label": "売上原価"
+          },
+          {
+            "key": "profit",
+            "label": "売上総利益"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "cost": 570,
+          "profit": 330
+        }
+      },
+      "explanation": "売上原価100＋620－150＝570。売上総利益900－570＝330。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C08-E02-R01",
+      "version": 1,
+      "title": "棚卸減耗：先入先出法",
+      "subject": "商業簿記・会計学",
+      "topic": "棚卸減耗",
+      "tags": [
+        "棚卸減耗"
+      ],
+      "type": "amount",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C08-E02",
+        "chapter": "第8章 棚卸資産",
+        "bookPage": 152,
+        "pdfPage": 174,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "期末帳簿在庫20個。古い10個の単価10、新しい10個の単価12。期末実地棚卸は18個。先入先出法での棚卸減耗費を算定。",
+      "form": {},
+      "answer": {
+        "value": 20
+      },
+      "explanation": "先入先出法では期末在庫は新しい層から構成される。実地数量不足2個は古い層から減るとみなす本教材の扱いで、2×10＝20。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C08-E06-R01",
+      "version": 1,
+      "title": "売価還元平均原価法",
+      "subject": "商業簿記・会計学",
+      "topic": "売価還元法",
+      "tags": [
+        "売価還元法"
+      ],
+      "type": "steps",
+      "difficulty": 4,
+      "recommendedImportance": 3,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C08-E06",
+        "chapter": "第8章 棚卸資産",
+        "bookPage": 163,
+        "pdfPage": 185,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "算式再計算済／試験適用基準要確認",
+      "prompt": "期首原価80・売価100、当期仕入原価620、原始値入額260。値上40、値上取消10、値下30、値下取消20。売上高850、期末実地売価100、正味売却価額66。原価率（％）と期末実地原価および商品評価損を求めなさい。",
+      "form": {
+        "cells": [
+          {
+            "key": "rate",
+            "label": "原価率（％）"
+          },
+          {
+            "key": "actual",
+            "label": "期末実地原価"
+          },
+          {
+            "key": "loss",
+            "label": "商品評価損"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "rate": 70,
+          "actual": 70,
+          "loss": 4
+        }
+      },
+      "explanation": "売価合計＝100＋620＋260＋40－10－30＋20＝1,000、原価合計＝80＋620＝700。原価率70％。期末実地原価100×70％＝70。正味売却価額66なので評価損4。期末帳簿売価＝1,000－850＝150であり、減耗の検討にもつながる。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C10-E07-R01",
+      "version": 1,
+      "title": "売買目的有価証券：切放方式",
+      "subject": "商業簿記・会計学",
+      "topic": "有価証券評価",
+      "tags": [
+        "有価証券評価"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C10-E07",
+        "chapter": "第10章 有価証券",
+        "bookPage": 188,
+        "pdfPage": 210,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "売買目的有価証券の取得原価500、前期末時価560、当期末時価590。切放方式を採用し、当期中に売買はない。当期末の決算整理仕訳を示しなさい。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "売買目的有価証券",
+            "amount": 30
+          }
+        ],
+        "credit": [
+          {
+            "account": "有価証券評価損益",
+            "amount": 30
+          }
+        ]
+      },
+      "explanation": "切放方式は前期末評価後の帳簿価額560を引き継ぐ。590－560＝30の評価益。当期首に戻す洗替方式とは区別。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C10-E09-R01",
+      "version": 1,
+      "title": "満期保有目的債券：定額法",
+      "subject": "商業簿記・会計学",
+      "topic": "償却原価法",
+      "tags": [
+        "償却原価法"
+      ],
+      "type": "amount",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C10-E09",
+        "chapter": "第10章 有価証券",
+        "bookPage": 195,
+        "pdfPage": 217,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "額面1,000の社債を940で取得。満期まで5年。額面と取得原価の差額は金利調整差額で、定額法を適用する。1年間の償却額は？",
+      "form": {},
+      "answer": {
+        "value": 12
+      },
+      "explanation": "差額60を残存5年間にわたり均等配分＝12。利払によるクーポン利息とは別に有価証券利息を増加させ、債券の帳簿価額を引き上げる。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C10-E12-R01",
+      "version": 1,
+      "title": "部分純資産直入法の判断",
+      "subject": "商業簿記・会計学",
+      "topic": "その他有価証券",
+      "tags": [
+        "その他有価証券"
+      ],
+      "type": "choice",
+      "difficulty": 4,
+      "recommendedImportance": 3,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C10-E12",
+        "chapter": "第10章 有価証券",
+        "bookPage": 202,
+        "pdfPage": 224,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "その他有価証券Aの取得原価500、決算日時価470。税効果を考慮しない。部分純資産直入法を採用するとき、30の評価差損の処理は？",
+      "form": {
+        "options": [
+          "当期損失として処理",
+          "その他有価証券評価差額金を減額",
+          "何も処理しない"
+        ]
+      },
+      "answer": {
+        "value": "当期損失として処理"
+      },
+      "explanation": "部分純資産直入法は評価差益を純資産、評価差損を当期損益に計上する。全部純資産直入法とは異なる。税効果は設問で除外。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C11-E10-R01",
+      "version": 1,
+      "title": "貸倒引当金：差額補充法",
+      "subject": "商業簿記・会計学",
+      "topic": "貸倒引当金",
+      "tags": [
+        "貸倒引当金"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C11-E10",
+        "chapter": "第11章 債権債務・貸倒引当金",
+        "bookPage": 242,
+        "pdfPage": 264,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "決算整理前の売掛金800、貸倒引当金残高10（貸方）。期末必要引当額は売掛金の5％。差額補充法による決算整理仕訳を示しなさい。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "貸倒引当金繰入額",
+            "amount": 30
+          }
+        ],
+        "credit": [
+          {
+            "account": "貸倒引当金",
+            "amount": 30
+          }
+        ]
+      },
+      "explanation": "必要残高800×5％＝40。既存貸方10を控除して繰入30。貸倒引当金40を新規に積むわけではない。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C11-E15-R01",
+      "version": 1,
+      "title": "貸倒懸念債権の財務内容評価法",
+      "subject": "商業簿記・会計学",
+      "topic": "財務内容評価法",
+      "tags": [
+        "財務内容評価法"
+      ],
+      "type": "amount",
+      "difficulty": 4,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C11-E15",
+        "chapter": "第11章 債権債務・貸倒引当金",
+        "bookPage": 249,
+        "pdfPage": 271,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "貸倒懸念債権の貸付金800。担保土地の期末処分見込額（回収見込額）200、担保で回収できない額への見積率40％。必要な貸倒引当金は？",
+      "form": {},
+      "answer": {
+        "value": 240
+      },
+      "explanation": "800－200＝600を回収不能リスク対象とし、600×40％＝240。担保は取得時の評価額でなく期末に見込まれる回収額を使用。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C13-E01-R01",
+      "version": 1,
+      "title": "ファイナンス・リースの判定（旧教材基準）",
+      "subject": "商業簿記・会計学",
+      "topic": "リース判定",
+      "tags": [
+        "リース判定"
+      ],
+      "type": "choice",
+      "difficulty": 4,
+      "recommendedImportance": 3,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C13-E01",
+        "chapter": "第13章 リース会計",
+        "bookPage": 292,
+        "pdfPage": 314,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "教材当時の基準との整合確認／現行試験の適用確認必須",
+      "prompt": "【教材の旧基準による演習】解約不能期間3年、経済的耐用年数4年。リース料現在価値720、見積購入価額800。所有権移転なし。旧教材の90％・75％基準を用いて分類しなさい。",
+      "form": {
+        "options": [
+          "ファイナンス・リース",
+          "オペレーティング・リース",
+          "判定不能"
+        ]
+      },
+      "answer": {
+        "value": "ファイナンス・リース"
+      },
+      "explanation": "720÷800＝90％、3÷4＝75％。教材記載の旧判断基準のいずれも充足。2024年公表の新リース基準との適用時期・試験対象は別途照合が必要。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C15-E02-R01",
+      "version": 1,
+      "title": "減損：認識と測定",
+      "subject": "商業簿記・会計学",
+      "topic": "減損会計",
+      "tags": [
+        "減損会計"
+      ],
+      "type": "steps",
+      "difficulty": 5,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C15-E02",
+        "chapter": "第15章 減損会計",
+        "bookPage": 338,
+        "pdfPage": 360,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "機械の取得原価900、減価償却累計額200。減損の兆候あり。残存4年間の毎期CFは100、終了時処分収入20。使用価値420、正味売却価額390（いずれも算定済み）。減損の認識要否を判断し、損失額を求めよ。",
+      "form": {
+        "cells": [
+          {
+            "key": "recognition",
+            "label": "減損を認識するか",
+            "options": [
+              "認識する",
+              "認識しない"
+            ]
+          },
+          {
+            "key": "loss",
+            "label": "減損損失額"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "recognition": "認識する",
+          "loss": 280
+        }
+      },
+      "explanation": "帳簿価額900－200＝700、割引前将来CF＝100×4＋20＝420。420＜700につき認識。回収可能価額=max(使用価値420,正味売却価額390)＝420、損失700－420＝280。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C16-E03-R01",
+      "version": 1,
+      "title": "貸倒引当金の税効果",
+      "subject": "商業簿記・会計学",
+      "topic": "税効果会計",
+      "tags": [
+        "税効果会計"
+      ],
+      "type": "table",
+      "difficulty": 4,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C16-E03",
+        "chapter": "第16章 税金及び税効果会計",
+        "bookPage": 364,
+        "pdfPage": 386,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "貸倒引当金は税務上全額損金不算入。前期末残高80、当期末残高100。税率30％、回収可能性を満たす。期末繰延税金資産と当期の法人税等調整額（貸方増加額）を求めなさい。",
+      "form": {
+        "cells": [
+          {
+            "key": "dta",
+            "label": "期末繰延税金資産"
+          },
+          {
+            "key": "taxadjust",
+            "label": "法人税等調整額（貸方）"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "dta": 30,
+          "taxadjust": 6
+        }
+      },
+      "explanation": "期末DTA＝100×30％＝30、前期末DTA＝80×30％＝24。増加6を法人税等調整額の貸方に計上する。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C16-E08-R01",
+      "version": 1,
+      "title": "その他有価証券の税効果",
+      "subject": "商業簿記・会計学",
+      "topic": "その他有価証券・税効果",
+      "tags": [
+        "その他有価証券・税効果"
+      ],
+      "type": "journal",
+      "difficulty": 4,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C16-E08",
+        "chapter": "第16章 税金及び税効果会計",
+        "bookPage": 374,
+        "pdfPage": 396,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "その他有価証券の取得原価500、決算日時価600。税率30％、全部純資産直入法、税効果を適用する。当期末の仕訳を示しなさい。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "投資有価証券",
+            "amount": 100
+          }
+        ],
+        "credit": [
+          {
+            "account": "繰延税金負債",
+            "amount": 30
+          },
+          {
+            "account": "その他有価証券評価差額金",
+            "amount": 70
+          }
+        ]
+      },
+      "explanation": "評価差益600－500＝100。税効果による繰延税金負債30、税効果控除後の評価差額金70。貸借100で一致する。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "ORIG-001",
+      "version": 1,
+      "title": "オリジナル：固定資産の付随費用",
+      "subject": "商業簿記・会計学",
+      "topic": "取得原価",
+      "tags": [
+        "取得原価"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "該当なし",
+      "origin": {
+        "kind": "original",
+        "materialId": "ORIGINAL",
+        "sourceId": null,
+        "chapter": "独自問題",
+        "bookPage": null,
+        "pdfPage": null,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "機械を本体価格400で購入し、据付費60と試運転費20を含む総額480を未払とした。取得時の仕訳を示せ。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "機械",
+            "amount": 480
+          }
+        ],
+        "credit": [
+          {
+            "account": "未払金",
+            "amount": 480
+          }
+        ]
+      },
+      "explanation": "機械を使用可能な状態にするための据付・試運転費用は取得原価に含める。400＋60＋20＝480。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "ORIG-002",
+      "version": 1,
+      "title": "オリジナル：減損の認識判定",
+      "subject": "商業簿記・会計学",
+      "topic": "減損会計",
+      "tags": [
+        "減損会計"
+      ],
+      "type": "choice",
+      "difficulty": 4,
+      "recommendedImportance": 3,
+      "materialImportance": "該当なし",
+      "origin": {
+        "kind": "original",
+        "materialId": "ORIGINAL",
+        "sourceId": null,
+        "chapter": "独自問題",
+        "bookPage": null,
+        "pdfPage": null,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "機械の帳簿価額600、割引前将来CF総額650。減損の兆候はある。日本基準の認識判定として適切なのは？",
+      "form": {
+        "options": [
+          "認識する",
+          "認識しない",
+          "時価と比較するまで判断不能"
+        ]
+      },
+      "answer": {
+        "value": "認識しない"
+      },
+      "explanation": "減損の兆候があるだけでは損失を認識しない。割引前将来CF650が帳簿価額600以上であり、認識判定で止まる。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "ORIG-003",
+      "version": 1,
+      "title": "オリジナル：経過勘定",
+      "subject": "商業簿記・会計学",
+      "topic": "費用の期間配分",
+      "tags": [
+        "費用の期間配分"
+      ],
+      "type": "amount",
+      "difficulty": 2,
+      "recommendedImportance": 3,
+      "materialImportance": "該当なし",
+      "origin": {
+        "kind": "original",
+        "materialId": "ORIGINAL",
+        "sourceId": null,
+        "chapter": "独自問題",
+        "bookPage": null,
+        "pdfPage": null,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "当期10月1日に1年分の保険料240を支払って全額費用処理。3月31日決算。翌期へ繰り延べる金額は？",
+      "form": {},
+      "answer": {
+        "value": 120
+      },
+      "explanation": "4月～9月の6か月相当額240×6/12＝120を前払費用とする。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "ORIG-004",
+      "version": 1,
+      "title": "オリジナル：有価証券評価差額",
+      "subject": "商業簿記・会計学",
+      "topic": "その他有価証券",
+      "tags": [
+        "その他有価証券"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "該当なし",
+      "origin": {
+        "kind": "original",
+        "materialId": "ORIGINAL",
+        "sourceId": null,
+        "chapter": "独自問題",
+        "bookPage": null,
+        "pdfPage": null,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "取得原価A=300・B=200、期末時価A=350・B=170。税効果なし・全部純資産直入法。評価差額を銘柄別に入力（損失はマイナス）。",
+      "form": {
+        "cells": [
+          {
+            "key": "a",
+            "label": "A評価差額"
+          },
+          {
+            "key": "b",
+            "label": "B評価差額"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "a": 50,
+          "b": -30
+        }
+      },
+      "explanation": "Aは350－300＝＋50、Bは170－200＝△30。全部純資産直入法では損益処理せず、原則として純資産に反映する。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "ORIG-005",
+      "version": 1,
+      "title": "オリジナル：決算整理一連",
+      "subject": "商業簿記・会計学",
+      "topic": "決算整理",
+      "tags": [
+        "決算整理"
+      ],
+      "type": "steps",
+      "difficulty": 4,
+      "recommendedImportance": 3,
+      "materialImportance": "該当なし",
+      "origin": {
+        "kind": "original",
+        "materialId": "ORIGINAL",
+        "sourceId": null,
+        "chapter": "独自問題",
+        "bookPage": null,
+        "pdfPage": null,
+        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+      },
+      "standardStatus": "現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "決算前試算表：売掛金500、貸倒引当金10（貸方）、備品取得原価400、減価償却累計額100。引当率4％、備品は定額法で残存耐用年数3年、残存価額0。差額補充額と当期償却額を求めよ。",
+      "form": {
+        "cells": [
+          {
+            "key": "baddebt",
+            "label": "貸倒引当金繰入額"
+          },
+          {
+            "key": "depr",
+            "label": "減価償却費"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "baddebt": 10,
+          "depr": 100
+        }
+      },
+      "explanation": "必要引当額500×4％＝20、繰入20－10＝10。備品の未償却残高400－100＝300を残存3年で配分、当期償却100。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    }
+  ]
+}
