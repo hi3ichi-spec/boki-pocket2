@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "0.1.0",
+  "datasetVersion": "0.2.0",
   "questions": [
     {
       "id": "CPA1-C04-E03-R01",
@@ -22,7 +22,20 @@
         "chapter": "第4章 有形固定資産",
         "bookPage": 77,
         "pdfPage": 99,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第2節",
+        "exampleNumber": "例題3",
+        "sourceTopic": "一括購入",
+        "covered": "按分取得仕訳",
+        "missing": "なし（3取引を3問で収録）",
+        "coverage": "完全変換（元例題グループ）",
+        "sourceVerified": "PDF p.99の問題・解答・図版を照合済",
+        "relatedIds": [
+          "CPA1-C04-E03-R02",
+          "CPA1-C04-E03-R03"
+        ]
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "計算・論理確認済／試験適用基準要確認",
@@ -51,6 +64,120 @@
       "updated": "2026-11-28"
     },
     {
+      "id": "CPA1-C04-E03-R02",
+      "version": 1,
+      "title": "新築目的の建物付土地取得",
+      "subject": "商業簿記・会計学",
+      "topic": "一括取得原価配分",
+      "tags": [
+        "一括取得原価配分"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C04-E03",
+        "chapter": "第4章 有形固定資産",
+        "bookPage": 77,
+        "pdfPage": 99,
+        "change": "独自設定・数値、元取引別の仕訳演習",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第2節",
+        "exampleNumber": "例題3",
+        "sourceTopic": "一括購入",
+        "covered": "新築目的の建物付土地取得",
+        "missing": "なし（3取引を3問で収録）",
+        "coverage": "完全変換（元例題グループ）",
+        "sourceVerified": "PDF p.99の問題・解答・図版を照合済",
+        "relatedIds": [
+          "CPA1-C04-E03-R01",
+          "CPA1-C04-E03-R03"
+        ]
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "新工場を建設するため、既存建物を取り壊す予定の土地を600で購入し、当座預金から支払った。取得時の仕訳を示せ。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "土地",
+            "amount": 600
+          }
+        ],
+        "credit": [
+          {
+            "account": "当座預金",
+            "amount": 600
+          }
+        ]
+      },
+      "explanation": "既存建物は利用目的ではないため、購入対価全額を土地の取得原価とする。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C04-E03-R03",
+      "version": 1,
+      "title": "新築用地の解体・整地費",
+      "subject": "商業簿記・会計学",
+      "topic": "一括取得原価配分",
+      "tags": [
+        "一括取得原価配分"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C04-E03",
+        "chapter": "第4章 有形固定資産",
+        "bookPage": 77,
+        "pdfPage": 99,
+        "change": "独自設定・数値、元取引別の仕訳演習",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第2節",
+        "exampleNumber": "例題3",
+        "sourceTopic": "一括購入",
+        "covered": "新築用地の解体・整地費",
+        "missing": "なし（3取引を3問で収録）",
+        "coverage": "完全変換（元例題グループ）",
+        "sourceVerified": "PDF p.99の問題・解答・図版を照合済",
+        "relatedIds": [
+          "CPA1-C04-E03-R01",
+          "CPA1-C04-E03-R02"
+        ]
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "直前の新築用地について、既存建物の解体費40、整地費20を当座預金から支払った。仕訳を示せ。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "土地",
+            "amount": 60
+          }
+        ],
+        "credit": [
+          {
+            "account": "当座預金",
+            "amount": 60
+          }
+        ]
+      },
+      "explanation": "土地を目的の用途で使うために必要な解体・整地費は土地の取得原価。40＋20＝60。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
       "id": "CPA1-C04-E22-R01",
       "version": 1,
       "title": "改良支出の資本的支出額",
@@ -70,7 +197,16 @@
         "chapter": "第4章 有形固定資産",
         "bookPage": 103,
         "pdfPage": 125,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第9節",
+        "exampleNumber": "例題22",
+        "sourceTopic": "資本的支出",
+        "covered": "資本的支出額",
+        "missing": "修繕費、残存価額、累計額、償却費",
+        "coverage": "部分変換",
+        "sourceVerified": "例題見出し・開始ページ本文照合済（続頁・図表の全精査未完）"
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "計算・論理確認済／試験適用基準要確認",
@@ -103,7 +239,16 @@
         "chapter": "第6章 引当金",
         "bookPage": 124,
         "pdfPage": 146,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第2節",
+        "exampleNumber": "例題1",
+        "sourceTopic": "修繕引当金",
+        "covered": "認識判断（補助）",
+        "missing": "決算・翌期の仕訳",
+        "coverage": "部分変換",
+        "sourceVerified": "例題見出し・開始ページ本文照合済（続頁・図表の全精査未完）"
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "計算・論理確認済／試験適用基準要確認",
@@ -142,7 +287,16 @@
         "chapter": "第7章 商品売買",
         "bookPage": 132,
         "pdfPage": 154,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第2節",
+        "exampleNumber": "例題1",
+        "sourceTopic": "売上原価の算定",
+        "covered": "売上原価・総利益",
+        "missing": "PLの各表示欄・整理仕訳（解説）",
+        "coverage": "部分変換",
+        "sourceVerified": "例題見出し・開始ページ本文照合済（続頁・図表の全精査未完）"
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "計算・論理確認済／試験適用基準要確認",
@@ -189,7 +343,16 @@
         "chapter": "第8章 棚卸資産",
         "bookPage": 152,
         "pdfPage": 174,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第1節",
+        "exampleNumber": "例題2",
+        "sourceTopic": "棚卸減耗の算定",
+        "covered": "先入先出",
+        "missing": "移動平均・総平均",
+        "coverage": "部分変換",
+        "sourceVerified": "例題見出し・開始ページ本文照合済（続頁・図表の全精査未完）"
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "計算・論理確認済／試験適用基準要確認",
@@ -222,7 +385,18 @@
         "chapter": "第8章 棚卸資産",
         "bookPage": 163,
         "pdfPage": 185,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第2節",
+        "exampleNumber": "例題6",
+        "sourceTopic": "売価還元平均原価法",
+        "covered": "原価率・実地原価・評価損",
+        "missing": "帳簿棚卸、減耗、売上総利益、BS商品、仕訳",
+        "coverage": "部分変換",
+        "sourceVerified": "例題見出し・開始ページ本文照合済（続頁・図表の全精査未完）",
+        "bookPages": "163–164",
+        "pdfPages": "185–186"
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "算式再計算済／試験適用基準要確認",
@@ -255,6 +429,376 @@
       "updated": "2026-11-28"
     },
     {
+      "id": "CPA1-C10-E07-R02",
+      "version": 1,
+      "title": "売買目的有価証券：前期取得",
+      "subject": "商業簿記・会計学",
+      "topic": "有価証券評価",
+      "tags": [
+        "有価証券評価"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C10-E07",
+        "chapter": "第10章 有価証券",
+        "bookPage": 188,
+        "pdfPage": 210,
+        "change": "元例題の独自数値・独自文章による分節",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第5節",
+        "exampleNumber": "例題7",
+        "sourceTopic": "売買目的有価証券①",
+        "covered": "問1・問2共通：前期取得仕訳",
+        "missing": "なし（両方式の全仕訳・仕訳なし判断、当期試算表比較）",
+        "coverage": "完全変換（元例題グループ）",
+        "sourceVerified": "PDF p.210の全設問・仕訳・試算表図表を照合済",
+        "groupOrder": 1,
+        "relatedIds": [
+          "CPA1-C10-E07-R03",
+          "CPA1-C10-E07-R04",
+          "CPA1-C10-E07-R05",
+          "CPA1-C10-E07-R06",
+          "CPA1-C10-E07-R07",
+          "CPA1-C10-E07-R01",
+          "CPA1-C10-E07-R08"
+        ]
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "前期に売買目的有価証券を500で取得し現金預金で支払った。前期末時価560、当期末時価590。当期中の売買はない。\n両方式共通の取得時の仕訳を示せ。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "売買目的有価証券",
+            "amount": 500
+          }
+        ],
+        "credit": [
+          {
+            "account": "現金預金",
+            "amount": 500
+          }
+        ]
+      },
+      "explanation": "取得時は500を有価証券に計上し、支払った現金預金を減額する。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C10-E07-R03",
+      "version": 1,
+      "title": "売買目的有価証券：前期末評価",
+      "subject": "商業簿記・会計学",
+      "topic": "有価証券評価",
+      "tags": [
+        "有価証券評価"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C10-E07",
+        "chapter": "第10章 有価証券",
+        "bookPage": 188,
+        "pdfPage": 210,
+        "change": "元例題の独自数値・独自文章による分節",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第5節",
+        "exampleNumber": "例題7",
+        "sourceTopic": "売買目的有価証券①",
+        "covered": "問1・問2共通：前期末仕訳",
+        "missing": "なし（両方式の全仕訳・仕訳なし判断、当期試算表比較）",
+        "coverage": "完全変換（元例題グループ）",
+        "sourceVerified": "PDF p.210の全設問・仕訳・試算表図表を照合済",
+        "groupOrder": 2,
+        "relatedIds": [
+          "CPA1-C10-E07-R02",
+          "CPA1-C10-E07-R04",
+          "CPA1-C10-E07-R05",
+          "CPA1-C10-E07-R06",
+          "CPA1-C10-E07-R07",
+          "CPA1-C10-E07-R01",
+          "CPA1-C10-E07-R08"
+        ]
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "前期に売買目的有価証券を500で取得し現金預金で支払った。前期末時価560、当期末時価590。当期中の売買はない。\n両方式共通の前期末評価仕訳を示せ。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "売買目的有価証券",
+            "amount": 60
+          }
+        ],
+        "credit": [
+          {
+            "account": "有価証券評価損益",
+            "amount": 60
+          }
+        ]
+      },
+      "explanation": "前期末時価560−取得原価500＝評価益60。前期末の帳簿価額は560。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C10-E07-R04",
+      "version": 1,
+      "title": "売買目的有価証券：洗替方式の期首",
+      "subject": "商業簿記・会計学",
+      "topic": "有価証券評価",
+      "tags": [
+        "有価証券評価"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C10-E07",
+        "chapter": "第10章 有価証券",
+        "bookPage": 188,
+        "pdfPage": 210,
+        "change": "元例題の独自数値・独自文章による分節",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第5節",
+        "exampleNumber": "例題7",
+        "sourceTopic": "売買目的有価証券①",
+        "covered": "問1：当期首再振替",
+        "missing": "なし（両方式の全仕訳・仕訳なし判断、当期試算表比較）",
+        "coverage": "完全変換（元例題グループ）",
+        "sourceVerified": "PDF p.210の全設問・仕訳・試算表図表を照合済",
+        "groupOrder": 3,
+        "relatedIds": [
+          "CPA1-C10-E07-R02",
+          "CPA1-C10-E07-R03",
+          "CPA1-C10-E07-R05",
+          "CPA1-C10-E07-R06",
+          "CPA1-C10-E07-R07",
+          "CPA1-C10-E07-R01",
+          "CPA1-C10-E07-R08"
+        ]
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "前期に売買目的有価証券を500で取得し現金預金で支払った。前期末時価560、当期末時価590。当期中の売買はない。\n洗替方式による当期首の仕訳を示せ。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "有価証券評価損益",
+            "amount": 60
+          }
+        ],
+        "credit": [
+          {
+            "account": "売買目的有価証券",
+            "amount": 60
+          }
+        ]
+      },
+      "explanation": "洗替方式は前期末の評価仕訳を逆仕訳する。帳簿価額は取得原価500に戻り、評価損益は借方60。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C10-E07-R05",
+      "version": 1,
+      "title": "売買目的有価証券：当期中の取引判断",
+      "subject": "商業簿記・会計学",
+      "topic": "有価証券評価",
+      "tags": [
+        "有価証券評価"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C10-E07",
+        "chapter": "第10章 有価証券",
+        "bookPage": 188,
+        "pdfPage": 210,
+        "change": "元例題の独自数値・独自文章による分節",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第5節",
+        "exampleNumber": "例題7",
+        "sourceTopic": "売買目的有価証券①",
+        "covered": "問1・問2共通：当期中仕訳なし",
+        "missing": "なし（両方式の全仕訳・仕訳なし判断、当期試算表比較）",
+        "coverage": "完全変換（元例題グループ）",
+        "sourceVerified": "PDF p.210の全設問・仕訳・試算表図表を照合済",
+        "groupOrder": 4,
+        "relatedIds": [
+          "CPA1-C10-E07-R02",
+          "CPA1-C10-E07-R03",
+          "CPA1-C10-E07-R04",
+          "CPA1-C10-E07-R06",
+          "CPA1-C10-E07-R07",
+          "CPA1-C10-E07-R01",
+          "CPA1-C10-E07-R08"
+        ]
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "前期に売買目的有価証券を500で取得し現金預金で支払った。前期末時価560、当期末時価590。当期中の売買はない。\n当期中（期首再振替・決算整理を除く）に両方式で必要となる処理は？",
+      "form": {
+        "options": [
+          "両方式とも仕訳なし",
+          "洗替方式だけ評価差額を計上",
+          "切放方式だけ評価差額を計上",
+          "両方式とも取得時仕訳を行う"
+        ]
+      },
+      "answer": {
+        "value": "両方式とも仕訳なし"
+      },
+      "explanation": "当期中に売買・その他の取引がないため仕訳はない。期首再振替や期末評価とは区別する。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C10-E07-R06",
+      "version": 1,
+      "title": "売買目的有価証券：洗替方式の期末",
+      "subject": "商業簿記・会計学",
+      "topic": "有価証券評価",
+      "tags": [
+        "有価証券評価"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C10-E07",
+        "chapter": "第10章 有価証券",
+        "bookPage": 188,
+        "pdfPage": 210,
+        "change": "元例題の独自数値・独自文章による分節",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第5節",
+        "exampleNumber": "例題7",
+        "sourceTopic": "売買目的有価証券①",
+        "covered": "問1：当期末仕訳",
+        "missing": "なし（両方式の全仕訳・仕訳なし判断、当期試算表比較）",
+        "coverage": "完全変換（元例題グループ）",
+        "sourceVerified": "PDF p.210の全設問・仕訳・試算表図表を照合済",
+        "groupOrder": 5,
+        "relatedIds": [
+          "CPA1-C10-E07-R02",
+          "CPA1-C10-E07-R03",
+          "CPA1-C10-E07-R04",
+          "CPA1-C10-E07-R05",
+          "CPA1-C10-E07-R07",
+          "CPA1-C10-E07-R01",
+          "CPA1-C10-E07-R08"
+        ]
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "前期に売買目的有価証券を500で取得し現金預金で支払った。前期末時価560、当期末時価590。当期中の売買はない。\n洗替方式による当期末決算整理仕訳を示せ。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "売買目的有価証券",
+            "amount": 90
+          }
+        ],
+        "credit": [
+          {
+            "account": "有価証券評価損益",
+            "amount": 90
+          }
+        ]
+      },
+      "explanation": "洗替後の帳簿価額500から時価590への評価差額90を計上。当期の評価損益は90−60＝30（貸方）。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "CPA1-C10-E07-R07",
+      "version": 1,
+      "title": "売買目的有価証券：切放方式の期首",
+      "subject": "商業簿記・会計学",
+      "topic": "有価証券評価",
+      "tags": [
+        "有価証券評価"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C10-E07",
+        "chapter": "第10章 有価証券",
+        "bookPage": 188,
+        "pdfPage": 210,
+        "change": "元例題の独自数値・独自文章による分節",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第5節",
+        "exampleNumber": "例題7",
+        "sourceTopic": "売買目的有価証券①",
+        "covered": "問2：当期首仕訳なし",
+        "missing": "なし（両方式の全仕訳・仕訳なし判断、当期試算表比較）",
+        "coverage": "完全変換（元例題グループ）",
+        "sourceVerified": "PDF p.210の全設問・仕訳・試算表図表を照合済",
+        "groupOrder": 6,
+        "relatedIds": [
+          "CPA1-C10-E07-R02",
+          "CPA1-C10-E07-R03",
+          "CPA1-C10-E07-R04",
+          "CPA1-C10-E07-R05",
+          "CPA1-C10-E07-R06",
+          "CPA1-C10-E07-R01",
+          "CPA1-C10-E07-R08"
+        ]
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "前期に売買目的有価証券を500で取得し現金預金で支払った。前期末時価560、当期末時価590。当期中の売買はない。\n切放方式による当期首の会計処理を選べ。",
+      "form": {
+        "options": [
+          "仕訳なし",
+          "前期の評価益60を取り消す",
+          "評価益30を計上",
+          "取得原価500を改めて計上"
+        ]
+      },
+      "answer": {
+        "value": "仕訳なし"
+      },
+      "explanation": "切放方式では前期末時価560を引き継ぐ。洗替方式のように取得原価500には戻さない。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
       "id": "CPA1-C10-E07-R01",
       "version": 1,
       "title": "売買目的有価証券：切放方式",
@@ -274,7 +818,26 @@
         "chapter": "第10章 有価証券",
         "bookPage": 188,
         "pdfPage": 210,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第5節",
+        "exampleNumber": "例題7",
+        "sourceTopic": "売買目的有価証券①",
+        "covered": "問2：当期末決算整理仕訳",
+        "missing": "なし（両方式の全仕訳・仕訳なし判断、当期試算表比較）",
+        "coverage": "完全変換（元例題グループ）",
+        "sourceVerified": "PDF p.210の全設問・仕訳・試算表図表を照合済",
+        "groupOrder": 7,
+        "relatedIds": [
+          "CPA1-C10-E07-R02",
+          "CPA1-C10-E07-R03",
+          "CPA1-C10-E07-R04",
+          "CPA1-C10-E07-R05",
+          "CPA1-C10-E07-R06",
+          "CPA1-C10-E07-R07",
+          "CPA1-C10-E07-R08"
+        ]
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "計算・論理確認済／試験適用基準要確認",
@@ -299,6 +862,102 @@
       "updated": "2026-11-28"
     },
     {
+      "id": "CPA1-C10-E07-R08",
+      "version": 1,
+      "title": "売買目的有価証券：両方式の試算表比較",
+      "subject": "商業簿記・会計学",
+      "topic": "有価証券評価",
+      "tags": [
+        "有価証券評価"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": 3,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "reconstructed",
+        "materialId": "CPA-SHOKAI-I-2023",
+        "sourceId": "CPA1-C10-E07",
+        "chapter": "第10章 有価証券",
+        "bookPage": 188,
+        "pdfPage": 210,
+        "change": "元例題の独自数値・独自文章による分節",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第5節",
+        "exampleNumber": "例題7",
+        "sourceTopic": "売買目的有価証券①",
+        "covered": "問1・問2：解答図表の当期前T/B・後T/B（補助）",
+        "missing": "なし（両方式の全仕訳・仕訳なし判断、当期試算表比較）",
+        "coverage": "完全変換（元例題グループ）",
+        "sourceVerified": "PDF p.210の全設問・仕訳・試算表図表を照合済",
+        "groupOrder": 8,
+        "relatedIds": [
+          "CPA1-C10-E07-R02",
+          "CPA1-C10-E07-R03",
+          "CPA1-C10-E07-R04",
+          "CPA1-C10-E07-R05",
+          "CPA1-C10-E07-R06",
+          "CPA1-C10-E07-R07",
+          "CPA1-C10-E07-R01"
+        ]
+      },
+      "standardStatus": "旧教材／現行試験適用未照合",
+      "verification": "計算・論理確認済／試験適用基準要確認",
+      "prompt": "前期に売買目的有価証券を500で取得し現金預金で支払った。前期末時価560、当期末時価590。当期中の売買はない。\n当期の決算整理前・後残高試算表を比較する。有価証券の借方残高と評価損益の残高を入力せよ。評価損益は貸方を正、借方を負とする。",
+      "form": {
+        "cells": [
+          {
+            "key": "washBeforeAsset",
+            "label": "洗替：整理前 有価証券"
+          },
+          {
+            "key": "washBeforeGain",
+            "label": "洗替：整理前 評価損益（貸方＋）"
+          },
+          {
+            "key": "washAfterAsset",
+            "label": "洗替：整理後 有価証券"
+          },
+          {
+            "key": "washAfterGain",
+            "label": "洗替：整理後 評価損益（貸方＋）"
+          },
+          {
+            "key": "carryBeforeAsset",
+            "label": "切放：整理前 有価証券"
+          },
+          {
+            "key": "carryBeforeGain",
+            "label": "切放：整理前 評価損益（貸方＋）"
+          },
+          {
+            "key": "carryAfterAsset",
+            "label": "切放：整理後 有価証券"
+          },
+          {
+            "key": "carryAfterGain",
+            "label": "切放：整理後 評価損益（貸方＋）"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "washBeforeAsset": 500,
+          "washBeforeGain": -60,
+          "washAfterAsset": 590,
+          "washAfterGain": 30,
+          "carryBeforeAsset": 560,
+          "carryBeforeGain": 0,
+          "carryAfterAsset": 590,
+          "carryAfterGain": 30
+        }
+      },
+      "explanation": "洗替方式：当期首に60の評価益を取り消すので整理前は500・評価損益−60。整理時に90の益を計上して590・評価損益30となる。切放方式：整理前は560・評価損益0、整理時に30を計上して590・評価損益30となる。両方式の最終的なBSと当期PLは同じ。",
+      "created": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
       "id": "CPA1-C10-E09-R01",
       "version": 1,
       "title": "満期保有目的債券：定額法",
@@ -318,7 +977,18 @@
         "chapter": "第10章 有価証券",
         "bookPage": 195,
         "pdfPage": 217,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第5節",
+        "exampleNumber": "例題9",
+        "sourceTopic": "満期保有目的の債券",
+        "covered": "定額法年間償却額",
+        "missing": "半期利払・利息法・PL・BS",
+        "coverage": "部分変換",
+        "sourceVerified": "例題見出し・開始ページ本文照合済（続頁・図表の全精査未完）",
+        "bookPages": "195–196",
+        "pdfPages": "217–218"
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "計算・論理確認済／試験適用基準要確認",
@@ -351,7 +1021,18 @@
         "chapter": "第10章 有価証券",
         "bookPage": 202,
         "pdfPage": 224,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第5節",
+        "exampleNumber": "例題12",
+        "sourceTopic": "その他有価証券②（部分純資産直入法）",
+        "covered": "評価損判断",
+        "missing": "評価益・前期・洗替・PL/BS金額",
+        "coverage": "部分変換",
+        "sourceVerified": "例題見出し・開始ページ本文照合済（続頁・図表の全精査未完）",
+        "bookPages": "202–203",
+        "pdfPages": "224–225"
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "計算・論理確認済／試験適用基準要確認",
@@ -390,7 +1071,16 @@
         "chapter": "第11章 債権債務・貸倒引当金",
         "bookPage": 242,
         "pdfPage": 264,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第4節",
+        "exampleNumber": "例題10",
+        "sourceTopic": "差額補充法",
+        "covered": "必要額と仕訳",
+        "missing": "なし（参考の洗替法は別論点）",
+        "coverage": "完全変換",
+        "sourceVerified": "PDF p.264の例題本文・解答・図版照合済（参考の洗替法は別論点）"
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "計算・論理確認済／試験適用基準要確認",
@@ -434,7 +1124,16 @@
         "chapter": "第11章 債権債務・貸倒引当金",
         "bookPage": 249,
         "pdfPage": 271,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第5節",
+        "exampleNumber": "例題15",
+        "sourceTopic": "貸倒懸念債権①（財務内容評価法）",
+        "covered": "必要引当額",
+        "missing": "時価の選択、仕訳",
+        "coverage": "部分変換",
+        "sourceVerified": "例題見出し・開始ページ本文照合済（続頁・図表の全精査未完）"
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "計算・論理確認済／試験適用基準要確認",
@@ -467,7 +1166,16 @@
         "chapter": "第13章 リース会計",
         "bookPage": 292,
         "pdfPage": 314,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第1節",
+        "exampleNumber": "例題1",
+        "sourceTopic": "ファイナンス・リース取引の判定",
+        "covered": "分類判断",
+        "missing": "各基準の計算過程の入力",
+        "coverage": "部分変換",
+        "sourceVerified": "例題見出し・開始ページ本文照合済（続頁・図表の全精査未完）"
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "教材当時の基準との整合確認／現行試験の適用確認必須",
@@ -506,7 +1214,16 @@
         "chapter": "第15章 減損会計",
         "bookPage": 338,
         "pdfPage": 360,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第2節",
+        "exampleNumber": "例題2",
+        "sourceTopic": "減損損失の測定",
+        "covered": "認識・損失額",
+        "missing": "使用価値・正味売却価額の算定、仕訳",
+        "coverage": "部分変換",
+        "sourceVerified": "例題見出し・開始ページ本文照合済（続頁・図表の全精査未完）"
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "計算・論理確認済／試験適用基準要確認",
@@ -557,7 +1274,18 @@
         "chapter": "第16章 税金及び税効果会計",
         "bookPage": 364,
         "pdfPage": 386,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第3節",
+        "exampleNumber": "例題3",
+        "sourceTopic": "貸倒引当金",
+        "covered": "当期残高・純増",
+        "missing": "前期金額、解消・再設定",
+        "coverage": "部分変換",
+        "sourceVerified": "例題見出し・開始ページ本文照合済（続頁・図表の全精査未完）",
+        "bookPages": "364–365",
+        "pdfPages": "386–387"
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "計算・論理確認済／試験適用基準要確認",
@@ -604,7 +1332,18 @@
         "chapter": "第16章 税金及び税効果会計",
         "bookPage": 374,
         "pdfPage": 396,
-        "change": "原問題の論点を参考にした独自取引・数値への再構成"
+        "change": "原問題の論点を参考にした独自取引・数値への再構成",
+        "materialName": "CPA会計学院 編著『いちばんわかる 日商簿記1級 商業簿記・会計学の教科書 第Ⅰ部』（CPAラーニング）",
+        "part": "第Ⅰ部",
+        "section": "第4節",
+        "exampleNumber": "例題8",
+        "sourceTopic": "その他有価証券に対する税効果会計",
+        "covered": "全部法評価益の仕訳",
+        "missing": "評価損・部分法・翌期洗替",
+        "coverage": "部分変換",
+        "sourceVerified": "例題見出し・開始ページ本文照合済（続頁・図表の全精査未完）",
+        "bookPages": "374–375",
+        "pdfPages": "396–397"
       },
       "standardStatus": "旧教材／現行試験適用未照合",
       "verification": "計算・論理確認済／試験適用基準要確認",
