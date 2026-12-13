@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "0.3.0",
+  "datasetVersion": "0.4.0",
   "questions": [
     {
       "id": "CPA1-C04-E03-R01",
@@ -3488,6 +3488,2579 @@
       "explanation": "除去債務は800÷1.05³≒691。建物の取得原価は6,809+691=7,500。",
       "created": "2026-11-29",
       "updated": "2026-11-29"
+    },
+    {
+      "id": "CPA-WB1-1-1-S01",
+      "version": 1,
+      "title": "問題1-1｜再振替",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "再振替"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問1 再振替",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問1 再振替",
+      "groupOrder": 1,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "期首の経過勘定の再振替を行う。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "営業費",
+            "amount": 12
+          }
+        ],
+        "credit": [
+          {
+            "account": "前払営業費",
+            "amount": 12
+          }
+        ]
+      },
+      "explanation": "前期末の前払分を当期費用に戻す。\n借方：{'営業費': 12}／貸方：{'前払営業費': 12}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S02",
+      "version": 1,
+      "title": "問題1-1｜掛仕入",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "掛仕入"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問2(1) 掛仕入",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問2(1) 掛仕入",
+      "groupOrder": 2,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "期中取引1の仕訳を入力。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "仕入",
+            "amount": 250
+          }
+        ],
+        "credit": [
+          {
+            "account": "買掛金",
+            "amount": 250
+          }
+        ]
+      },
+      "explanation": "仕入と債務の増加。\n借方：{'仕入': 250}／貸方：{'買掛金': 250}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S03",
+      "version": 1,
+      "title": "問題1-1｜掛売上",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "掛売上"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問2(2) 掛売上",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問2(2) 掛売上",
+      "groupOrder": 3,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "期中取引2の仕訳を入力。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "売掛金",
+            "amount": 500
+          }
+        ],
+        "credit": [
+          {
+            "account": "売上",
+            "amount": 500
+          }
+        ]
+      },
+      "explanation": "収益と債権の増加。\n借方：{'売掛金': 500}／貸方：{'売上': 500}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S04",
+      "version": 1,
+      "title": "問題1-1｜債権回収",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "債権回収"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問2(3) 債権回収",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問2(3) 債権回収",
+      "groupOrder": 4,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "期中取引3の仕訳を入力。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "現金預金",
+            "amount": 360
+          }
+        ],
+        "credit": [
+          {
+            "account": "売掛金",
+            "amount": 360
+          }
+        ]
+      },
+      "explanation": "債権を消し込む。\n借方：{'現金預金': 360}／貸方：{'売掛金': 360}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S05",
+      "version": 1,
+      "title": "問題1-1｜債務決済",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "債務決済"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問2(4) 債務決済",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問2(4) 債務決済",
+      "groupOrder": 5,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "期中取引4の仕訳を入力。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "買掛金",
+            "amount": 190
+          }
+        ],
+        "credit": [
+          {
+            "account": "現金預金",
+            "amount": 190
+          }
+        ]
+      },
+      "explanation": "債務を消し込む。\n借方：{'買掛金': 190}／貸方：{'現金預金': 190}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S06",
+      "version": 1,
+      "title": "問題1-1｜営業費支払",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "営業費支払"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問2(5) 営業費支払",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問2(5) 営業費支払",
+      "groupOrder": 6,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "期中取引5の仕訳を入力。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "営業費",
+            "amount": 180
+          }
+        ],
+        "credit": [
+          {
+            "account": "現金預金",
+            "amount": 180
+          }
+        ]
+      },
+      "explanation": "当期費用。\n借方：{'営業費': 180}／貸方：{'現金預金': 180}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S07",
+      "version": 1,
+      "title": "問題1-1｜前期税金納付",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "前期税金納付"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問2(6) 前期税金納付",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問2(6) 前期税金納付",
+      "groupOrder": 7,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "期中取引6の仕訳を入力。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "未払法人税等",
+            "amount": 12
+          }
+        ],
+        "credit": [
+          {
+            "account": "現金預金",
+            "amount": 12
+          }
+        ]
+      },
+      "explanation": "前期の債務の決済であり当期費用ではない。\n借方：{'未払法人税等': 12}／貸方：{'現金預金': 12}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S08",
+      "version": 1,
+      "title": "問題1-1｜配当決議",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "配当決議"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問2(7) 配当決議",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問2(7) 配当決議",
+      "groupOrder": 8,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "期中取引7の仕訳を入力。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "繰越利益剰余金",
+            "amount": 11
+          }
+        ],
+        "credit": [
+          {
+            "account": "未払配当金",
+            "amount": 10
+          },
+          {
+            "account": "利益準備金",
+            "amount": 1
+          }
+        ]
+      },
+      "explanation": "配当と準備金積立は純資産の処分。\n借方：{'繰越利益剰余金': 11}／貸方：{'未払配当金': 10, '利益準備金': 1}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S09",
+      "version": 1,
+      "title": "問題1-1｜配当支払",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "配当支払"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問2(8) 配当支払",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問2(8) 配当支払",
+      "groupOrder": 9,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "期中取引8の仕訳を入力。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "未払配当金",
+            "amount": 10
+          }
+        ],
+        "credit": [
+          {
+            "account": "現金預金",
+            "amount": 10
+          }
+        ]
+      },
+      "explanation": "決議で認識した債務を決済。\n借方：{'未払配当金': 10}／貸方：{'現金預金': 10}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S10",
+      "version": 1,
+      "title": "問題1-1｜決算整理前残高試算表",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "決算整理前残高試算表"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問3 決算整理前残高試算表",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問3 決算整理前残高試算表",
+      "groupOrder": 10,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "決算整理前残高試算表の全欄を入力してください。控除額はマイナスで入力。",
+      "form": {
+        "cells": [
+          {
+            "key": "c0",
+            "label": "借方｜現金預金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c1",
+            "label": "借方｜売掛金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c2",
+            "label": "借方｜繰越商品",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c3",
+            "label": "借方｜備品",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c4",
+            "label": "借方｜営業費",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c5",
+            "label": "借方｜仕入",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c6",
+            "label": "借方合計",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c7",
+            "label": "貸方｜買掛金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c8",
+            "label": "貸方｜貸倒引当金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c9",
+            "label": "貸方｜減価償却累計額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c10",
+            "label": "貸方｜資本金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c11",
+            "label": "貸方｜利益準備金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c12",
+            "label": "貸方｜繰越利益剰余金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c13",
+            "label": "貸方｜売上",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c14",
+            "label": "貸方合計",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c0": 26,
+          "c1": 200,
+          "c2": 40,
+          "c3": 35,
+          "c4": 192,
+          "c5": 250,
+          "c6": 743,
+          "c7": 103,
+          "c8": 2,
+          "c9": 10,
+          "c10": 100,
+          "c11": 9,
+          "c12": 19,
+          "c13": 500,
+          "c14": 743
+        }
+      },
+      "explanation": "各取引を元帳に転記し、借方残高・貸方残高を集計する。\n借方｜現金預金：26\n借方｜売掛金：200\n借方｜繰越商品：40\n借方｜備品：35\n借方｜営業費：192\n借方｜仕入：250\n借方合計：743\n貸方｜買掛金：103\n貸方｜貸倒引当金：2\n貸方｜減価償却累計額：10\n貸方｜資本金：100\n貸方｜利益準備金：9\n貸方｜繰越利益剰余金：19\n貸方｜売上：500\n貸方合計：743",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S11",
+      "version": 1,
+      "title": "問題1-1｜期首商品の振替",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "期首商品の振替"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問4(1a) 期首商品の振替",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問4(1a) 期首商品の振替",
+      "groupOrder": 11,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "対応する決算整理仕訳を入力。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "仕入",
+            "amount": 40
+          }
+        ],
+        "credit": [
+          {
+            "account": "繰越商品",
+            "amount": 40
+          }
+        ]
+      },
+      "explanation": "期首棚卸を仕入に加える。\n借方：{'仕入': 40}／貸方：{'繰越商品': 40}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S12",
+      "version": 1,
+      "title": "問題1-1｜期末商品の振替",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "期末商品の振替"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問4(1b) 期末商品の振替",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問4(1b) 期末商品の振替",
+      "groupOrder": 12,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "対応する決算整理仕訳を入力。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "繰越商品",
+            "amount": 55
+          }
+        ],
+        "credit": [
+          {
+            "account": "仕入",
+            "amount": 55
+          }
+        ]
+      },
+      "explanation": "期末棚卸を原価から控除。\n借方：{'繰越商品': 55}／貸方：{'仕入': 55}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S13",
+      "version": 1,
+      "title": "問題1-1｜貸倒引当金",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "貸倒引当金"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問4(2) 貸倒引当金",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問4(2) 貸倒引当金",
+      "groupOrder": 13,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "対応する決算整理仕訳を入力。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "貸倒引当金繰入額",
+            "amount": 2
+          }
+        ],
+        "credit": [
+          {
+            "account": "貸倒引当金",
+            "amount": 2
+          }
+        ]
+      },
+      "explanation": "売掛金60+500−360=200。必要額4、既存2との差額2。\n借方：{'貸倒引当金繰入額': 2}／貸方：{'貸倒引当金': 2}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S14",
+      "version": 1,
+      "title": "問題1-1｜備品の減価償却",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "備品の減価償却"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問4(3) 備品の減価償却",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問4(3) 備品の減価償却",
+      "groupOrder": 14,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "対応する決算整理仕訳を入力。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "減価償却費",
+            "amount": 10
+          }
+        ],
+        "credit": [
+          {
+            "account": "減価償却累計額",
+            "amount": 10
+          }
+        ]
+      },
+      "explanation": "(35−10)×40%=10。\n借方：{'減価償却費': 10}／貸方：{'減価償却累計額': 10}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S15",
+      "version": 1,
+      "title": "問題1-1｜営業費の見越し",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "営業費の見越し"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問4(4) 営業費の見越し",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問4(4) 営業費の見越し",
+      "groupOrder": 15,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "対応する決算整理仕訳を入力。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "営業費",
+            "amount": 7
+          }
+        ],
+        "credit": [
+          {
+            "account": "未払営業費",
+            "amount": 7
+          }
+        ]
+      },
+      "explanation": "当期発生分を計上。\n借方：{'営業費': 7}／貸方：{'未払営業費': 7}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S16",
+      "version": 1,
+      "title": "問題1-1｜法人税等",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "法人税等"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問4(5) 法人税等",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問4(5) 法人税等",
+      "groupOrder": 16,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "対応する決算整理仕訳を入力。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "法人税等",
+            "amount": 20
+          }
+        ],
+        "credit": [
+          {
+            "account": "未払法人税等",
+            "amount": 20
+          }
+        ]
+      },
+      "explanation": "当期税額全額を未払計上。\n借方：{'法人税等': 20}／貸方：{'未払法人税等': 20}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S17",
+      "version": 1,
+      "title": "問題1-1｜決算整理後残高試算表",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "決算整理後残高試算表"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問5 決算整理後残高試算表",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問5 決算整理後残高試算表",
+      "groupOrder": 17,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "決算整理後残高試算表の全欄を入力してください。控除額はマイナスで入力。",
+      "form": {
+        "cells": [
+          {
+            "key": "c0",
+            "label": "借方｜現金預金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c1",
+            "label": "借方｜売掛金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c2",
+            "label": "借方｜繰越商品",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c3",
+            "label": "借方｜備品",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c4",
+            "label": "借方｜営業費",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c5",
+            "label": "借方｜仕入",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c6",
+            "label": "借方｜貸倒引当金繰入額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c7",
+            "label": "借方｜減価償却費",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c8",
+            "label": "借方｜法人税等",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c9",
+            "label": "借方合計",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c10",
+            "label": "貸方｜買掛金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c11",
+            "label": "貸方｜未払法人税等",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c12",
+            "label": "貸方｜貸倒引当金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c13",
+            "label": "貸方｜減価償却累計額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c14",
+            "label": "貸方｜資本金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c15",
+            "label": "貸方｜利益準備金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c16",
+            "label": "貸方｜繰越利益剰余金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c17",
+            "label": "貸方｜売上",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c18",
+            "label": "貸方｜未払営業費",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c19",
+            "label": "貸方合計",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c0": 26,
+          "c1": 200,
+          "c2": 55,
+          "c3": 35,
+          "c4": 199,
+          "c5": 235,
+          "c6": 2,
+          "c7": 10,
+          "c8": 20,
+          "c9": 782,
+          "c10": 103,
+          "c11": 20,
+          "c12": 4,
+          "c13": 20,
+          "c14": 100,
+          "c15": 9,
+          "c16": 19,
+          "c17": 500,
+          "c18": 7,
+          "c19": 782
+        }
+      },
+      "explanation": "各取引を元帳に転記し、借方残高・貸方残高を集計する。\n借方｜現金預金：26\n借方｜売掛金：200\n借方｜繰越商品：55\n借方｜備品：35\n借方｜営業費：199\n借方｜仕入：235\n借方｜貸倒引当金繰入額：2\n借方｜減価償却費：10\n借方｜法人税等：20\n借方合計：782\n貸方｜買掛金：103\n貸方｜未払法人税等：20\n貸方｜貸倒引当金：4\n貸方｜減価償却累計額：20\n貸方｜資本金：100\n貸方｜利益準備金：9\n貸方｜繰越利益剰余金：19\n貸方｜売上：500\n貸方｜未払営業費：7\n貸方合計：782",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S18",
+      "version": 1,
+      "title": "問題1-1｜収益の締切",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "収益の締切"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問6 収益の締切",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問6 収益の締切",
+      "groupOrder": 18,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "収益勘定を損益勘定へ振り替える。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "売上",
+            "amount": 500
+          }
+        ],
+        "credit": [
+          {
+            "account": "損益",
+            "amount": 500
+          }
+        ]
+      },
+      "explanation": "売上勘定の貸方残高をゼロにする。\n借方：{'売上': 500}／貸方：{'損益': 500}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S19",
+      "version": 1,
+      "title": "問題1-1｜費用の締切",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "費用の締切"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問6 費用の締切",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問6 費用の締切",
+      "groupOrder": 19,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "全費用勘定を損益勘定へ振り替える。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "損益",
+            "amount": 466
+          }
+        ],
+        "credit": [
+          {
+            "account": "仕入",
+            "amount": 235
+          },
+          {
+            "account": "営業費",
+            "amount": 199
+          },
+          {
+            "account": "貸倒引当金繰入額",
+            "amount": 2
+          },
+          {
+            "account": "減価償却費",
+            "amount": 10
+          },
+          {
+            "account": "法人税等",
+            "amount": 20
+          }
+        ]
+      },
+      "explanation": "各費用の借方残高をゼロにする。\n借方：{'損益': 466}／貸方：{'仕入': 235, '営業費': 199, '貸倒引当金繰入額': 2, '減価償却費': 10, '法人税等': 20}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S20",
+      "version": 1,
+      "title": "問題1-1｜純損益の振替",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "純損益の振替"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問6 純損益の振替",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問6 純損益の振替",
+      "groupOrder": 20,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "損益勘定の残高を繰越利益剰余金へ振り替える。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "損益",
+            "amount": 34
+          }
+        ],
+        "credit": [
+          {
+            "account": "繰越利益剰余金",
+            "amount": 34
+          }
+        ]
+      },
+      "explanation": "500−466=34。\n借方：{'損益': 34}／貸方：{'繰越利益剰余金': 34}",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S21",
+      "version": 1,
+      "title": "問題1-1｜損益勘定",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "損益勘定"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問6 損益勘定",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問6 損益勘定",
+      "groupOrder": 21,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "損益勘定の全欄を入力してください。控除額はマイナスで入力。",
+      "form": {
+        "cells": [
+          {
+            "key": "c0",
+            "label": "借方｜仕入",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c1",
+            "label": "借方｜営業費",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c2",
+            "label": "借方｜貸倒引当金繰入額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c3",
+            "label": "借方｜減価償却費",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c4",
+            "label": "借方｜法人税等",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c5",
+            "label": "借方｜繰越利益剰余金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c6",
+            "label": "借方合計",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c7",
+            "label": "貸方｜売上",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c8",
+            "label": "貸方合計",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c0": 235,
+          "c1": 199,
+          "c2": 2,
+          "c3": 10,
+          "c4": 20,
+          "c5": 34,
+          "c6": 500,
+          "c7": 500,
+          "c8": 500
+        }
+      },
+      "explanation": "費用と利益の合計が収益に一致。\n借方｜仕入：235\n借方｜営業費：199\n借方｜貸倒引当金繰入額：2\n借方｜減価償却費：10\n借方｜法人税等：20\n借方｜繰越利益剰余金：34\n借方合計：500\n貸方｜売上：500\n貸方合計：500",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S22",
+      "version": 1,
+      "title": "問題1-1｜繰越利益剰余金勘定",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "繰越利益剰余金勘定"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問6 繰越利益剰余金勘定",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問6 繰越利益剰余金勘定",
+      "groupOrder": 22,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "繰越利益剰余金勘定の全欄を入力してください。控除額はマイナスで入力。",
+      "form": {
+        "cells": [
+          {
+            "key": "c0",
+            "label": "借方｜配当・積立",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c1",
+            "label": "借方｜次期繰越",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c2",
+            "label": "借方合計",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c3",
+            "label": "貸方｜前期繰越",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c4",
+            "label": "貸方｜損益",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c5",
+            "label": "貸方合計",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c0": 11,
+          "c1": 53,
+          "c2": 64,
+          "c3": 30,
+          "c4": 34,
+          "c5": 64
+        }
+      },
+      "explanation": "30−11+34=53。\n借方｜配当・積立：11\n借方｜次期繰越：53\n借方合計：64\n貸方｜前期繰越：30\n貸方｜損益：34\n貸方合計：64",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S23",
+      "version": 1,
+      "title": "問題1-1｜繰越試算表",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "繰越試算表"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問6 繰越試算表",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S24",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問6 繰越試算表",
+      "groupOrder": 23,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "繰越試算表の全欄を入力してください。控除額はマイナスで入力。",
+      "form": {
+        "cells": [
+          {
+            "key": "c0",
+            "label": "借方｜現金預金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c1",
+            "label": "借方｜売掛金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c2",
+            "label": "借方｜繰越商品",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c3",
+            "label": "借方｜備品",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c4",
+            "label": "借方合計",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c5",
+            "label": "貸方｜買掛金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c6",
+            "label": "貸方｜未払法人税等",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c7",
+            "label": "貸方｜貸倒引当金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c8",
+            "label": "貸方｜減価償却累計額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c9",
+            "label": "貸方｜資本金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c10",
+            "label": "貸方｜利益準備金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c11",
+            "label": "貸方｜繰越利益剰余金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c12",
+            "label": "貸方｜未払営業費",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c13",
+            "label": "貸方合計",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c0": 26,
+          "c1": 200,
+          "c2": 55,
+          "c3": 35,
+          "c4": 316,
+          "c5": 103,
+          "c6": 20,
+          "c7": 4,
+          "c8": 20,
+          "c9": 100,
+          "c10": 9,
+          "c11": 53,
+          "c12": 7,
+          "c13": 316
+        }
+      },
+      "explanation": "各取引を元帳に転記し、借方残高・貸方残高を集計する。\n借方｜現金預金：26\n借方｜売掛金：200\n借方｜繰越商品：55\n借方｜備品：35\n借方合計：316\n貸方｜買掛金：103\n貸方｜未払法人税等：20\n貸方｜貸倒引当金：4\n貸方｜減価償却累計額：20\n貸方｜資本金：100\n貸方｜利益準備金：9\n貸方｜繰越利益剰余金：53\n貸方｜未払営業費：7\n貸方合計：316",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S24",
+      "version": 1,
+      "title": "問題1-1｜貸借対照表",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "貸借対照表"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問7 貸借対照表",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S25"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問7 貸借対照表",
+      "groupOrder": 24,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "貸借対照表の全欄を入力してください。控除額はマイナスで入力。",
+      "form": {
+        "cells": [
+          {
+            "key": "c0",
+            "label": "現金預金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c1",
+            "label": "売掛金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c2",
+            "label": "貸倒引当金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c3",
+            "label": "商品",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c4",
+            "label": "備品",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c5",
+            "label": "減価償却累計額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c6",
+            "label": "資産合計",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c7",
+            "label": "買掛金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c8",
+            "label": "未払法人税等",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c9",
+            "label": "未払費用",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c10",
+            "label": "資本金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c11",
+            "label": "利益準備金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c12",
+            "label": "繰越利益剰余金",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c13",
+            "label": "負債・純資産合計",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c0": 26,
+          "c1": 200,
+          "c2": -4,
+          "c3": 55,
+          "c4": 35,
+          "c5": -20,
+          "c6": 292,
+          "c7": 103,
+          "c8": 20,
+          "c9": 7,
+          "c10": 100,
+          "c11": 9,
+          "c12": 53,
+          "c13": 292
+        }
+      },
+      "explanation": "評価勘定は資産の控除。未払営業費は未払費用として表示。\n現金預金：26\n売掛金：200\n貸倒引当金：-4\n商品：55\n備品：35\n減価償却累計額：-20\n資産合計：292\n買掛金：103\n未払法人税等：20\n未払費用：7\n資本金：100\n利益準備金：9\n繰越利益剰余金：53\n負債・純資産合計：292",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-1-1-S25",
+      "version": 1,
+      "title": "問題1-1｜損益計算書",
+      "subject": "商業簿記・会計学",
+      "topic": "簿記の一巡",
+      "tags": [
+        "損益計算書"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+        "chapter": "第1章 簿記の全体像",
+        "bookPage": 2,
+        "pdfPage": 16,
+        "bookPages": "2–10",
+        "pdfPages": "16–24",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題1-1",
+        "sourceTopic": "簿記の一巡",
+        "covered": "問7 損益計算書",
+        "missing": "なし（現行試験基準の確認は別途）",
+        "coverage": "完全変換（教材全7設問と照合）",
+        "relatedIds": [
+          "CPA-WB1-1-1-S01",
+          "CPA-WB1-1-1-S02",
+          "CPA-WB1-1-1-S03",
+          "CPA-WB1-1-1-S04",
+          "CPA-WB1-1-1-S05",
+          "CPA-WB1-1-1-S06",
+          "CPA-WB1-1-1-S07",
+          "CPA-WB1-1-1-S08",
+          "CPA-WB1-1-1-S09",
+          "CPA-WB1-1-1-S10",
+          "CPA-WB1-1-1-S11",
+          "CPA-WB1-1-1-S12",
+          "CPA-WB1-1-1-S13",
+          "CPA-WB1-1-1-S14",
+          "CPA-WB1-1-1-S15",
+          "CPA-WB1-1-1-S16",
+          "CPA-WB1-1-1-S17",
+          "CPA-WB1-1-1-S18",
+          "CPA-WB1-1-1-S19",
+          "CPA-WB1-1-1-S20",
+          "CPA-WB1-1-1-S21",
+          "CPA-WB1-1-1-S22",
+          "CPA-WB1-1-1-S23",
+          "CPA-WB1-1-1-S24"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-1-1",
+      "sourceSubquestion": "問7 損益計算書",
+      "groupOrder": 25,
+      "standardStatus": "教材記載基準／2026年試験適用未照合",
+      "verification": "教材全設問照合・変更数値の元帳再計算済／現行試験適用未確認",
+      "prompt": "損益計算書の全欄を入力してください。控除額はマイナスで入力。",
+      "form": {
+        "cells": [
+          {
+            "key": "c0",
+            "label": "売上高",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c1",
+            "label": "期首商品棚卸高",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c2",
+            "label": "当期商品仕入高",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c3",
+            "label": "商品小計",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c4",
+            "label": "期末商品棚卸高",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c5",
+            "label": "売上原価",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c6",
+            "label": "売上総利益",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c7",
+            "label": "貸倒引当金繰入額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c8",
+            "label": "減価償却費",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c9",
+            "label": "営業費",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c10",
+            "label": "販管費合計",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c11",
+            "label": "税引前当期純利益",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c12",
+            "label": "法人税等",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "c13",
+            "label": "当期純利益",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c0": 500,
+          "c1": 40,
+          "c2": 250,
+          "c3": 290,
+          "c4": 55,
+          "c5": 235,
+          "c6": 265,
+          "c7": 2,
+          "c8": 10,
+          "c9": 199,
+          "c10": 211,
+          "c11": 54,
+          "c12": 20,
+          "c13": 34
+        }
+      },
+      "explanation": "売上原価40+250−55=235、販管費2+10+199=211、税引前265−211=54、純利益54−20=34。\n売上高：500\n期首商品棚卸高：40\n当期商品仕入高：250\n商品小計：290\n期末商品棚卸高：55\n売上原価：235\n売上総利益：265\n貸倒引当金繰入額：2\n減価償却費：10\n営業費：199\n販管費合計：211\n税引前当期純利益：54\n法人税等：20\n当期純利益：34",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
     }
   ],
   "archivePolicy": "Legacy items retained with archived=true; excluded from normal study."
