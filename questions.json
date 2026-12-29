@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "0.51.0",
+  "datasetVersion": "0.54.0",
   "questions": [
     {
       "id": "CPA1-C04-E03-R01",
@@ -45503,6 +45503,479 @@
       "explanation": "原則として長期・短期を問わず決算時の為替相場で換算する。流動・固定の表示区分に使う一年基準とは別の論点である。",
       "created": "2026-12-29",
       "updated": "2026-12-29"
+    },
+    {
+      "id": "CPA-WB1-18-1-S01",
+      "version": 1,
+      "title": "問題18-1｜償却原価法",
+      "subject": "商業簿記・会計学",
+      "topic": "社債",
+      "tags": [
+        "社債",
+        "償却原価法"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-18-1",
+        "chapter": "第18章 社債",
+        "bookPage": 204,
+        "pdfPage": 218,
+        "bookPages": "204–205",
+        "pdfPages": "218–219",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題18-1",
+        "sourceTopic": "社債①（定額法）",
+        "covered": "償却原価法",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-18-1-S02",
+          "CPA-WB1-18-1-S03",
+          "CPA-WB1-18-1-S04"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-18-1",
+      "sourceSubquestion": "償却原価法",
+      "groupOrder": 1,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期の償却原価法による決算整理仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "社債利息",
+            "amount": 2
+          }
+        ],
+        "credit": [
+          {
+            "account": "社債",
+            "amount": 2
+          }
+        ]
+      },
+      "explanation": "発行差額200×4%=8。4年で定額償却するため当期12か月分は2。",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "sharedMaterial": "金額単位：千円（発行単価のみ円）。X7年3月末決算。整理前残高は社債発行費8.125（借方）、社債利息4.5（借方）、社債193.5（貸方）。X5年7月1日に額面200の社債を額面100円につき96円で発行。年利3%、利払日は6月末・12月末、償還期間4年。定額法による償却原価法を適用。発行費は発行時に繰延資産とし、規定の最長期間で定額償却する。月割計算。"
+    },
+    {
+      "id": "CPA-WB1-18-1-S02",
+      "version": 1,
+      "title": "問題18-1｜未払利息",
+      "subject": "商業簿記・会計学",
+      "topic": "社債",
+      "tags": [
+        "社債",
+        "未払利息"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-18-1",
+        "chapter": "第18章 社債",
+        "bookPage": 204,
+        "pdfPage": 218,
+        "bookPages": "204–205",
+        "pdfPages": "218–219",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題18-1",
+        "sourceTopic": "社債①（定額法）",
+        "covered": "未払利息",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-18-1-S01",
+          "CPA-WB1-18-1-S03",
+          "CPA-WB1-18-1-S04"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-18-1",
+      "sourceSubquestion": "未払利息",
+      "groupOrder": 2,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "決算日に必要な利息の見越し仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "社債利息",
+            "amount": 1.5
+          }
+        ],
+        "credit": [
+          {
+            "account": "未払社債利息",
+            "amount": 1.5
+          }
+        ]
+      },
+      "explanation": "最終利払日から3か月分。200×3%×3/12=1.5。",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "sharedMaterial": "金額単位：千円（発行単価のみ円）。X7年3月末決算。整理前残高は社債発行費8.125（借方）、社債利息4.5（借方）、社債193.5（貸方）。X5年7月1日に額面200の社債を額面100円につき96円で発行。年利3%、利払日は6月末・12月末、償還期間4年。定額法による償却原価法を適用。発行費は発行時に繰延資産とし、規定の最長期間で定額償却する。月割計算。"
+    },
+    {
+      "id": "CPA-WB1-18-1-S03",
+      "version": 1,
+      "title": "問題18-1｜発行費償却",
+      "subject": "商業簿記・会計学",
+      "topic": "社債",
+      "tags": [
+        "社債",
+        "発行費償却"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-18-1",
+        "chapter": "第18章 社債",
+        "bookPage": 204,
+        "pdfPage": 218,
+        "bookPages": "204–205",
+        "pdfPages": "218–219",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題18-1",
+        "sourceTopic": "社債①（定額法）",
+        "covered": "発行費償却",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-18-1-S01",
+          "CPA-WB1-18-1-S02",
+          "CPA-WB1-18-1-S04"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-18-1",
+      "sourceSubquestion": "発行費償却",
+      "groupOrder": 3,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "社債発行費の当期償却仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "社債発行費償却",
+            "amount": 2.5
+          }
+        ],
+        "credit": [
+          {
+            "account": "社債発行費",
+            "amount": 2.5
+          }
+        ]
+      },
+      "explanation": "償還期間48か月のうち前期9か月経過。残存39か月に対し8.125×12/39=2.5。",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "sharedMaterial": "金額単位：千円（発行単価のみ円）。X7年3月末決算。整理前残高は社債発行費8.125（借方）、社債利息4.5（借方）、社債193.5（貸方）。X5年7月1日に額面200の社債を額面100円につき96円で発行。年利3%、利払日は6月末・12月末、償還期間4年。定額法による償却原価法を適用。発行費は発行時に繰延資産とし、規定の最長期間で定額償却する。月割計算。"
+    },
+    {
+      "id": "CPA-WB1-18-1-S04",
+      "version": 1,
+      "title": "問題18-1｜後T/B",
+      "subject": "商業簿記・会計学",
+      "topic": "社債",
+      "tags": [
+        "社債",
+        "後T/B"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-18-1",
+        "chapter": "第18章 社債",
+        "bookPage": 204,
+        "pdfPage": 218,
+        "bookPages": "204–205",
+        "pdfPages": "218–219",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題18-1",
+        "sourceTopic": "社債①（定額法）",
+        "covered": "後T/B",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-18-1-S01",
+          "CPA-WB1-18-1-S02",
+          "CPA-WB1-18-1-S03"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-18-1",
+      "sourceSubquestion": "後T/B",
+      "groupOrder": 4,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "決算整理後残高試算表の5欄を埋める（千円）。",
+      "form": {
+        "cells": [
+          {
+            "key": "v0",
+            "label": "借方：社債発行費",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "v1",
+            "label": "借方：社債利息",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "v2",
+            "label": "借方：社債発行費償却",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "v3",
+            "label": "貸方：未払社債利息",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "v4",
+            "label": "貸方：社債",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "v0": 5.625,
+          "v1": 8,
+          "v2": 2.5,
+          "v3": 1.5,
+          "v4": 195.5
+        }
+      },
+      "explanation": "発行費8.125−2.5=5.625、利息4.5+2+1.5=8、社債193.5+2=195.5。償却費2.5、未払利息1.5を計上。",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "sharedMaterial": "金額単位：千円（発行単価のみ円）。X7年3月末決算。整理前残高は社債発行費8.125（借方）、社債利息4.5（借方）、社債193.5（貸方）。X5年7月1日に額面200の社債を額面100円につき96円で発行。年利3%、利払日は6月末・12月末、償還期間4年。定額法による償却原価法を適用。発行費は発行時に繰延資産とし、規定の最長期間で定額償却する。月割計算。"
+    },
+    {
+      "id": "CPA-WB1-18-2-S01",
+      "version": 1,
+      "title": "問題18-2｜仮払金修正",
+      "subject": "商業簿記・会計学",
+      "topic": "社債",
+      "tags": [
+        "社債",
+        "仮払金修正"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-18-2",
+        "chapter": "第18章 社債",
+        "bookPage": 206,
+        "pdfPage": 220,
+        "bookPages": "206–207",
+        "pdfPages": "220–221",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題18-2",
+        "sourceTopic": "社債②（利息法）",
+        "covered": "仮払金修正",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-18-2-S02",
+          "CPA-WB1-18-2-S03"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-18-2",
+      "sourceSubquestion": "仮払金修正",
+      "groupOrder": 1,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "X6年12月末の利払に関する修正仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "社債利息",
+            "amount": 3.926
+          }
+        ],
+        "credit": [
+          {
+            "account": "仮払金",
+            "amount": 3
+          },
+          {
+            "account": "社債",
+            "amount": 0.926
+          }
+        ]
+      },
+      "explanation": "実効利息192×4.09%×6/12=3.926（丸め）。クーポン200×3%×6/12=3。差額0.926を社債に加算。",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "sharedMaterial": "金額単位：千円（発行単価は円）。X7年3月末決算。整理前残高は仮払金3、社債192。X6年7月1日に額面200の社債を額面100円につき96円で発行。年クーポン利率3%、実効利子率4.09%、利払日は6月末・12月末、償還期間4年。利息法を適用。当期支払利息は仮払金処理済み。月割計算し、0.001千円未満を四捨五入する。"
+    },
+    {
+      "id": "CPA-WB1-18-2-S02",
+      "version": 1,
+      "title": "問題18-2｜決算整理",
+      "subject": "商業簿記・会計学",
+      "topic": "社債",
+      "tags": [
+        "社債",
+        "決算整理"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-18-2",
+        "chapter": "第18章 社債",
+        "bookPage": 206,
+        "pdfPage": 220,
+        "bookPages": "206–207",
+        "pdfPages": "220–221",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題18-2",
+        "sourceTopic": "社債②（利息法）",
+        "covered": "決算整理",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-18-2-S01",
+          "CPA-WB1-18-2-S03"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-18-2",
+      "sourceSubquestion": "決算整理",
+      "groupOrder": 2,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "X7年3月末の決算整理仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "社債利息",
+            "amount": 1.973
+          }
+        ],
+        "credit": [
+          {
+            "account": "未払社債利息",
+            "amount": 1.5
+          },
+          {
+            "account": "社債",
+            "amount": 0.473
+          }
+        ]
+      },
+      "explanation": "更新後簿価192.926×4.09%×3/12=1.973（丸め）。クーポン見越額200×3%×3/12=1.5。差額0.473を社債に加算。",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "sharedMaterial": "金額単位：千円（発行単価は円）。X7年3月末決算。整理前残高は仮払金3、社債192。X6年7月1日に額面200の社債を額面100円につき96円で発行。年クーポン利率3%、実効利子率4.09%、利払日は6月末・12月末、償還期間4年。利息法を適用。当期支払利息は仮払金処理済み。月割計算し、0.001千円未満を四捨五入する。"
+    },
+    {
+      "id": "CPA-WB1-18-2-S03",
+      "version": 1,
+      "title": "問題18-2｜後T/B",
+      "subject": "商業簿記・会計学",
+      "topic": "社債",
+      "tags": [
+        "社債",
+        "後T/B"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-18-2",
+        "chapter": "第18章 社債",
+        "bookPage": 206,
+        "pdfPage": 220,
+        "bookPages": "206–207",
+        "pdfPages": "220–221",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題18-2",
+        "sourceTopic": "社債②（利息法）",
+        "covered": "後T/B",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-18-2-S01",
+          "CPA-WB1-18-2-S02"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-18-2",
+      "sourceSubquestion": "後T/B",
+      "groupOrder": 3,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "決算整理後残高試算表の3欄を埋める（千円）。",
+      "form": {
+        "cells": [
+          {
+            "key": "v0",
+            "label": "借方：社債利息",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "v1",
+            "label": "貸方：未払社債利息",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "v2",
+            "label": "貸方：社債",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "v0": 5.899,
+          "v1": 1.5,
+          "v2": 193.399
+        }
+      },
+      "explanation": "社債利息3.926+1.973=5.899、未払利息1.5、社債192+0.926+0.473=193.399。仮払金は消去済み。",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "sharedMaterial": "金額単位：千円（発行単価は円）。X7年3月末決算。整理前残高は仮払金3、社債192。X6年7月1日に額面200の社債を額面100円につき96円で発行。年クーポン利率3%、実効利子率4.09%、利払日は6月末・12月末、償還期間4年。利息法を適用。当期支払利息は仮払金処理済み。月割計算し、0.001千円未満を四捨五入する。"
     }
   ],
   "archivePolicy": "Legacy items retained with archived=true; excluded from normal study."
