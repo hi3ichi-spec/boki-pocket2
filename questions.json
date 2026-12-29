@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "0.4.0",
+  "datasetVersion": "0.5.0",
   "questions": [
     {
       "id": "CPA1-C04-E03-R01",
@@ -6061,6 +6061,1853 @@
       "created": "2026-12-13",
       "updated": "2026-12-13",
       "sharedMaterial": "共通資料｜X2年4月1日～X3年3月31日。金額は演習単位。\n期首借方：現金預金 58、売掛金 60、繰越商品 40、前払営業費 12、備品 35\n期首貸方：買掛金 43、未払法人税等 12、貸倒引当金 2、減価償却累計額 10、資本金 100、利益準備金 8、繰越利益剰余金 30\n期中：①掛仕入250、②掛売上500、③売掛金360を現金預金で回収、④買掛金190を現金預金で決済、⑤営業費180を現金預金で支払、⑥前期の法人税等12を現金預金で納付、⑦6月28日に配当10と利益準備金1を決議、⑧配当10を現金預金で支払。\n決算：期末商品55（仕入勘定で原価集計）、売掛金残高の2%を差額補充法で引当、備品は定率法40%・残存価額ゼロ・耐用年数5年、未払営業費7、法人税等20（中間納付なし）。"
+    },
+    {
+      "id": "CPA-WB1-2-3-S01",
+      "version": 1,
+      "title": "問題2-3｜総額表示",
+      "subject": "商業簿記・会計学",
+      "topic": "損益計算書原則",
+      "tags": [
+        "総額表示"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-3",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 16,
+        "pdfPage": 30,
+        "bookPages": "16–17",
+        "pdfPages": "30–31",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-3",
+        "sourceTopic": "損益計算書原則",
+        "covered": "総額表示",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-3-S02",
+          "CPA-WB1-2-3-S03",
+          "CPA-WB1-2-3-S04",
+          "CPA-WB1-2-3-S05",
+          "CPA-WB1-2-3-S06",
+          "CPA-WB1-2-3-S07"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-3",
+      "sourceSubquestion": "⑴〜⑺：1",
+      "groupOrder": 1,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "P/Lは読みやすさを優先し、収入と費用をなるべく差引額で表示することを原則とする。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "原則は収益・費用の総額表示。直接相殺すると取引規模が見えなくなる。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-3-S02",
+      "version": 1,
+      "title": "問題2-3｜損益の区分",
+      "subject": "商業簿記・会計学",
+      "topic": "損益計算書原則",
+      "tags": [
+        "損益の区分"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-3",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 16,
+        "pdfPage": 30,
+        "bookPages": "16–17",
+        "pdfPages": "30–31",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-3",
+        "sourceTopic": "損益計算書原則",
+        "covered": "損益の区分",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-3-S01",
+          "CPA-WB1-2-3-S03",
+          "CPA-WB1-2-3-S04",
+          "CPA-WB1-2-3-S05",
+          "CPA-WB1-2-3-S06",
+          "CPA-WB1-2-3-S07"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-3",
+      "sourceSubquestion": "⑴〜⑺：2",
+      "groupOrder": 2,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "損益の計算を営業、経常、純損益の３区分に分ける。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "○"
+      },
+      "explanation": "企業会計原則ではこの３区分で段階的に損益を計算する。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-3-S03",
+      "version": 1,
+      "title": "問題2-3｜経常損益と特別損益",
+      "subject": "商業簿記・会計学",
+      "topic": "損益計算書原則",
+      "tags": [
+        "経常損益と特別損益"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-3",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 16,
+        "pdfPage": 30,
+        "bookPages": "16–17",
+        "pdfPages": "30–31",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-3",
+        "sourceTopic": "損益計算書原則",
+        "covered": "経常損益と特別損益",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-3-S01",
+          "CPA-WB1-2-3-S02",
+          "CPA-WB1-2-3-S04",
+          "CPA-WB1-2-3-S05",
+          "CPA-WB1-2-3-S06",
+          "CPA-WB1-2-3-S07"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-3",
+      "sourceSubquestion": "⑴〜⑺：3",
+      "groupOrder": 3,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "通常の営業外損益と臨時・異常な固定資産売却損益は、どちらも経常利益の計算に含める。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "利息などは営業外損益。臨時異常な特別損益は純損益計算の区分で扱う。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-3-S04",
+      "version": 1,
+      "title": "問題2-3｜主たる事業の収益表示",
+      "subject": "商業簿記・会計学",
+      "topic": "損益計算書原則",
+      "tags": [
+        "主たる事業の収益表示"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-3",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 16,
+        "pdfPage": 30,
+        "bookPages": "16–17",
+        "pdfPages": "30–31",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-3",
+        "sourceTopic": "損益計算書原則",
+        "covered": "主たる事業の収益表示",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-3-S01",
+          "CPA-WB1-2-3-S02",
+          "CPA-WB1-2-3-S03",
+          "CPA-WB1-2-3-S05",
+          "CPA-WB1-2-3-S06",
+          "CPA-WB1-2-3-S07"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-3",
+      "sourceSubquestion": "⑴〜⑺：4",
+      "groupOrder": 4,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "物品販売とサービス提供がともに主力事業なら、その営業収益は区別して表示する。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "○"
+      },
+      "explanation": "収益の性質を明確にするため商品売上と役務による営業収益を区別する。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-3-S05",
+      "version": 1,
+      "title": "問題2-3｜費用収益対応",
+      "subject": "商業簿記・会計学",
+      "topic": "損益計算書原則",
+      "tags": [
+        "費用収益対応"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-3",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 16,
+        "pdfPage": 30,
+        "bookPages": "16–17",
+        "pdfPages": "30–31",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-3",
+        "sourceTopic": "損益計算書原則",
+        "covered": "費用収益対応",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-3-S01",
+          "CPA-WB1-2-3-S02",
+          "CPA-WB1-2-3-S03",
+          "CPA-WB1-2-3-S04",
+          "CPA-WB1-2-3-S06",
+          "CPA-WB1-2-3-S07"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-3",
+      "sourceSubquestion": "⑴〜⑺：5",
+      "groupOrder": 5,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "発生源泉ごとに費用・収益を分類し、関連する費用と収益を対応させて表示する。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "○"
+      },
+      "explanation": "表示上も費用収益対応の関係を明確にする。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-3-S06",
+      "version": 1,
+      "title": "問題2-3｜期間配分",
+      "subject": "商業簿記・会計学",
+      "topic": "損益計算書原則",
+      "tags": [
+        "期間配分"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-3",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 16,
+        "pdfPage": 30,
+        "bookPages": "16–17",
+        "pdfPages": "30–31",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-3",
+        "sourceTopic": "損益計算書原則",
+        "covered": "期間配分",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-3-S01",
+          "CPA-WB1-2-3-S02",
+          "CPA-WB1-2-3-S03",
+          "CPA-WB1-2-3-S04",
+          "CPA-WB1-2-3-S05",
+          "CPA-WB1-2-3-S07"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-3",
+      "sourceSubquestion": "⑴〜⑺：6",
+      "groupOrder": 6,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "発生期間に損益を割り当てる場合、基礎となる現金の出入りは当期分に限定される。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "過去および将来の支出・収入も考慮し、発生した期間に配分する。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-3-S07",
+      "version": 1,
+      "title": "問題2-3｜経過勘定",
+      "subject": "商業簿記・会計学",
+      "topic": "損益計算書原則",
+      "tags": [
+        "経過勘定"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-3",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 16,
+        "pdfPage": 30,
+        "bookPages": "16–17",
+        "pdfPages": "30–31",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-3",
+        "sourceTopic": "損益計算書原則",
+        "covered": "経過勘定",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-3-S01",
+          "CPA-WB1-2-3-S02",
+          "CPA-WB1-2-3-S03",
+          "CPA-WB1-2-3-S04",
+          "CPA-WB1-2-3-S05",
+          "CPA-WB1-2-3-S06"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-3",
+      "sourceSubquestion": "⑴〜⑺：7",
+      "groupOrder": 7,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "決算時には前払費用と前受収益を当期損益へ加え、未払費用と未収収益は当期損益から外す。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "逆。次期分の前払・前受を除き、当期分の未払・未収を計上する。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-4-S01",
+      "version": 1,
+      "title": "問題2-4｜網羅性と重要性",
+      "subject": "商業簿記・会計学",
+      "topic": "貸借対照表原則",
+      "tags": [
+        "網羅性と重要性"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-4",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 18,
+        "pdfPage": 32,
+        "bookPages": "18–19",
+        "pdfPages": "32–33",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-4",
+        "sourceTopic": "貸借対照表原則",
+        "covered": "網羅性と重要性",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-4-S02",
+          "CPA-WB1-2-4-S03",
+          "CPA-WB1-2-4-S04",
+          "CPA-WB1-2-4-S05",
+          "CPA-WB1-2-4-S06"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-4",
+      "sourceSubquestion": "⑴〜⑹：1",
+      "groupOrder": 1,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "決算日時点の資産・負債・資本をB/Sに記載するのが原則だが、正規の簿記・重要性の原則によって認められる簿外資産・負債は除外できる。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "○"
+      },
+      "explanation": "企業会計原則における網羅性と例外の関係。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-4-S02",
+      "version": 1,
+      "title": "問題2-4｜前払費用と前受収益",
+      "subject": "商業簿記・会計学",
+      "topic": "貸借対照表原則",
+      "tags": [
+        "前払費用と前受収益"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-4",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 18,
+        "pdfPage": 32,
+        "bookPages": "18–19",
+        "pdfPages": "32–33",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-4",
+        "sourceTopic": "貸借対照表原則",
+        "covered": "前払費用と前受収益",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-4-S01",
+          "CPA-WB1-2-4-S03",
+          "CPA-WB1-2-4-S04",
+          "CPA-WB1-2-4-S05",
+          "CPA-WB1-2-4-S06"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-4",
+      "sourceSubquestion": "⑴〜⑹：2",
+      "groupOrder": 2,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "企業会計原則のこの教材での扱いでは、前払費用も前受収益も一年基準で流動・固定に区別する。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "教材の企業会計原則の整理では、前払費用は一年基準、前受収益はすべて流動負債。現行の個別基準の表示判断とは区別する。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-4-S03",
+      "version": 1,
+      "title": "問題2-4｜流動・固定分類",
+      "subject": "商業簿記・会計学",
+      "topic": "貸借対照表原則",
+      "tags": [
+        "流動・固定分類"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-4",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 18,
+        "pdfPage": 32,
+        "bookPages": "18–19",
+        "pdfPages": "32–33",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-4",
+        "sourceTopic": "貸借対照表原則",
+        "covered": "流動・固定分類",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-4-S01",
+          "CPA-WB1-2-4-S02",
+          "CPA-WB1-2-4-S04",
+          "CPA-WB1-2-4-S05",
+          "CPA-WB1-2-4-S06"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-4",
+      "sourceSubquestion": "⑴〜⑹：3",
+      "groupOrder": 3,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "流動と固定を判断する基準は一年基準だけである。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "正常営業循環基準もある。営業循環に属する項目はその基準で判断する。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-4-S04",
+      "version": 1,
+      "title": "問題2-4｜将来期間に属する費用",
+      "subject": "商業簿記・会計学",
+      "topic": "貸借対照表原則",
+      "tags": [
+        "将来期間に属する費用"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-4",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 18,
+        "pdfPage": 32,
+        "bookPages": "18–19",
+        "pdfPages": "32–33",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-4",
+        "sourceTopic": "貸借対照表原則",
+        "covered": "将来期間に属する費用",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-4-S01",
+          "CPA-WB1-2-4-S02",
+          "CPA-WB1-2-4-S03",
+          "CPA-WB1-2-4-S05",
+          "CPA-WB1-2-4-S06"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-4",
+      "sourceSubquestion": "⑴〜⑹：4",
+      "groupOrder": 4,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "今期の支出のうち将来に配分する費用は、B/Sの負債に計上する。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "前払費用などは資産。将来期間に費用化する。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-4-S05",
+      "version": 1,
+      "title": "問題2-4｜流動性配列法",
+      "subject": "商業簿記・会計学",
+      "topic": "貸借対照表原則",
+      "tags": [
+        "流動性配列法"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-4",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 18,
+        "pdfPage": 32,
+        "bookPages": "18–19",
+        "pdfPages": "32–33",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-4",
+        "sourceTopic": "貸借対照表原則",
+        "covered": "流動性配列法",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-4-S01",
+          "CPA-WB1-2-4-S02",
+          "CPA-WB1-2-4-S03",
+          "CPA-WB1-2-4-S04",
+          "CPA-WB1-2-4-S06"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-4",
+      "sourceSubquestion": "⑴〜⑹：5",
+      "groupOrder": 5,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "流動性配列法では、現金化しにくい資産と返済期日が遠い負債を先に並べる。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "原則は換金性が高い資産、返済期限が近い負債から表示する。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-4-S06",
+      "version": 1,
+      "title": "問題2-4｜費用性資産の評価",
+      "subject": "商業簿記・会計学",
+      "topic": "貸借対照表原則",
+      "tags": [
+        "費用性資産の評価"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-4",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 18,
+        "pdfPage": 32,
+        "bookPages": "18–19",
+        "pdfPages": "32–33",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-4",
+        "sourceTopic": "貸借対照表原則",
+        "covered": "費用性資産の評価",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-4-S01",
+          "CPA-WB1-2-4-S02",
+          "CPA-WB1-2-4-S03",
+          "CPA-WB1-2-4-S04",
+          "CPA-WB1-2-4-S05"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-4",
+      "sourceSubquestion": "⑴〜⑹：6",
+      "groupOrder": 6,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "棚卸資産・建物・ソフトウェアなどの費用性資産を評価する際、原則は決算日時点の時価である。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "原則は取得原価。収益性低下や減損などの例外的処理は別途考慮する。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-5-S01",
+      "version": 1,
+      "title": "問題2-5｜財務報告の目的",
+      "subject": "商業簿記・会計学",
+      "topic": "財務会計の概念フレームワーク",
+      "tags": [
+        "財務報告の目的"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-5",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 20,
+        "pdfPage": 34,
+        "bookPages": "20–21",
+        "pdfPages": "34–35",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-5",
+        "sourceTopic": "財務会計の概念フレームワーク",
+        "covered": "財務報告の目的",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-5-S02",
+          "CPA-WB1-2-5-S03",
+          "CPA-WB1-2-5-S04",
+          "CPA-WB1-2-5-S05"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-5",
+      "sourceSubquestion": "⑴ 空欄1",
+      "groupOrder": 1,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "投資家の判断に役立つように、財務報告は投資の成果に加え何を測定し開示するか。概念フレームワークの用語で答える。",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する用語",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "投資のポジション"
+        }
+      },
+      "explanation": "財務報告は投資のポジションとその成果を測定・開示する。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-5-S02",
+      "version": 1,
+      "title": "問題2-5｜会計情報の特性",
+      "subject": "商業簿記・会計学",
+      "topic": "財務会計の概念フレームワーク",
+      "tags": [
+        "会計情報の特性"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-5",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 20,
+        "pdfPage": 34,
+        "bookPages": "20–21",
+        "pdfPages": "34–35",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-5",
+        "sourceTopic": "財務会計の概念フレームワーク",
+        "covered": "会計情報の特性",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-5-S01",
+          "CPA-WB1-2-5-S03",
+          "CPA-WB1-2-5-S04",
+          "CPA-WB1-2-5-S05"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-5",
+      "sourceSubquestion": "⑵ 空欄2",
+      "groupOrder": 2,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "投資家の判断に役立つという会計情報の基本的な特性を何というか。",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する用語",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "意思決定有用性"
+        }
+      },
+      "explanation": "投資家の意思決定への有用性が基本的な特性となる。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-5-S03",
+      "version": 1,
+      "title": "問題2-5｜構成要素の定義",
+      "subject": "商業簿記・会計学",
+      "topic": "財務会計の概念フレームワーク",
+      "tags": [
+        "構成要素の定義"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-5",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 20,
+        "pdfPage": 34,
+        "bookPages": "20–21",
+        "pdfPages": "34–35",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-5",
+        "sourceTopic": "財務会計の概念フレームワーク",
+        "covered": "構成要素の定義",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-5-S01",
+          "CPA-WB1-2-5-S02",
+          "CPA-WB1-2-5-S04",
+          "CPA-WB1-2-5-S05"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-5",
+      "sourceSubquestion": "⑶ 空欄3",
+      "groupOrder": 3,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "収益・費用よりも資産・負債を中心に財務諸表の構成要素を定義する方法の名称を答える。",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する用語",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "資産負債アプローチ"
+        }
+      },
+      "explanation": "資産・負債の定義を起点とするアプローチ。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-5-S04",
+      "version": 1,
+      "title": "問題2-5｜資産の要件",
+      "subject": "商業簿記・会計学",
+      "topic": "財務会計の概念フレームワーク",
+      "tags": [
+        "資産の要件"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-5",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 20,
+        "pdfPage": 34,
+        "bookPages": "20–21",
+        "pdfPages": "34–35",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-5",
+        "sourceTopic": "財務会計の概念フレームワーク",
+        "covered": "資産の要件",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-5-S01",
+          "CPA-WB1-2-5-S02",
+          "CPA-WB1-2-5-S03",
+          "CPA-WB1-2-5-S05"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-5",
+      "sourceSubquestion": "⑷ 空欄4",
+      "groupOrder": 4,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "過去の事象に由来する資源について、資産の定義が企業に求める状態は何か。漢字２字で答える。",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する用語",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "支配"
+        }
+      },
+      "explanation": "単なる法的所有ではなく報告主体による支配が要点。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-2-5-S05",
+      "version": 1,
+      "title": "問題2-5｜資産の定義",
+      "subject": "商業簿記・会計学",
+      "topic": "財務会計の概念フレームワーク",
+      "tags": [
+        "資産の定義"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-2-5",
+        "chapter": "第2章 企業会計原則等",
+        "bookPage": 20,
+        "pdfPage": 34,
+        "bookPages": "20–21",
+        "pdfPages": "34–35",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題2-5",
+        "sourceTopic": "財務会計の概念フレームワーク",
+        "covered": "資産の定義",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-2-5-S01",
+          "CPA-WB1-2-5-S02",
+          "CPA-WB1-2-5-S03",
+          "CPA-WB1-2-5-S04"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-2-5",
+      "sourceSubquestion": "⑷ 空欄5",
+      "groupOrder": 5,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "概念フレームワークでは、過去の事象を原因として企業が支配する何を資産と定義するか。",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する用語",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "経済的資源"
+        }
+      },
+      "explanation": "資産は過去の取引・事象の結果、企業が支配する経済的資源。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "CPA-WB1-3-2-S01",
+      "version": 1,
+      "title": "問題3-2｜自己振出小切手の訂正",
+      "subject": "商業簿記・会計学",
+      "topic": "総合問題",
+      "tags": [
+        "自己振出小切手の訂正"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+        "chapter": "第3章 現金預金",
+        "bookPage": 26,
+        "pdfPage": 40,
+        "bookPages": "26–28",
+        "pdfPages": "40–42",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題3-2",
+        "sourceTopic": "総合問題",
+        "covered": "自己振出小切手の訂正",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-3-2-S02",
+          "CPA-WB1-3-2-S03",
+          "CPA-WB1-3-2-S04",
+          "CPA-WB1-3-2-S05",
+          "CPA-WB1-3-2-S06",
+          "CPA-WB1-3-2-S07",
+          "CPA-WB1-3-2-S08",
+          "CPA-WB1-3-2-S09",
+          "CPA-WB1-3-2-S10",
+          "CPA-WB1-3-2-S11"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+      "sourceSubquestion": "整理事項⑴／問1・2",
+      "groupOrder": 1,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "自社が振り出した小切手を受け入れた際の誤処理を訂正する。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "当座預金",
+            "amount": 50
+          }
+        ],
+        "credit": [
+          {
+            "account": "現金",
+            "amount": 50
+          }
+        ]
+      },
+      "explanation": "自己振出小切手の受入れは当座預金の増加。現金処理済みなので50を振り替える。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "sharedMaterial": "単位：演習用金額\n【決算整理前残高】現金174、小口現金20、当座預金740、支払手形230、買掛金900、受取配当金36、修繕費86。\n【資料1：現金実査】通貨14、他社振出小切手70、自社振出小切手50、送金小切手32、未記帳の配当金領収証15。小切手３種は受入時にすべて現金処理済み。\n【資料2：銀行照合】銀行残高証明書790。買掛金支払い用の振出済み小切手40は相手に未交付。修繕費支払い用の振出済み小切手15は未取付。得意先から受け入れ預け入れた小切手25は未取立。支払手形30が満期決済されたが銀行から未通知。その他は資料1で判明。"
+    },
+    {
+      "id": "CPA-WB1-3-2-S02",
+      "version": 1,
+      "title": "問題3-2｜配当金領収証",
+      "subject": "商業簿記・会計学",
+      "topic": "総合問題",
+      "tags": [
+        "配当金領収証"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+        "chapter": "第3章 現金預金",
+        "bookPage": 26,
+        "pdfPage": 40,
+        "bookPages": "26–28",
+        "pdfPages": "40–42",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題3-2",
+        "sourceTopic": "総合問題",
+        "covered": "配当金領収証",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-3-2-S01",
+          "CPA-WB1-3-2-S03",
+          "CPA-WB1-3-2-S04",
+          "CPA-WB1-3-2-S05",
+          "CPA-WB1-3-2-S06",
+          "CPA-WB1-3-2-S07",
+          "CPA-WB1-3-2-S08",
+          "CPA-WB1-3-2-S09",
+          "CPA-WB1-3-2-S10",
+          "CPA-WB1-3-2-S11"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+      "sourceSubquestion": "整理事項⑴／問1・2",
+      "groupOrder": 2,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "未記帳の配当金領収証の処理を仕訳する。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "現金",
+            "amount": 15
+          }
+        ],
+        "credit": [
+          {
+            "account": "受取配当金",
+            "amount": 15
+          }
+        ]
+      },
+      "explanation": "換金可能な配当金領収証は現金として扱い、受取配当金15を認識する。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "sharedMaterial": "単位：演習用金額\n【決算整理前残高】現金174、小口現金20、当座預金740、支払手形230、買掛金900、受取配当金36、修繕費86。\n【資料1：現金実査】通貨14、他社振出小切手70、自社振出小切手50、送金小切手32、未記帳の配当金領収証15。小切手３種は受入時にすべて現金処理済み。\n【資料2：銀行照合】銀行残高証明書790。買掛金支払い用の振出済み小切手40は相手に未交付。修繕費支払い用の振出済み小切手15は未取付。得意先から受け入れ預け入れた小切手25は未取立。支払手形30が満期決済されたが銀行から未通知。その他は資料1で判明。"
+    },
+    {
+      "id": "CPA-WB1-3-2-S03",
+      "version": 1,
+      "title": "問題3-2｜現金実査・帳簿差額",
+      "subject": "商業簿記・会計学",
+      "topic": "総合問題",
+      "tags": [
+        "現金実査・帳簿差額"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+        "chapter": "第3章 現金預金",
+        "bookPage": 26,
+        "pdfPage": 40,
+        "bookPages": "26–28",
+        "pdfPages": "40–42",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題3-2",
+        "sourceTopic": "総合問題",
+        "covered": "現金実査・帳簿差額",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-3-2-S01",
+          "CPA-WB1-3-2-S02",
+          "CPA-WB1-3-2-S04",
+          "CPA-WB1-3-2-S05",
+          "CPA-WB1-3-2-S06",
+          "CPA-WB1-3-2-S07",
+          "CPA-WB1-3-2-S08",
+          "CPA-WB1-3-2-S09",
+          "CPA-WB1-3-2-S10",
+          "CPA-WB1-3-2-S11"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+      "sourceSubquestion": "整理事項⑴／問1・2",
+      "groupOrder": 3,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "上記の訂正後、現金の実査額、過不足処理前の帳簿額、差額の絶対額を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "physical",
+            "label": "実査額"
+          },
+          {
+            "key": "book",
+            "label": "過不足処理前の帳簿額"
+          },
+          {
+            "key": "diff",
+            "label": "差額（絶対額）"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "physical": 131,
+          "book": 139,
+          "diff": 8
+        }
+      },
+      "explanation": "実査14+70+32+15=131。帳簿174-50+15=139。帳簿の方が8大きい。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "sharedMaterial": "単位：演習用金額\n【決算整理前残高】現金174、小口現金20、当座預金740、支払手形230、買掛金900、受取配当金36、修繕費86。\n【資料1：現金実査】通貨14、他社振出小切手70、自社振出小切手50、送金小切手32、未記帳の配当金領収証15。小切手３種は受入時にすべて現金処理済み。\n【資料2：銀行照合】銀行残高証明書790。買掛金支払い用の振出済み小切手40は相手に未交付。修繕費支払い用の振出済み小切手15は未取付。得意先から受け入れ預け入れた小切手25は未取立。支払手形30が満期決済されたが銀行から未通知。その他は資料1で判明。"
+    },
+    {
+      "id": "CPA-WB1-3-2-S04",
+      "version": 1,
+      "title": "問題3-2｜現金差額の処理",
+      "subject": "商業簿記・会計学",
+      "topic": "総合問題",
+      "tags": [
+        "現金差額の処理"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+        "chapter": "第3章 現金預金",
+        "bookPage": 26,
+        "pdfPage": 40,
+        "bookPages": "26–28",
+        "pdfPages": "40–42",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題3-2",
+        "sourceTopic": "総合問題",
+        "covered": "現金差額の処理",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-3-2-S01",
+          "CPA-WB1-3-2-S02",
+          "CPA-WB1-3-2-S03",
+          "CPA-WB1-3-2-S05",
+          "CPA-WB1-3-2-S06",
+          "CPA-WB1-3-2-S07",
+          "CPA-WB1-3-2-S08",
+          "CPA-WB1-3-2-S09",
+          "CPA-WB1-3-2-S10",
+          "CPA-WB1-3-2-S11"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+      "sourceSubquestion": "整理事項⑴／問1・2",
+      "groupOrder": 4,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "決算時点で原因不明の現金差額を仕訳する。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "雑損",
+            "amount": 8
+          }
+        ],
+        "credit": [
+          {
+            "account": "現金",
+            "amount": 8
+          }
+        ]
+      },
+      "explanation": "実査額まで現金を8減らす。決算時に原因不明なので雑損。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "sharedMaterial": "単位：演習用金額\n【決算整理前残高】現金174、小口現金20、当座預金740、支払手形230、買掛金900、受取配当金36、修繕費86。\n【資料1：現金実査】通貨14、他社振出小切手70、自社振出小切手50、送金小切手32、未記帳の配当金領収証15。小切手３種は受入時にすべて現金処理済み。\n【資料2：銀行照合】銀行残高証明書790。買掛金支払い用の振出済み小切手40は相手に未交付。修繕費支払い用の振出済み小切手15は未取付。得意先から受け入れ預け入れた小切手25は未取立。支払手形30が満期決済されたが銀行から未通知。その他は資料1で判明。"
+    },
+    {
+      "id": "CPA-WB1-3-2-S05",
+      "version": 1,
+      "title": "問題3-2｜未渡小切手",
+      "subject": "商業簿記・会計学",
+      "topic": "総合問題",
+      "tags": [
+        "未渡小切手"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+        "chapter": "第3章 現金預金",
+        "bookPage": 26,
+        "pdfPage": 40,
+        "bookPages": "26–28",
+        "pdfPages": "40–42",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題3-2",
+        "sourceTopic": "総合問題",
+        "covered": "未渡小切手",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-3-2-S01",
+          "CPA-WB1-3-2-S02",
+          "CPA-WB1-3-2-S03",
+          "CPA-WB1-3-2-S04",
+          "CPA-WB1-3-2-S06",
+          "CPA-WB1-3-2-S07",
+          "CPA-WB1-3-2-S08",
+          "CPA-WB1-3-2-S09",
+          "CPA-WB1-3-2-S10",
+          "CPA-WB1-3-2-S11"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+      "sourceSubquestion": "整理事項⑵①／問1",
+      "groupOrder": 5,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "未交付の小切手について必要な訂正を仕訳する。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "当座預金",
+            "amount": 40
+          }
+        ],
+        "credit": [
+          {
+            "account": "買掛金",
+            "amount": 40
+          }
+        ]
+      },
+      "explanation": "支払いが成立していない。先の当座預金減少・買掛金減少の記帳を戻す。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "sharedMaterial": "単位：演習用金額\n【決算整理前残高】現金174、小口現金20、当座預金740、支払手形230、買掛金900、受取配当金36、修繕費86。\n【資料1：現金実査】通貨14、他社振出小切手70、自社振出小切手50、送金小切手32、未記帳の配当金領収証15。小切手３種は受入時にすべて現金処理済み。\n【資料2：銀行照合】銀行残高証明書790。買掛金支払い用の振出済み小切手40は相手に未交付。修繕費支払い用の振出済み小切手15は未取付。得意先から受け入れ預け入れた小切手25は未取立。支払手形30が満期決済されたが銀行から未通知。その他は資料1で判明。"
+    },
+    {
+      "id": "CPA-WB1-3-2-S06",
+      "version": 1,
+      "title": "問題3-2｜未取付小切手",
+      "subject": "商業簿記・会計学",
+      "topic": "総合問題",
+      "tags": [
+        "未取付小切手"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+        "chapter": "第3章 現金預金",
+        "bookPage": 26,
+        "pdfPage": 40,
+        "bookPages": "26–28",
+        "pdfPages": "40–42",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題3-2",
+        "sourceTopic": "総合問題",
+        "covered": "未取付小切手",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-3-2-S01",
+          "CPA-WB1-3-2-S02",
+          "CPA-WB1-3-2-S03",
+          "CPA-WB1-3-2-S04",
+          "CPA-WB1-3-2-S05",
+          "CPA-WB1-3-2-S07",
+          "CPA-WB1-3-2-S08",
+          "CPA-WB1-3-2-S09",
+          "CPA-WB1-3-2-S10",
+          "CPA-WB1-3-2-S11"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+      "sourceSubquestion": "整理事項⑵②／問1・2",
+      "groupOrder": 6,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "未取付小切手について、企業側で修繕費の計上を取り消す必要がある。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "企業は支払いを正しく記帳済み。銀行側の残高を15減らして調整する。仕訳なし。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "sharedMaterial": "単位：演習用金額\n【決算整理前残高】現金174、小口現金20、当座預金740、支払手形230、買掛金900、受取配当金36、修繕費86。\n【資料1：現金実査】通貨14、他社振出小切手70、自社振出小切手50、送金小切手32、未記帳の配当金領収証15。小切手３種は受入時にすべて現金処理済み。\n【資料2：銀行照合】銀行残高証明書790。買掛金支払い用の振出済み小切手40は相手に未交付。修繕費支払い用の振出済み小切手15は未取付。得意先から受け入れ預け入れた小切手25は未取立。支払手形30が満期決済されたが銀行から未通知。その他は資料1で判明。"
+    },
+    {
+      "id": "CPA-WB1-3-2-S07",
+      "version": 1,
+      "title": "問題3-2｜未取立小切手",
+      "subject": "商業簿記・会計学",
+      "topic": "総合問題",
+      "tags": [
+        "未取立小切手"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+        "chapter": "第3章 現金預金",
+        "bookPage": 26,
+        "pdfPage": 40,
+        "bookPages": "26–28",
+        "pdfPages": "40–42",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題3-2",
+        "sourceTopic": "総合問題",
+        "covered": "未取立小切手",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-3-2-S01",
+          "CPA-WB1-3-2-S02",
+          "CPA-WB1-3-2-S03",
+          "CPA-WB1-3-2-S04",
+          "CPA-WB1-3-2-S05",
+          "CPA-WB1-3-2-S06",
+          "CPA-WB1-3-2-S08",
+          "CPA-WB1-3-2-S09",
+          "CPA-WB1-3-2-S10",
+          "CPA-WB1-3-2-S11"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+      "sourceSubquestion": "整理事項⑵③／問1",
+      "groupOrder": 7,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "未取立小切手について、企業側で当座預金への入金を取り消す必要がある。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "企業は正しく記帳済み。銀行側に25を加算する。仕訳なし。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "sharedMaterial": "単位：演習用金額\n【決算整理前残高】現金174、小口現金20、当座預金740、支払手形230、買掛金900、受取配当金36、修繕費86。\n【資料1：現金実査】通貨14、他社振出小切手70、自社振出小切手50、送金小切手32、未記帳の配当金領収証15。小切手３種は受入時にすべて現金処理済み。\n【資料2：銀行照合】銀行残高証明書790。買掛金支払い用の振出済み小切手40は相手に未交付。修繕費支払い用の振出済み小切手15は未取付。得意先から受け入れ預け入れた小切手25は未取立。支払手形30が満期決済されたが銀行から未通知。その他は資料1で判明。"
+    },
+    {
+      "id": "CPA-WB1-3-2-S08",
+      "version": 1,
+      "title": "問題3-2｜手形決済の未通知",
+      "subject": "商業簿記・会計学",
+      "topic": "総合問題",
+      "tags": [
+        "手形決済の未通知"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+        "chapter": "第3章 現金預金",
+        "bookPage": 26,
+        "pdfPage": 40,
+        "bookPages": "26–28",
+        "pdfPages": "40–42",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題3-2",
+        "sourceTopic": "総合問題",
+        "covered": "手形決済の未通知",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-3-2-S01",
+          "CPA-WB1-3-2-S02",
+          "CPA-WB1-3-2-S03",
+          "CPA-WB1-3-2-S04",
+          "CPA-WB1-3-2-S05",
+          "CPA-WB1-3-2-S06",
+          "CPA-WB1-3-2-S07",
+          "CPA-WB1-3-2-S09",
+          "CPA-WB1-3-2-S10",
+          "CPA-WB1-3-2-S11"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+      "sourceSubquestion": "整理事項⑵④／問1",
+      "groupOrder": 8,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "満期となった支払手形の未通知決済を仕訳する。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "支払手形",
+            "amount": 30
+          }
+        ],
+        "credit": [
+          {
+            "account": "当座預金",
+            "amount": 30
+          }
+        ]
+      },
+      "explanation": "支払手形と当座預金を各30減らす。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "sharedMaterial": "単位：演習用金額\n【決算整理前残高】現金174、小口現金20、当座預金740、支払手形230、買掛金900、受取配当金36、修繕費86。\n【資料1：現金実査】通貨14、他社振出小切手70、自社振出小切手50、送金小切手32、未記帳の配当金領収証15。小切手３種は受入時にすべて現金処理済み。\n【資料2：銀行照合】銀行残高証明書790。買掛金支払い用の振出済み小切手40は相手に未交付。修繕費支払い用の振出済み小切手15は未取付。得意先から受け入れ預け入れた小切手25は未取立。支払手形30が満期決済されたが銀行から未通知。その他は資料1で判明。"
+    },
+    {
+      "id": "CPA-WB1-3-2-S09",
+      "version": 1,
+      "title": "問題3-2｜銀行勘定調整表",
+      "subject": "商業簿記・会計学",
+      "topic": "総合問題",
+      "tags": [
+        "銀行勘定調整表"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+        "chapter": "第3章 現金預金",
+        "bookPage": 26,
+        "pdfPage": 40,
+        "bookPages": "26–28",
+        "pdfPages": "40–42",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題3-2",
+        "sourceTopic": "総合問題",
+        "covered": "銀行勘定調整表",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-3-2-S01",
+          "CPA-WB1-3-2-S02",
+          "CPA-WB1-3-2-S03",
+          "CPA-WB1-3-2-S04",
+          "CPA-WB1-3-2-S05",
+          "CPA-WB1-3-2-S06",
+          "CPA-WB1-3-2-S07",
+          "CPA-WB1-3-2-S08",
+          "CPA-WB1-3-2-S10",
+          "CPA-WB1-3-2-S11"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+      "sourceSubquestion": "整理事項⑵／問1",
+      "groupOrder": 9,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "企業側・銀行側をそれぞれ調整する。加算・減算欄には正の金額を入力する。",
+      "form": {
+        "cells": [
+          {
+            "key": "c0",
+            "label": "企業側：期末記帳残高"
+          },
+          {
+            "key": "c1",
+            "label": "企業側：未渡小切手（加算）"
+          },
+          {
+            "key": "c2",
+            "label": "企業側：自己振出小切手（加算）"
+          },
+          {
+            "key": "c3",
+            "label": "企業側：加算計"
+          },
+          {
+            "key": "c4",
+            "label": "企業側：手形決済（減算）"
+          },
+          {
+            "key": "c5",
+            "label": "企業側：修正後残高"
+          },
+          {
+            "key": "b0",
+            "label": "銀行側：残高証明書"
+          },
+          {
+            "key": "b1",
+            "label": "銀行側：未取立（加算）"
+          },
+          {
+            "key": "b2",
+            "label": "銀行側：未取付（減算）"
+          },
+          {
+            "key": "b3",
+            "label": "銀行側：修正後残高"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "c0": 740,
+          "c1": 40,
+          "c2": 50,
+          "c3": 90,
+          "c4": 30,
+          "c5": 800,
+          "b0": 790,
+          "b1": 25,
+          "b2": 15,
+          "b3": 800
+        }
+      },
+      "explanation": "企業側740+40+50-30=800。銀行側790+25-15=800。自己振出小切手の訂正も反映する。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "sharedMaterial": "単位：演習用金額\n【決算整理前残高】現金174、小口現金20、当座預金740、支払手形230、買掛金900、受取配当金36、修繕費86。\n【資料1：現金実査】通貨14、他社振出小切手70、自社振出小切手50、送金小切手32、未記帳の配当金領収証15。小切手３種は受入時にすべて現金処理済み。\n【資料2：銀行照合】銀行残高証明書790。買掛金支払い用の振出済み小切手40は相手に未交付。修繕費支払い用の振出済み小切手15は未取付。得意先から受け入れ預け入れた小切手25は未取立。支払手形30が満期決済されたが銀行から未通知。その他は資料1で判明。"
+    },
+    {
+      "id": "CPA-WB1-3-2-S10",
+      "version": 1,
+      "title": "問題3-2｜貸借対照表への反映",
+      "subject": "商業簿記・会計学",
+      "topic": "総合問題",
+      "tags": [
+        "貸借対照表への反映"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+        "chapter": "第3章 現金預金",
+        "bookPage": 26,
+        "pdfPage": 40,
+        "bookPages": "26–28",
+        "pdfPages": "40–42",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題3-2",
+        "sourceTopic": "総合問題",
+        "covered": "貸借対照表への反映",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-3-2-S01",
+          "CPA-WB1-3-2-S02",
+          "CPA-WB1-3-2-S03",
+          "CPA-WB1-3-2-S04",
+          "CPA-WB1-3-2-S05",
+          "CPA-WB1-3-2-S06",
+          "CPA-WB1-3-2-S07",
+          "CPA-WB1-3-2-S08",
+          "CPA-WB1-3-2-S09",
+          "CPA-WB1-3-2-S11"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+      "sourceSubquestion": "問1",
+      "groupOrder": 10,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "決算整理後の貸借対照表に表示する金額を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "cash",
+            "label": "現金及び預金"
+          },
+          {
+            "key": "ap",
+            "label": "買掛金"
+          },
+          {
+            "key": "np",
+            "label": "支払手形"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "cash": 951,
+          "ap": 940,
+          "np": 200
+        }
+      },
+      "explanation": "現金及び預金は131+20+800=951。買掛金900+40=940、支払手形230-30=200。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "sharedMaterial": "単位：演習用金額\n【決算整理前残高】現金174、小口現金20、当座預金740、支払手形230、買掛金900、受取配当金36、修繕費86。\n【資料1：現金実査】通貨14、他社振出小切手70、自社振出小切手50、送金小切手32、未記帳の配当金領収証15。小切手３種は受入時にすべて現金処理済み。\n【資料2：銀行照合】銀行残高証明書790。買掛金支払い用の振出済み小切手40は相手に未交付。修繕費支払い用の振出済み小切手15は未取付。得意先から受け入れ預け入れた小切手25は未取立。支払手形30が満期決済されたが銀行から未通知。その他は資料1で判明。"
+    },
+    {
+      "id": "CPA-WB1-3-2-S11",
+      "version": 1,
+      "title": "問題3-2｜損益計算書への反映",
+      "subject": "商業簿記・会計学",
+      "topic": "総合問題",
+      "tags": [
+        "損益計算書への反映"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+        "chapter": "第3章 現金預金",
+        "bookPage": 26,
+        "pdfPage": 40,
+        "bookPages": "26–28",
+        "pdfPages": "40–42",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題3-2",
+        "sourceTopic": "総合問題",
+        "covered": "損益計算書への反映",
+        "missing": "なし（原設問。現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-3-2-S01",
+          "CPA-WB1-3-2-S02",
+          "CPA-WB1-3-2-S03",
+          "CPA-WB1-3-2-S04",
+          "CPA-WB1-3-2-S05",
+          "CPA-WB1-3-2-S06",
+          "CPA-WB1-3-2-S07",
+          "CPA-WB1-3-2-S08",
+          "CPA-WB1-3-2-S09",
+          "CPA-WB1-3-2-S10"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-3-2",
+      "sourceSubquestion": "問2",
+      "groupOrder": 11,
+      "standardStatus": "教材記載基準／現行試験適用未照合",
+      "verification": "教材設問・解答照合済／現行基準未確認",
+      "prompt": "決算整理後の損益計算書に表示する金額を求める。雑益・雑損は種類も選ぶ。",
+      "form": {
+        "cells": [
+          {
+            "key": "repair",
+            "label": "修繕費"
+          },
+          {
+            "key": "dividend",
+            "label": "受取配当金"
+          },
+          {
+            "key": "kind",
+            "label": "雑（益／損）",
+            "options": [
+              "益",
+              "損"
+            ]
+          },
+          {
+            "key": "misc",
+            "label": "雑益または雑損の金額"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "repair": 86,
+          "dividend": 51,
+          "kind": "損",
+          "misc": 8
+        }
+      },
+      "explanation": "修繕費は既に正しく計上済みの86。配当金36+15=51。現金差額は雑損8。",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "sharedMaterial": "単位：演習用金額\n【決算整理前残高】現金174、小口現金20、当座預金740、支払手形230、買掛金900、受取配当金36、修繕費86。\n【資料1：現金実査】通貨14、他社振出小切手70、自社振出小切手50、送金小切手32、未記帳の配当金領収証15。小切手３種は受入時にすべて現金処理済み。\n【資料2：銀行照合】銀行残高証明書790。買掛金支払い用の振出済み小切手40は相手に未交付。修繕費支払い用の振出済み小切手15は未取付。得意先から受け入れ預け入れた小切手25は未取立。支払手形30が満期決済されたが銀行から未通知。その他は資料1で判明。"
     }
   ],
   "archivePolicy": "Legacy items retained with archived=true; excluded from normal study."
