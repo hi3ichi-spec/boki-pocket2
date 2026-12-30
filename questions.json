@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "0.54.0",
+  "datasetVersion": "0.63.0",
   "questions": [
     {
       "id": "CPA1-C04-E03-R01",
@@ -45976,6 +45976,3760 @@
       "created": "2026-12-29",
       "updated": "2026-12-29",
       "sharedMaterial": "金額単位：千円（発行単価は円）。X7年3月末決算。整理前残高は仮払金3、社債192。X6年7月1日に額面200の社債を額面100円につき96円で発行。年クーポン利率3%、実効利子率4.09%、利払日は6月末・12月末、償還期間4年。利息法を適用。当期支払利息は仮払金処理済み。月割計算し、0.001千円未満を四捨五入する。"
+    },
+    {
+      "id": "CPA-WB1-18-3-S01",
+      "version": 1,
+      "title": "問題18-3｜買入償還分の償却",
+      "subject": "商業簿記・会計学",
+      "topic": "社債",
+      "tags": [
+        "社債",
+        "買入償還",
+        "買入償還分の償却"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-18-3",
+        "chapter": "第18章 社債",
+        "bookPage": 208,
+        "pdfPage": 222,
+        "bookPages": "208–209",
+        "pdfPages": "222–223",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題18-3",
+        "sourceTopic": "買入償還",
+        "covered": "買入償還分の償却",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-18-3-S02",
+          "CPA-WB1-18-3-S03",
+          "CPA-WB1-18-3-S04",
+          "CPA-WB1-18-3-S05"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-18-3",
+      "sourceSubquestion": "買入償還分の償却",
+      "groupOrder": 1,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "買入償還分について、当期首から買入日までの償却原価法の仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "社債利息",
+            "amount": 0.5
+          }
+        ],
+        "credit": [
+          {
+            "account": "社債",
+            "amount": 0.5
+          }
+        ]
+      },
+      "explanation": "年償却額は額面100×3%÷3年=1。6か月分は0.5。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "金額は千円単位（発行単価は円）。X7年3月末決算。整理前残高：仮払金99.4、社債利息5.5、社債244.375。X5年7月1日に額面250の社債を額面100円につき97円で発行。年利4%、利払日は6月末・12月末、償還期間3年、定額法による償却原価法。X6年9月30日に額面100を買入償還し、端数利息込みの支払額を仮払金とした。月割計算。"
+    },
+    {
+      "id": "CPA-WB1-18-3-S02",
+      "version": 1,
+      "title": "問題18-3｜買入償還の修正",
+      "subject": "商業簿記・会計学",
+      "topic": "社債",
+      "tags": [
+        "社債",
+        "買入償還",
+        "買入償還の修正"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-18-3",
+        "chapter": "第18章 社債",
+        "bookPage": 208,
+        "pdfPage": 222,
+        "bookPages": "208–209",
+        "pdfPages": "222–223",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題18-3",
+        "sourceTopic": "買入償還",
+        "covered": "買入償還の修正",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-18-3-S01",
+          "CPA-WB1-18-3-S03",
+          "CPA-WB1-18-3-S04",
+          "CPA-WB1-18-3-S05"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-18-3",
+      "sourceSubquestion": "買入償還の修正",
+      "groupOrder": 2,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "買入日までの償却原価法適用後、仮払金を消去する買入償還の仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "社債",
+            "amount": 98.25
+          },
+          {
+            "account": "社債利息",
+            "amount": 1
+          },
+          {
+            "account": "社債償還損",
+            "amount": 0.15
+          }
+        ],
+        "credit": [
+          {
+            "account": "仮払金",
+            "amount": 99.4
+          }
+        ]
+      },
+      "explanation": "発行から15か月経過した償却原価は97+1×15/12=98.25。端数利息100×4%×3/12=1。利息を除く買入額99.4−1=98.4が簿価を0.15上回るため償還損。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "金額は千円単位（発行単価は円）。X7年3月末決算。整理前残高：仮払金99.4、社債利息5.5、社債244.375。X5年7月1日に額面250の社債を額面100円につき97円で発行。年利4%、利払日は6月末・12月末、償還期間3年、定額法による償却原価法。X6年9月30日に額面100を買入償還し、端数利息込みの支払額を仮払金とした。月割計算。"
+    },
+    {
+      "id": "CPA-WB1-18-3-S03",
+      "version": 1,
+      "title": "問題18-3｜未償還分の償却",
+      "subject": "商業簿記・会計学",
+      "topic": "社債",
+      "tags": [
+        "社債",
+        "買入償還",
+        "未償還分の償却"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-18-3",
+        "chapter": "第18章 社債",
+        "bookPage": 208,
+        "pdfPage": 222,
+        "bookPages": "208–209",
+        "pdfPages": "222–223",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題18-3",
+        "sourceTopic": "買入償還",
+        "covered": "未償還分の償却",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-18-3-S01",
+          "CPA-WB1-18-3-S02",
+          "CPA-WB1-18-3-S04",
+          "CPA-WB1-18-3-S05"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-18-3",
+      "sourceSubquestion": "未償還分の償却",
+      "groupOrder": 3,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "決算日に未償還分の当期償却額を仕訳する。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "社債利息",
+            "amount": 1.5
+          }
+        ],
+        "credit": [
+          {
+            "account": "社債",
+            "amount": 1.5
+          }
+        ]
+      },
+      "explanation": "残存額面250−100=150。150×3%÷3年=1.5。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "金額は千円単位（発行単価は円）。X7年3月末決算。整理前残高：仮払金99.4、社債利息5.5、社債244.375。X5年7月1日に額面250の社債を額面100円につき97円で発行。年利4%、利払日は6月末・12月末、償還期間3年、定額法による償却原価法。X6年9月30日に額面100を買入償還し、端数利息込みの支払額を仮払金とした。月割計算。"
+    },
+    {
+      "id": "CPA-WB1-18-3-S04",
+      "version": 1,
+      "title": "問題18-3｜未払利息",
+      "subject": "商業簿記・会計学",
+      "topic": "社債",
+      "tags": [
+        "社債",
+        "買入償還",
+        "未払利息"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-18-3",
+        "chapter": "第18章 社債",
+        "bookPage": 208,
+        "pdfPage": 222,
+        "bookPages": "208–209",
+        "pdfPages": "222–223",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題18-3",
+        "sourceTopic": "買入償還",
+        "covered": "未払利息",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-18-3-S01",
+          "CPA-WB1-18-3-S02",
+          "CPA-WB1-18-3-S03",
+          "CPA-WB1-18-3-S05"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-18-3",
+      "sourceSubquestion": "未払利息",
+      "groupOrder": 4,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "決算日に未償還分の未払利息を計上する。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "社債利息",
+            "amount": 1.5
+          }
+        ],
+        "credit": [
+          {
+            "account": "未払社債利息",
+            "amount": 1.5
+          }
+        ]
+      },
+      "explanation": "150×4%×3/12=1.5。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "金額は千円単位（発行単価は円）。X7年3月末決算。整理前残高：仮払金99.4、社債利息5.5、社債244.375。X5年7月1日に額面250の社債を額面100円につき97円で発行。年利4%、利払日は6月末・12月末、償還期間3年、定額法による償却原価法。X6年9月30日に額面100を買入償還し、端数利息込みの支払額を仮払金とした。月割計算。"
+    },
+    {
+      "id": "CPA-WB1-18-3-S05",
+      "version": 1,
+      "title": "問題18-3｜後T/B",
+      "subject": "商業簿記・会計学",
+      "topic": "社債",
+      "tags": [
+        "社債",
+        "買入償還",
+        "後T/B"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-18-3",
+        "chapter": "第18章 社債",
+        "bookPage": 208,
+        "pdfPage": 222,
+        "bookPages": "208–209",
+        "pdfPages": "222–223",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題18-3",
+        "sourceTopic": "買入償還",
+        "covered": "後T/B",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-18-3-S01",
+          "CPA-WB1-18-3-S02",
+          "CPA-WB1-18-3-S03",
+          "CPA-WB1-18-3-S04"
+        ]
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-18-3",
+      "sourceSubquestion": "後T/B",
+      "groupOrder": 5,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "決算整理後残高試算表の4欄を埋める（千円）。",
+      "form": {
+        "cells": [
+          {
+            "key": "v0",
+            "label": "借方：社債利息",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "v1",
+            "label": "借方：社債償還損",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "v2",
+            "label": "貸方：未払社債利息",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "v3",
+            "label": "貸方：社債",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "v0": 10,
+          "v1": 0.15,
+          "v2": 1.5,
+          "v3": 148.125
+        }
+      },
+      "explanation": "社債利息5.5+0.5+1+1.5+1.5=10。償還損0.15、未払利息1.5。社債244.375+0.5−98.25+1.5=148.125（残存額面150×98.75%）。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "金額は千円単位（発行単価は円）。X7年3月末決算。整理前残高：仮払金99.4、社債利息5.5、社債244.375。X5年7月1日に額面250の社債を額面100円につき97円で発行。年利4%、利払日は6月末・12月末、償還期間3年、定額法による償却原価法。X6年9月30日に額面100を買入償還し、端数利息込みの支払額を仮払金とした。月割計算。"
+    },
+    {
+      "id": "CPA-WB1-19-1-S01",
+      "version": 1,
+      "title": "問題19-1｜期首引当金",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "数理計算上の差異",
+        "期首引当金"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 212,
+        "pdfPage": 226,
+        "bookPages": "212–213",
+        "pdfPages": "226–227",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-1",
+        "sourceTopic": "各種差異①",
+        "covered": "期首引当金",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-1-S02",
+          "CPA-WB1-19-1-S03",
+          "CPA-WB1-19-1-S04",
+          "CPA-WB1-19-1-S05",
+          "CPA-WB1-19-1-S06",
+          "CPA-WB1-19-1-S07",
+          "CPA-WB1-19-1-S08"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と明示、解答欄2つ・計算構造・仕訳を8小問に分節"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+      "sourceSubquestion": "期首引当金",
+      "groupOrder": 1,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "期首の退職給付引当金を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "opening",
+            "label": "期首退職給付引当金",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "opening": 200
+        }
+      },
+      "explanation": "期首に未認識差異がないので、退職給付債務600−年金資産400＝200。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する企業が外部積立型の確定給付企業年金制度を採用している。金額はすべて百万円。期首の退職給付債務600、年金資産400（時価）。当期は勤務費用70、利息費用15、期待運用収益10、会社からの掛金20、年金資産からの退職年金支払30。決算日実績は退職給付債務675、年金資産400（時価）。期首に未認識差異はない。数理計算上の差異は発生年度から10年にわたり定額で費用処理する。"
+    },
+    {
+      "id": "CPA-WB1-19-1-S02",
+      "version": 1,
+      "title": "問題19-1｜退職給付債務の差異",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "数理計算上の差異",
+        "退職給付債務の差異"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 212,
+        "pdfPage": 226,
+        "bookPages": "212–213",
+        "pdfPages": "226–227",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-1",
+        "sourceTopic": "各種差異①",
+        "covered": "退職給付債務の差異",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-1-S01",
+          "CPA-WB1-19-1-S03",
+          "CPA-WB1-19-1-S04",
+          "CPA-WB1-19-1-S05",
+          "CPA-WB1-19-1-S06",
+          "CPA-WB1-19-1-S07",
+          "CPA-WB1-19-1-S08"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と明示、解答欄2つ・計算構造・仕訳を8小問に分節"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+      "sourceSubquestion": "退職給付債務の差異",
+      "groupOrder": 2,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "決算日の退職給付債務について、予測残高と当期に発生した数理計算上の差異を求める。不利差異は正数、有利差異は負数で入力。",
+      "form": {
+        "cells": [
+          {
+            "key": "expected",
+            "label": "退職給付債務の予測残高",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "loss",
+            "label": "数理計算上の差異（不利＋）",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "expected": 655,
+          "loss": 20
+        }
+      },
+      "explanation": "期首600＋勤務費用70＋利息費用15−年金支払30＝655。実績675が予測を20上回るので不利差異20。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する企業が外部積立型の確定給付企業年金制度を採用している。金額はすべて百万円。期首の退職給付債務600、年金資産400（時価）。当期は勤務費用70、利息費用15、期待運用収益10、会社からの掛金20、年金資産からの退職年金支払30。決算日実績は退職給付債務675、年金資産400（時価）。期首に未認識差異はない。数理計算上の差異は発生年度から10年にわたり定額で費用処理する。"
+    },
+    {
+      "id": "CPA-WB1-19-1-S03",
+      "version": 1,
+      "title": "問題19-1｜年金資産の差異",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "数理計算上の差異",
+        "年金資産の差異"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 212,
+        "pdfPage": 226,
+        "bookPages": "212–213",
+        "pdfPages": "226–227",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-1",
+        "sourceTopic": "各種差異①",
+        "covered": "年金資産の差異",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-1-S01",
+          "CPA-WB1-19-1-S02",
+          "CPA-WB1-19-1-S04",
+          "CPA-WB1-19-1-S05",
+          "CPA-WB1-19-1-S06",
+          "CPA-WB1-19-1-S07",
+          "CPA-WB1-19-1-S08"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と明示、解答欄2つ・計算構造・仕訳を8小問に分節"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+      "sourceSubquestion": "年金資産の差異",
+      "groupOrder": 3,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "決算日の年金資産について、予測残高と当期に発生した数理計算上の差異を求める。不利差異は正数、有利差異は負数で入力。",
+      "form": {
+        "cells": [
+          {
+            "key": "expected",
+            "label": "年金資産の予測残高",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "loss",
+            "label": "数理計算上の差異（不利＋）",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "expected": 400,
+          "loss": 0
+        }
+      },
+      "explanation": "期首400＋期待運用収益10＋掛金20−年金支払30＝400。実績400と一致するので数理計算上の差異は0。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する企業が外部積立型の確定給付企業年金制度を採用している。金額はすべて百万円。期首の退職給付債務600、年金資産400（時価）。当期は勤務費用70、利息費用15、期待運用収益10、会社からの掛金20、年金資産からの退職年金支払30。決算日実績は退職給付債務675、年金資産400（時価）。期首に未認識差異はない。数理計算上の差異は発生年度から10年にわたり定額で費用処理する。"
+    },
+    {
+      "id": "CPA-WB1-19-1-S04",
+      "version": 1,
+      "title": "問題19-1｜差異の費用化",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "数理計算上の差異",
+        "差異の費用化"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 212,
+        "pdfPage": 226,
+        "bookPages": "212–213",
+        "pdfPages": "226–227",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-1",
+        "sourceTopic": "各種差異①",
+        "covered": "差異の費用化",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-1-S01",
+          "CPA-WB1-19-1-S02",
+          "CPA-WB1-19-1-S03",
+          "CPA-WB1-19-1-S05",
+          "CPA-WB1-19-1-S06",
+          "CPA-WB1-19-1-S07",
+          "CPA-WB1-19-1-S08"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と明示、解答欄2つ・計算構造・仕訳を8小問に分節"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+      "sourceSubquestion": "差異の費用化",
+      "groupOrder": 4,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期に発生した数理計算上の差異のうち、当期費用処理額と期末未認識額を求める。不利差異は正数、有利差異は負数で入力。",
+      "form": {
+        "cells": [
+          {
+            "key": "expense",
+            "label": "当期費用処理額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "unrecognized",
+            "label": "期末未認識差異（不利＋）",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "expense": 2,
+          "unrecognized": 18
+        }
+      },
+      "explanation": "債務側の不利差異20、年金資産側の差異0を合計。発生年度から10年で費用化するため当期は20÷10＝2、残り18は未認識。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する企業が外部積立型の確定給付企業年金制度を採用している。金額はすべて百万円。期首の退職給付債務600、年金資産400（時価）。当期は勤務費用70、利息費用15、期待運用収益10、会社からの掛金20、年金資産からの退職年金支払30。決算日実績は退職給付債務675、年金資産400（時価）。期首に未認識差異はない。数理計算上の差異は発生年度から10年にわたり定額で費用処理する。"
+    },
+    {
+      "id": "CPA-WB1-19-1-S05",
+      "version": 1,
+      "title": "問題19-1｜退職給付費用の計上",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "数理計算上の差異",
+        "退職給付費用の計上"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 212,
+        "pdfPage": 226,
+        "bookPages": "212–213",
+        "pdfPages": "226–227",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-1",
+        "sourceTopic": "各種差異①",
+        "covered": "退職給付費用の計上",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-1-S01",
+          "CPA-WB1-19-1-S02",
+          "CPA-WB1-19-1-S03",
+          "CPA-WB1-19-1-S04",
+          "CPA-WB1-19-1-S06",
+          "CPA-WB1-19-1-S07",
+          "CPA-WB1-19-1-S08"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と明示、解答欄2つ・計算構造・仕訳を8小問に分節"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+      "sourceSubquestion": "退職給付費用の計上",
+      "groupOrder": 5,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期の退職給付費用を計上する仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "退職給付費用",
+            "amount": 77
+          }
+        ],
+        "credit": [
+          {
+            "account": "退職給付引当金",
+            "amount": 77
+          }
+        ]
+      },
+      "explanation": "勤務費用70＋利息費用15−期待運用収益10＋数理計算上の差異の当期費用処理額2＝77。個別財務諸表では退職給付引当金を増額。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する企業が外部積立型の確定給付企業年金制度を採用している。金額はすべて百万円。期首の退職給付債務600、年金資産400（時価）。当期は勤務費用70、利息費用15、期待運用収益10、会社からの掛金20、年金資産からの退職年金支払30。決算日実績は退職給付債務675、年金資産400（時価）。期首に未認識差異はない。数理計算上の差異は発生年度から10年にわたり定額で費用処理する。"
+    },
+    {
+      "id": "CPA-WB1-19-1-S06",
+      "version": 1,
+      "title": "問題19-1｜掛金拠出",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "数理計算上の差異",
+        "掛金拠出"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 212,
+        "pdfPage": 226,
+        "bookPages": "212–213",
+        "pdfPages": "226–227",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-1",
+        "sourceTopic": "各種差異①",
+        "covered": "掛金拠出",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-1-S01",
+          "CPA-WB1-19-1-S02",
+          "CPA-WB1-19-1-S03",
+          "CPA-WB1-19-1-S04",
+          "CPA-WB1-19-1-S05",
+          "CPA-WB1-19-1-S07",
+          "CPA-WB1-19-1-S08"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と明示、解答欄2つ・計算構造・仕訳を8小問に分節"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+      "sourceSubquestion": "掛金拠出",
+      "groupOrder": 6,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "会社が年金基金へ掛金を拠出した際の仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "退職給付引当金",
+            "amount": 20
+          }
+        ],
+        "credit": [
+          {
+            "account": "現金預金",
+            "amount": 20
+          }
+        ]
+      },
+      "explanation": "年金資産が増加するため退職給付債務と年金資産の純額が減少する。会社の現金預金20の減少と引当金20の減少を記録。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する企業が外部積立型の確定給付企業年金制度を採用している。金額はすべて百万円。期首の退職給付債務600、年金資産400（時価）。当期は勤務費用70、利息費用15、期待運用収益10、会社からの掛金20、年金資産からの退職年金支払30。決算日実績は退職給付債務675、年金資産400（時価）。期首に未認識差異はない。数理計算上の差異は発生年度から10年にわたり定額で費用処理する。"
+    },
+    {
+      "id": "CPA-WB1-19-1-S07",
+      "version": 1,
+      "title": "問題19-1｜年金資産からの支払",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "数理計算上の差異",
+        "年金資産からの支払"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 212,
+        "pdfPage": 226,
+        "bookPages": "212–213",
+        "pdfPages": "226–227",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-1",
+        "sourceTopic": "各種差異①",
+        "covered": "年金資産からの支払",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-1-S01",
+          "CPA-WB1-19-1-S02",
+          "CPA-WB1-19-1-S03",
+          "CPA-WB1-19-1-S04",
+          "CPA-WB1-19-1-S05",
+          "CPA-WB1-19-1-S06",
+          "CPA-WB1-19-1-S08"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と明示、解答欄2つ・計算構造・仕訳を8小問に分節"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+      "sourceSubquestion": "年金資産からの支払",
+      "groupOrder": 7,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "年金基金が受給者へ年金資産から30を支払った。会社側で必要な仕訳はどれか。",
+      "form": {
+        "options": [
+          "仕訳なし",
+          "退職給付引当金30／現金預金30",
+          "退職給付費用30／退職給付引当金30"
+        ]
+      },
+      "answer": {
+        "value": "仕訳なし"
+      },
+      "explanation": "退職給付債務と年金資産が同額減少するため純額は変わらず、会社の現金預金も減らない。したがって会社側の仕訳は不要。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する企業が外部積立型の確定給付企業年金制度を採用している。金額はすべて百万円。期首の退職給付債務600、年金資産400（時価）。当期は勤務費用70、利息費用15、期待運用収益10、会社からの掛金20、年金資産からの退職年金支払30。決算日実績は退職給付債務675、年金資産400（時価）。期首に未認識差異はない。数理計算上の差異は発生年度から10年にわたり定額で費用処理する。"
+    },
+    {
+      "id": "CPA-WB1-19-1-S08",
+      "version": 1,
+      "title": "問題19-1｜財務諸表計上額",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "数理計算上の差異",
+        "財務諸表計上額"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 212,
+        "pdfPage": 226,
+        "bookPages": "212–213",
+        "pdfPages": "226–227",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-1",
+        "sourceTopic": "各種差異①",
+        "covered": "財務諸表計上額",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-1-S01",
+          "CPA-WB1-19-1-S02",
+          "CPA-WB1-19-1-S03",
+          "CPA-WB1-19-1-S04",
+          "CPA-WB1-19-1-S05",
+          "CPA-WB1-19-1-S06",
+          "CPA-WB1-19-1-S07"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と明示、解答欄2つ・計算構造・仕訳を8小問に分節"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-1",
+      "sourceSubquestion": "財務諸表計上額",
+      "groupOrder": 8,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期の個別財務諸表に計上する退職給付費用と期末退職給付引当金を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "expense",
+            "label": "退職給付費用（P/L）",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "allowance",
+            "label": "退職給付引当金（B/S）",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "expense": 77,
+          "allowance": 257
+        }
+      },
+      "explanation": "退職給付費用は70＋15−10＋2＝77。引当金は期首200＋費用77−掛金20＝257。別法でも、期末債務675−年金資産400−未認識不利差異18＝257となる。個別財務諸表では未認識差異を控除する。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する企業が外部積立型の確定給付企業年金制度を採用している。金額はすべて百万円。期首の退職給付債務600、年金資産400（時価）。当期は勤務費用70、利息費用15、期待運用収益10、会社からの掛金20、年金資産からの退職年金支払30。決算日実績は退職給付債務675、年金資産400（時価）。期首に未認識差異はない。数理計算上の差異は発生年度から10年にわたり定額で費用処理する。"
+    },
+    {
+      "id": "CPA-WB1-19-2-S01",
+      "version": 1,
+      "title": "問題19-2｜期首引当金",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "期首引当金"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-2",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 214,
+        "pdfPage": 228,
+        "bookPages": "214–215",
+        "pdfPages": "228–229",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-2",
+        "sourceTopic": "各種差異②",
+        "covered": "期首引当金",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-2-S02",
+          "CPA-WB1-19-2-S03",
+          "CPA-WB1-19-2-S04",
+          "CPA-WB1-19-2-S05",
+          "CPA-WB1-19-2-S06",
+          "CPA-WB1-19-2-S07"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を7小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-2",
+      "sourceSubquestion": "期首引当金",
+      "groupOrder": 1,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "期首の未認識過去勤務費用と退職給付引当金を求める。未認識額は不利差異を正数として入力。",
+      "form": {
+        "cells": [
+          {
+            "key": "past",
+            "label": "期首未認識過去勤務費用",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "opening",
+            "label": "期首退職給付引当金",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "past": 45,
+          "opening": 555
+        }
+      },
+      "explanation": "給付水準引上げは不利な過去勤務費用を生じる。発生年度（前期）に50÷10＝5を費用処理済みなので、期首未認識額は45。期首引当金は債務600−未認識過去勤務費用45＝555。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社は、内部積立による退職一時金制度を採用しており、年金資産はない。単位はすべて百万円。期首退職給付債務600、当期勤務費用70、利息費用24、会社から従業員への退職一時金支払40、期末退職給付債務実績684。前期に給付水準を引き上げたため過去勤務費用50が発生し、発生年度から10年間で定額費用処理する。数理計算上の差異は発生年度から15年間で定額費用処理する。前期以前の数理計算上の差異はない。当期に制度変更はない。"
+    },
+    {
+      "id": "CPA-WB1-19-2-S02",
+      "version": 1,
+      "title": "問題19-2｜数理計算上の差異",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "数理計算上の差異"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-2",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 214,
+        "pdfPage": 228,
+        "bookPages": "214–215",
+        "pdfPages": "228–229",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-2",
+        "sourceTopic": "各種差異②",
+        "covered": "数理計算上の差異",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-2-S01",
+          "CPA-WB1-19-2-S03",
+          "CPA-WB1-19-2-S04",
+          "CPA-WB1-19-2-S05",
+          "CPA-WB1-19-2-S06",
+          "CPA-WB1-19-2-S07"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を7小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-2",
+      "sourceSubquestion": "数理計算上の差異",
+      "groupOrder": 2,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "決算日退職給付債務の予測額と当期発生の数理計算上の差異を求める。不利差異を正数、有利差異を負数で入力。",
+      "form": {
+        "cells": [
+          {
+            "key": "expected",
+            "label": "退職給付債務の予測残高",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "loss",
+            "label": "数理計算上の差異（不利＋）",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "expected": 654,
+          "loss": 30
+        }
+      },
+      "explanation": "600＋勤務費用70＋利息費用24−一時金支払40＝654。実績684が予測654より30大きいため、不利差異30。制度変更の影響は前期に既に債務へ含まれている。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社は、内部積立による退職一時金制度を採用しており、年金資産はない。単位はすべて百万円。期首退職給付債務600、当期勤務費用70、利息費用24、会社から従業員への退職一時金支払40、期末退職給付債務実績684。前期に給付水準を引き上げたため過去勤務費用50が発生し、発生年度から10年間で定額費用処理する。数理計算上の差異は発生年度から15年間で定額費用処理する。前期以前の数理計算上の差異はない。当期に制度変更はない。"
+    },
+    {
+      "id": "CPA-WB1-19-2-S03",
+      "version": 1,
+      "title": "問題19-2｜過去勤務費用の費用化",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "過去勤務費用の費用化"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-2",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 214,
+        "pdfPage": 228,
+        "bookPages": "214–215",
+        "pdfPages": "228–229",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-2",
+        "sourceTopic": "各種差異②",
+        "covered": "過去勤務費用の費用化",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-2-S01",
+          "CPA-WB1-19-2-S02",
+          "CPA-WB1-19-2-S04",
+          "CPA-WB1-19-2-S05",
+          "CPA-WB1-19-2-S06",
+          "CPA-WB1-19-2-S07"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を7小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-2",
+      "sourceSubquestion": "過去勤務費用の費用化",
+      "groupOrder": 3,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "過去勤務費用の当期費用処理額と期末未認識額を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "expense",
+            "label": "当期費用処理額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "unrecognized",
+            "label": "期末未認識過去勤務費用",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "expense": 5,
+          "unrecognized": 40
+        }
+      },
+      "explanation": "発生時の50を10年で均等に処理するため年額5。期首未認識45÷残存9年＝5でも同じ。期末未認識は45−5＝40（残り8年）。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社は、内部積立による退職一時金制度を採用しており、年金資産はない。単位はすべて百万円。期首退職給付債務600、当期勤務費用70、利息費用24、会社から従業員への退職一時金支払40、期末退職給付債務実績684。前期に給付水準を引き上げたため過去勤務費用50が発生し、発生年度から10年間で定額費用処理する。数理計算上の差異は発生年度から15年間で定額費用処理する。前期以前の数理計算上の差異はない。当期に制度変更はない。"
+    },
+    {
+      "id": "CPA-WB1-19-2-S04",
+      "version": 1,
+      "title": "問題19-2｜数理差異の費用化",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "数理差異の費用化"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-2",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 214,
+        "pdfPage": 228,
+        "bookPages": "214–215",
+        "pdfPages": "228–229",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-2",
+        "sourceTopic": "各種差異②",
+        "covered": "数理差異の費用化",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-2-S01",
+          "CPA-WB1-19-2-S02",
+          "CPA-WB1-19-2-S03",
+          "CPA-WB1-19-2-S05",
+          "CPA-WB1-19-2-S06",
+          "CPA-WB1-19-2-S07"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を7小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-2",
+      "sourceSubquestion": "数理差異の費用化",
+      "groupOrder": 4,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期発生の数理計算上の差異のうち、当期費用処理額と期末未認識額を求める。不利差異を正数として入力。",
+      "form": {
+        "cells": [
+          {
+            "key": "expense",
+            "label": "当期費用処理額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "unrecognized",
+            "label": "期末未認識数理計算上の差異",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "expense": 2,
+          "unrecognized": 28
+        }
+      },
+      "explanation": "当期発生の不利差異は30。発生年度から15年にわたり定額処理するので当期費用処理額は2、期末未認識額は28（残り14年）。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社は、内部積立による退職一時金制度を採用しており、年金資産はない。単位はすべて百万円。期首退職給付債務600、当期勤務費用70、利息費用24、会社から従業員への退職一時金支払40、期末退職給付債務実績684。前期に給付水準を引き上げたため過去勤務費用50が発生し、発生年度から10年間で定額費用処理する。数理計算上の差異は発生年度から15年間で定額費用処理する。前期以前の数理計算上の差異はない。当期に制度変更はない。"
+    },
+    {
+      "id": "CPA-WB1-19-2-S05",
+      "version": 1,
+      "title": "問題19-2｜退職給付費用の計上",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "退職給付費用の計上"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-2",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 214,
+        "pdfPage": 228,
+        "bookPages": "214–215",
+        "pdfPages": "228–229",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-2",
+        "sourceTopic": "各種差異②",
+        "covered": "退職給付費用の計上",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-2-S01",
+          "CPA-WB1-19-2-S02",
+          "CPA-WB1-19-2-S03",
+          "CPA-WB1-19-2-S04",
+          "CPA-WB1-19-2-S06",
+          "CPA-WB1-19-2-S07"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を7小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-2",
+      "sourceSubquestion": "退職給付費用の計上",
+      "groupOrder": 5,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期の退職給付費用を計上する仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "退職給付費用",
+            "amount": 101
+          }
+        ],
+        "credit": [
+          {
+            "account": "退職給付引当金",
+            "amount": 101
+          }
+        ]
+      },
+      "explanation": "勤務費用70＋利息費用24＋過去勤務費用の当期処理5＋数理差異の当期処理2＝101。年金資産がないため期待運用収益は控除しない。個別財務諸表では引当金を増額する。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社は、内部積立による退職一時金制度を採用しており、年金資産はない。単位はすべて百万円。期首退職給付債務600、当期勤務費用70、利息費用24、会社から従業員への退職一時金支払40、期末退職給付債務実績684。前期に給付水準を引き上げたため過去勤務費用50が発生し、発生年度から10年間で定額費用処理する。数理計算上の差異は発生年度から15年間で定額費用処理する。前期以前の数理計算上の差異はない。当期に制度変更はない。"
+    },
+    {
+      "id": "CPA-WB1-19-2-S06",
+      "version": 1,
+      "title": "問題19-2｜退職一時金の支払",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "退職一時金の支払"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-2",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 214,
+        "pdfPage": 228,
+        "bookPages": "214–215",
+        "pdfPages": "228–229",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-2",
+        "sourceTopic": "各種差異②",
+        "covered": "退職一時金の支払",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-2-S01",
+          "CPA-WB1-19-2-S02",
+          "CPA-WB1-19-2-S03",
+          "CPA-WB1-19-2-S04",
+          "CPA-WB1-19-2-S05",
+          "CPA-WB1-19-2-S07"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を7小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-2",
+      "sourceSubquestion": "退職一時金の支払",
+      "groupOrder": 6,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "従業員へ会社の現金預金から退職一時金40を支払った際の仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "退職給付引当金",
+            "amount": 40
+          }
+        ],
+        "credit": [
+          {
+            "account": "現金預金",
+            "amount": 40
+          }
+        ]
+      },
+      "explanation": "内部積立型では会社が直接支払うので現金預金が減少し、既計上の引当金を取り崩す。外部の年金資産から支払う場合とは異なり会社側の仕訳が必要。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社は、内部積立による退職一時金制度を採用しており、年金資産はない。単位はすべて百万円。期首退職給付債務600、当期勤務費用70、利息費用24、会社から従業員への退職一時金支払40、期末退職給付債務実績684。前期に給付水準を引き上げたため過去勤務費用50が発生し、発生年度から10年間で定額費用処理する。数理計算上の差異は発生年度から15年間で定額費用処理する。前期以前の数理計算上の差異はない。当期に制度変更はない。"
+    },
+    {
+      "id": "CPA-WB1-19-2-S07",
+      "version": 1,
+      "title": "問題19-2｜財務諸表計上額",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "財務諸表計上額"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-2",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 214,
+        "pdfPage": 228,
+        "bookPages": "214–215",
+        "pdfPages": "228–229",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-2",
+        "sourceTopic": "各種差異②",
+        "covered": "財務諸表計上額",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-2-S01",
+          "CPA-WB1-19-2-S02",
+          "CPA-WB1-19-2-S03",
+          "CPA-WB1-19-2-S04",
+          "CPA-WB1-19-2-S05",
+          "CPA-WB1-19-2-S06"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を7小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-2",
+      "sourceSubquestion": "財務諸表計上額",
+      "groupOrder": 7,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期個別財務諸表の退職給付費用と期末退職給付引当金を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "expense",
+            "label": "退職給付費用（P/L）",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "allowance",
+            "label": "退職給付引当金（B/S）",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "expense": 101,
+          "allowance": 616
+        }
+      },
+      "explanation": "費用70＋24＋5＋2＝101。引当金555＋101−40＝616。実績債務から未認識額を控除する別法でも684−40（未認識過去勤務費用）−28（未認識数理差異）＝616となる。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社は、内部積立による退職一時金制度を採用しており、年金資産はない。単位はすべて百万円。期首退職給付債務600、当期勤務費用70、利息費用24、会社から従業員への退職一時金支払40、期末退職給付債務実績684。前期に給付水準を引き上げたため過去勤務費用50が発生し、発生年度から10年間で定額費用処理する。数理計算上の差異は発生年度から15年間で定額費用処理する。前期以前の数理計算上の差異はない。当期に制度変更はない。"
+    },
+    {
+      "id": "CPA-WB1-19-3-S01",
+      "version": 1,
+      "title": "問題19-3｜期首引当金",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "期首引当金"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 216,
+        "pdfPage": 230,
+        "bookPages": "216–217",
+        "pdfPages": "230–231",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-3",
+        "sourceTopic": "各種差異③",
+        "covered": "期首引当金",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-3-S02",
+          "CPA-WB1-19-3-S03",
+          "CPA-WB1-19-3-S04",
+          "CPA-WB1-19-3-S05",
+          "CPA-WB1-19-3-S06",
+          "CPA-WB1-19-3-S07",
+          "CPA-WB1-19-3-S08",
+          "CPA-WB1-19-3-S09"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を9小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+      "sourceSubquestion": "期首引当金",
+      "groupOrder": 1,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "期首退職給付引当金を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "opening",
+            "label": "期首退職給付引当金",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "opening": 84
+        }
+      },
+      "explanation": "500−400−16＝84。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。確定給付型企業年金制度。単位は百万円。期首債務500、年金資産400、未認識過去勤務費用16（不利）。勤務費用60、割引率3%、期待運用収益率4%、掛金30、年金資産からの年金支払20、期末実績債務585、年金資産406。過去勤務費用は発生年度から10年定額法（2年処理済）。過年度の数理差異なし。当期発生の数理差異は発生年度から15年定率法（率0.142）。端数は百万円未満四捨五入。"
+    },
+    {
+      "id": "CPA-WB1-19-3-S02",
+      "version": 1,
+      "title": "問題19-3｜債務の数理差異",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "債務の数理差異"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 216,
+        "pdfPage": 230,
+        "bookPages": "216–217",
+        "pdfPages": "230–231",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-3",
+        "sourceTopic": "各種差異③",
+        "covered": "債務の数理差異",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-3-S01",
+          "CPA-WB1-19-3-S03",
+          "CPA-WB1-19-3-S04",
+          "CPA-WB1-19-3-S05",
+          "CPA-WB1-19-3-S06",
+          "CPA-WB1-19-3-S07",
+          "CPA-WB1-19-3-S08",
+          "CPA-WB1-19-3-S09"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を9小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+      "sourceSubquestion": "債務の数理差異",
+      "groupOrder": 2,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "利息費用、期末債務予測額、不利差異を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "interest",
+            "label": "利息費用",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "expected",
+            "label": "期末債務予測額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "loss",
+            "label": "不利差異",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "interest": 15,
+          "expected": 555,
+          "loss": 30
+        }
+      },
+      "explanation": "500×3%＝15。500＋60＋15−20＝555。585−555＝30。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。確定給付型企業年金制度。単位は百万円。期首債務500、年金資産400、未認識過去勤務費用16（不利）。勤務費用60、割引率3%、期待運用収益率4%、掛金30、年金資産からの年金支払20、期末実績債務585、年金資産406。過去勤務費用は発生年度から10年定額法（2年処理済）。過年度の数理差異なし。当期発生の数理差異は発生年度から15年定率法（率0.142）。端数は百万円未満四捨五入。"
+    },
+    {
+      "id": "CPA-WB1-19-3-S03",
+      "version": 1,
+      "title": "問題19-3｜年金資産の数理差異",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "年金資産の数理差異"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 216,
+        "pdfPage": 230,
+        "bookPages": "216–217",
+        "pdfPages": "230–231",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-3",
+        "sourceTopic": "各種差異③",
+        "covered": "年金資産の数理差異",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-3-S01",
+          "CPA-WB1-19-3-S02",
+          "CPA-WB1-19-3-S04",
+          "CPA-WB1-19-3-S05",
+          "CPA-WB1-19-3-S06",
+          "CPA-WB1-19-3-S07",
+          "CPA-WB1-19-3-S08",
+          "CPA-WB1-19-3-S09"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を9小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+      "sourceSubquestion": "年金資産の数理差異",
+      "groupOrder": 3,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "期待運用収益、期末資産予測額、不利差異を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "return",
+            "label": "期待運用収益",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "expected",
+            "label": "期末資産予測額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "loss",
+            "label": "不利差異",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "return": 16,
+          "expected": 426,
+          "loss": 20
+        }
+      },
+      "explanation": "400×4%＝16。400＋16＋30−20＝426。426−406＝20。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。確定給付型企業年金制度。単位は百万円。期首債務500、年金資産400、未認識過去勤務費用16（不利）。勤務費用60、割引率3%、期待運用収益率4%、掛金30、年金資産からの年金支払20、期末実績債務585、年金資産406。過去勤務費用は発生年度から10年定額法（2年処理済）。過年度の数理差異なし。当期発生の数理差異は発生年度から15年定率法（率0.142）。端数は百万円未満四捨五入。"
+    },
+    {
+      "id": "CPA-WB1-19-3-S04",
+      "version": 1,
+      "title": "問題19-3｜過去勤務費用の定額処理",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "過去勤務費用の定額処理"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 216,
+        "pdfPage": 230,
+        "bookPages": "216–217",
+        "pdfPages": "230–231",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-3",
+        "sourceTopic": "各種差異③",
+        "covered": "過去勤務費用の定額処理",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-3-S01",
+          "CPA-WB1-19-3-S02",
+          "CPA-WB1-19-3-S03",
+          "CPA-WB1-19-3-S05",
+          "CPA-WB1-19-3-S06",
+          "CPA-WB1-19-3-S07",
+          "CPA-WB1-19-3-S08",
+          "CPA-WB1-19-3-S09"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を9小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+      "sourceSubquestion": "過去勤務費用の定額処理",
+      "groupOrder": 4,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期費用処理額と期末未認識額を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "expense",
+            "label": "当期費用処理額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "unrecognized",
+            "label": "期末未認識額",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "expense": 2,
+          "unrecognized": 14
+        }
+      },
+      "explanation": "残り8年なので16÷8＝2。16−2＝14。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。確定給付型企業年金制度。単位は百万円。期首債務500、年金資産400、未認識過去勤務費用16（不利）。勤務費用60、割引率3%、期待運用収益率4%、掛金30、年金資産からの年金支払20、期末実績債務585、年金資産406。過去勤務費用は発生年度から10年定額法（2年処理済）。過年度の数理差異なし。当期発生の数理差異は発生年度から15年定率法（率0.142）。端数は百万円未満四捨五入。"
+    },
+    {
+      "id": "CPA-WB1-19-3-S05",
+      "version": 1,
+      "title": "問題19-3｜数理差異の定率処理",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "数理差異の定率処理"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 216,
+        "pdfPage": 230,
+        "bookPages": "216–217",
+        "pdfPages": "230–231",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-3",
+        "sourceTopic": "各種差異③",
+        "covered": "数理差異の定率処理",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-3-S01",
+          "CPA-WB1-19-3-S02",
+          "CPA-WB1-19-3-S03",
+          "CPA-WB1-19-3-S04",
+          "CPA-WB1-19-3-S06",
+          "CPA-WB1-19-3-S07",
+          "CPA-WB1-19-3-S08",
+          "CPA-WB1-19-3-S09"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を9小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+      "sourceSubquestion": "数理差異の定率処理",
+      "groupOrder": 5,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期費用処理額と期末未認識額を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "expense",
+            "label": "当期費用処理額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "unrecognized",
+            "label": "期末未認識額",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "expense": 7,
+          "unrecognized": 43
+        }
+      },
+      "explanation": "不利差異合計50×0.142＝7.1、整数に四捨五入して7。50−7＝43。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。確定給付型企業年金制度。単位は百万円。期首債務500、年金資産400、未認識過去勤務費用16（不利）。勤務費用60、割引率3%、期待運用収益率4%、掛金30、年金資産からの年金支払20、期末実績債務585、年金資産406。過去勤務費用は発生年度から10年定額法（2年処理済）。過年度の数理差異なし。当期発生の数理差異は発生年度から15年定率法（率0.142）。端数は百万円未満四捨五入。"
+    },
+    {
+      "id": "CPA-WB1-19-3-S06",
+      "version": 1,
+      "title": "問題19-3｜退職給付費用の計上",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "退職給付費用の計上"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 216,
+        "pdfPage": 230,
+        "bookPages": "216–217",
+        "pdfPages": "230–231",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-3",
+        "sourceTopic": "各種差異③",
+        "covered": "退職給付費用の計上",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-3-S01",
+          "CPA-WB1-19-3-S02",
+          "CPA-WB1-19-3-S03",
+          "CPA-WB1-19-3-S04",
+          "CPA-WB1-19-3-S05",
+          "CPA-WB1-19-3-S07",
+          "CPA-WB1-19-3-S08",
+          "CPA-WB1-19-3-S09"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を9小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+      "sourceSubquestion": "退職給付費用の計上",
+      "groupOrder": 6,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期の費用計上仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "退職給付費用",
+            "amount": 68
+          }
+        ],
+        "credit": [
+          {
+            "account": "退職給付引当金",
+            "amount": 68
+          }
+        ]
+      },
+      "explanation": "60＋15−16＋2＋7＝68。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。確定給付型企業年金制度。単位は百万円。期首債務500、年金資産400、未認識過去勤務費用16（不利）。勤務費用60、割引率3%、期待運用収益率4%、掛金30、年金資産からの年金支払20、期末実績債務585、年金資産406。過去勤務費用は発生年度から10年定額法（2年処理済）。過年度の数理差異なし。当期発生の数理差異は発生年度から15年定率法（率0.142）。端数は百万円未満四捨五入。"
+    },
+    {
+      "id": "CPA-WB1-19-3-S07",
+      "version": 1,
+      "title": "問題19-3｜掛金拠出",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "掛金拠出"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 216,
+        "pdfPage": 230,
+        "bookPages": "216–217",
+        "pdfPages": "230–231",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-3",
+        "sourceTopic": "各種差異③",
+        "covered": "掛金拠出",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-3-S01",
+          "CPA-WB1-19-3-S02",
+          "CPA-WB1-19-3-S03",
+          "CPA-WB1-19-3-S04",
+          "CPA-WB1-19-3-S05",
+          "CPA-WB1-19-3-S06",
+          "CPA-WB1-19-3-S08",
+          "CPA-WB1-19-3-S09"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を9小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+      "sourceSubquestion": "掛金拠出",
+      "groupOrder": 7,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "掛金30を拠出した仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "退職給付引当金",
+            "amount": 30
+          }
+        ],
+        "credit": [
+          {
+            "account": "現金預金",
+            "amount": 30
+          }
+        ]
+      },
+      "explanation": "掛金拠出により引当金を減額する。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。確定給付型企業年金制度。単位は百万円。期首債務500、年金資産400、未認識過去勤務費用16（不利）。勤務費用60、割引率3%、期待運用収益率4%、掛金30、年金資産からの年金支払20、期末実績債務585、年金資産406。過去勤務費用は発生年度から10年定額法（2年処理済）。過年度の数理差異なし。当期発生の数理差異は発生年度から15年定率法（率0.142）。端数は百万円未満四捨五入。"
+    },
+    {
+      "id": "CPA-WB1-19-3-S08",
+      "version": 1,
+      "title": "問題19-3｜退職年金支払",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "退職年金支払"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 216,
+        "pdfPage": 230,
+        "bookPages": "216–217",
+        "pdfPages": "230–231",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-3",
+        "sourceTopic": "各種差異③",
+        "covered": "退職年金支払",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-3-S01",
+          "CPA-WB1-19-3-S02",
+          "CPA-WB1-19-3-S03",
+          "CPA-WB1-19-3-S04",
+          "CPA-WB1-19-3-S05",
+          "CPA-WB1-19-3-S06",
+          "CPA-WB1-19-3-S07",
+          "CPA-WB1-19-3-S09"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を9小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+      "sourceSubquestion": "退職年金支払",
+      "groupOrder": 8,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "年金資産から退職年金20が支払われた。会社側の仕訳は必要か。",
+      "form": {
+        "options": [
+          "仕訳なし",
+          "退職給付引当金20／現金預金20"
+        ]
+      },
+      "answer": {
+        "value": "仕訳なし"
+      },
+      "explanation": "年金資産から支払うため会社の現金預金は変動せず、債務と年金資産が同額減少する。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。確定給付型企業年金制度。単位は百万円。期首債務500、年金資産400、未認識過去勤務費用16（不利）。勤務費用60、割引率3%、期待運用収益率4%、掛金30、年金資産からの年金支払20、期末実績債務585、年金資産406。過去勤務費用は発生年度から10年定額法（2年処理済）。過年度の数理差異なし。当期発生の数理差異は発生年度から15年定率法（率0.142）。端数は百万円未満四捨五入。"
+    },
+    {
+      "id": "CPA-WB1-19-3-S09",
+      "version": 1,
+      "title": "問題19-3｜財務諸表計上額",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "財務諸表計上額"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 216,
+        "pdfPage": 230,
+        "bookPages": "216–217",
+        "pdfPages": "230–231",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-3",
+        "sourceTopic": "各種差異③",
+        "covered": "財務諸表計上額",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-3-S01",
+          "CPA-WB1-19-3-S02",
+          "CPA-WB1-19-3-S03",
+          "CPA-WB1-19-3-S04",
+          "CPA-WB1-19-3-S05",
+          "CPA-WB1-19-3-S06",
+          "CPA-WB1-19-3-S07",
+          "CPA-WB1-19-3-S08"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と前期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を9小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-3",
+      "sourceSubquestion": "財務諸表計上額",
+      "groupOrder": 9,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期個別財務諸表の退職給付費用と期末引当金を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "expense",
+            "label": "退職給付費用",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "allowance",
+            "label": "退職給付引当金",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "expense": 68,
+          "allowance": 122
+        }
+      },
+      "explanation": "84＋68−30＝122。別法でも585−406−43−14＝122。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。確定給付型企業年金制度。単位は百万円。期首債務500、年金資産400、未認識過去勤務費用16（不利）。勤務費用60、割引率3%、期待運用収益率4%、掛金30、年金資産からの年金支払20、期末実績債務585、年金資産406。過去勤務費用は発生年度から10年定額法（2年処理済）。過年度の数理差異なし。当期発生の数理差異は発生年度から15年定率法（率0.142）。端数は百万円未満四捨五入。"
+    },
+    {
+      "id": "CPA-WB1-19-4-S01",
+      "version": 1,
+      "title": "問題19-4｜期首引当金",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "期首引当金"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-4",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 218,
+        "pdfPage": 232,
+        "bookPages": "218–219",
+        "pdfPages": "232–233",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-4",
+        "sourceTopic": "各種差異④",
+        "covered": "期首引当金",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-4-S02",
+          "CPA-WB1-19-4-S03",
+          "CPA-WB1-19-4-S04",
+          "CPA-WB1-19-4-S05",
+          "CPA-WB1-19-4-S06"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と当期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を6小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-4",
+      "sourceSubquestion": "期首引当金",
+      "groupOrder": 1,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "規定改訂直前の期首退職給付引当金を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "opening",
+            "label": "期首退職給付引当金",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "opening": 500
+        }
+      },
+      "explanation": "改訂前の債務500。未認識差異はない。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。内部積立型の退職一時金制度。単位は十万円。前期末債務500、当期首の退職給付規定改訂後の債務600、勤務費用70、利息費用12（割引率2%）、期末実績債務682。退職一時金支払なし。過去勤務費用は発生年度から20年定額法。数理差異なし。改訂前の未認識過去勤務費用なし。"
+    },
+    {
+      "id": "CPA-WB1-19-4-S02",
+      "version": 1,
+      "title": "問題19-4｜過去勤務費用",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "過去勤務費用"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-4",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 218,
+        "pdfPage": 232,
+        "bookPages": "218–219",
+        "pdfPages": "232–233",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-4",
+        "sourceTopic": "各種差異④",
+        "covered": "過去勤務費用",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-4-S01",
+          "CPA-WB1-19-4-S03",
+          "CPA-WB1-19-4-S04",
+          "CPA-WB1-19-4-S05",
+          "CPA-WB1-19-4-S06"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と当期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を6小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-4",
+      "sourceSubquestion": "過去勤務費用",
+      "groupOrder": 2,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "規定改訂による過去勤務費用、当期費用処理額、期末未認識額を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "past",
+            "label": "発生額（不利）",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "expense",
+            "label": "当期費用処理額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "unrecognized",
+            "label": "期末未認識額",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "past": 100,
+          "expense": 5,
+          "unrecognized": 95
+        }
+      },
+      "explanation": "600−500＝100。100÷20＝5。100−5＝95。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。内部積立型の退職一時金制度。単位は十万円。前期末債務500、当期首の退職給付規定改訂後の債務600、勤務費用70、利息費用12（割引率2%）、期末実績債務682。退職一時金支払なし。過去勤務費用は発生年度から20年定額法。数理差異なし。改訂前の未認識過去勤務費用なし。"
+    },
+    {
+      "id": "CPA-WB1-19-4-S03",
+      "version": 1,
+      "title": "問題19-4｜退職給付債務の分析",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "退職給付債務の分析"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-4",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 218,
+        "pdfPage": 232,
+        "bookPages": "218–219",
+        "pdfPages": "232–233",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-4",
+        "sourceTopic": "各種差異④",
+        "covered": "退職給付債務の分析",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-4-S01",
+          "CPA-WB1-19-4-S02",
+          "CPA-WB1-19-4-S04",
+          "CPA-WB1-19-4-S05",
+          "CPA-WB1-19-4-S06"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と当期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を6小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-4",
+      "sourceSubquestion": "退職給付債務の分析",
+      "groupOrder": 3,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "利息費用、期末債務予測額、当期数理差異を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "interest",
+            "label": "利息費用",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "expected",
+            "label": "期末債務予測額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "difference",
+            "label": "数理差異",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "interest": 12,
+          "expected": 682,
+          "difference": 0
+        }
+      },
+      "explanation": "改訂後600×2%＝12。600＋70＋12＝682。実績682と一致する。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。内部積立型の退職一時金制度。単位は十万円。前期末債務500、当期首の退職給付規定改訂後の債務600、勤務費用70、利息費用12（割引率2%）、期末実績債務682。退職一時金支払なし。過去勤務費用は発生年度から20年定額法。数理差異なし。改訂前の未認識過去勤務費用なし。"
+    },
+    {
+      "id": "CPA-WB1-19-4-S04",
+      "version": 1,
+      "title": "問題19-4｜退職給付費用の計上",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "退職給付費用の計上"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-4",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 218,
+        "pdfPage": 232,
+        "bookPages": "218–219",
+        "pdfPages": "232–233",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-4",
+        "sourceTopic": "各種差異④",
+        "covered": "退職給付費用の計上",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-4-S01",
+          "CPA-WB1-19-4-S02",
+          "CPA-WB1-19-4-S03",
+          "CPA-WB1-19-4-S05",
+          "CPA-WB1-19-4-S06"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と当期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を6小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-4",
+      "sourceSubquestion": "退職給付費用の計上",
+      "groupOrder": 4,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期の費用計上仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "退職給付費用",
+            "amount": 87
+          }
+        ],
+        "credit": [
+          {
+            "account": "退職給付引当金",
+            "amount": 87
+          }
+        ]
+      },
+      "explanation": "70＋12＋5＝87。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。内部積立型の退職一時金制度。単位は十万円。前期末債務500、当期首の退職給付規定改訂後の債務600、勤務費用70、利息費用12（割引率2%）、期末実績債務682。退職一時金支払なし。過去勤務費用は発生年度から20年定額法。数理差異なし。改訂前の未認識過去勤務費用なし。"
+    },
+    {
+      "id": "CPA-WB1-19-4-S05",
+      "version": 1,
+      "title": "問題19-4｜退職一時金の支払",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "退職一時金の支払"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-4",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 218,
+        "pdfPage": 232,
+        "bookPages": "218–219",
+        "pdfPages": "232–233",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-4",
+        "sourceTopic": "各種差異④",
+        "covered": "退職一時金の支払",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-4-S01",
+          "CPA-WB1-19-4-S02",
+          "CPA-WB1-19-4-S03",
+          "CPA-WB1-19-4-S04",
+          "CPA-WB1-19-4-S06"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と当期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を6小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-4",
+      "sourceSubquestion": "退職一時金の支払",
+      "groupOrder": 5,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期に退職一時金の支払はない。支払仕訳は必要か。",
+      "form": {
+        "options": [
+          "仕訳なし",
+          "退職給付引当金87／現金預金87"
+        ]
+      },
+      "answer": {
+        "value": "仕訳なし"
+      },
+      "explanation": "支払がないため仕訳なし。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。内部積立型の退職一時金制度。単位は十万円。前期末債務500、当期首の退職給付規定改訂後の債務600、勤務費用70、利息費用12（割引率2%）、期末実績債務682。退職一時金支払なし。過去勤務費用は発生年度から20年定額法。数理差異なし。改訂前の未認識過去勤務費用なし。"
+    },
+    {
+      "id": "CPA-WB1-19-4-S06",
+      "version": 1,
+      "title": "問題19-4｜財務諸表計上額",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "過去勤務費用",
+        "数理計算上の差異",
+        "財務諸表計上額"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-4",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 218,
+        "pdfPage": 232,
+        "bookPages": "218–219",
+        "pdfPages": "232–233",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-4",
+        "sourceTopic": "各種差異④",
+        "covered": "財務諸表計上額",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-4-S01",
+          "CPA-WB1-19-4-S02",
+          "CPA-WB1-19-4-S03",
+          "CPA-WB1-19-4-S04",
+          "CPA-WB1-19-4-S05"
+        ],
+        "change": "数値・文章を独自再構成、個別財務諸表と当期発生の過去勤務費用の処理開始時期を明示、全2解答欄・当期仕訳・計算構造を6小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-4",
+      "sourceSubquestion": "財務諸表計上額",
+      "groupOrder": 6,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期個別財務諸表の退職給付費用と期末引当金を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "expense",
+            "label": "退職給付費用",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "allowance",
+            "label": "退職給付引当金",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "expense": 87,
+          "allowance": 587
+        }
+      },
+      "explanation": "500＋87＝587。別法でも682−95＝587。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表。内部積立型の退職一時金制度。単位は十万円。前期末債務500、当期首の退職給付規定改訂後の債務600、勤務費用70、利息費用12（割引率2%）、期末実績債務682。退職一時金支払なし。過去勤務費用は発生年度から20年定額法。数理差異なし。改訂前の未認識過去勤務費用なし。"
+    },
+    {
+      "id": "CPA-WB1-19-5-S01",
+      "version": 1,
+      "title": "問題19-5｜割引率変更の判断",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "定率法",
+        "数理計算上の差異",
+        "割引率変更の判断"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 220,
+        "pdfPage": 234,
+        "bookPages": "220–221",
+        "pdfPages": "234–235",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-5",
+        "sourceTopic": "各種差異⑤",
+        "covered": "割引率変更の判断",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-5-S02",
+          "CPA-WB1-19-5-S03",
+          "CPA-WB1-19-5-S04",
+          "CPA-WB1-19-5-S05",
+          "CPA-WB1-19-5-S06",
+          "CPA-WB1-19-5-S07",
+          "CPA-WB1-19-5-S08"
+        ],
+        "change": "数値・文章を独自再構成、有利・不利差異の区分と絶対額入力を分離、定率法・全2解答欄・当期仕訳を8小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+      "sourceSubquestion": "割引率変更の判断",
+      "groupOrder": 1,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "前期末の割引率引下げによる差異20は、有利差異か不利差異か。",
+      "form": {
+        "options": [
+          "有利差異",
+          "不利差異"
+        ]
+      },
+      "answer": {
+        "value": "不利差異"
+      },
+      "explanation": "割引率が下がれば将来給付の現在価値は増加する。債務増加は不利差異。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社の内部積立型退職一時金制度。金額は十万円単位。前期末の退職給付債務実績600、当期勤務費用60、利息費用30、当期末の実績債務690。前期末に割引率を引き下げたことにより数理差異20が発生し、また実際の昇給率が予想を下回ったことにより数理差異60が発生した。両差異とも発生翌年度から定率法（償却率25%）で費用処理する。ほかに未認識差異はなく、当期中の一時金支払・過去勤務費用の発生はない。"
+    },
+    {
+      "id": "CPA-WB1-19-5-S02",
+      "version": 1,
+      "title": "問題19-5｜昇給率変更の判断",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "定率法",
+        "数理計算上の差異",
+        "昇給率変更の判断"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 220,
+        "pdfPage": 234,
+        "bookPages": "220–221",
+        "pdfPages": "234–235",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-5",
+        "sourceTopic": "各種差異⑤",
+        "covered": "昇給率変更の判断",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-5-S01",
+          "CPA-WB1-19-5-S03",
+          "CPA-WB1-19-5-S04",
+          "CPA-WB1-19-5-S05",
+          "CPA-WB1-19-5-S06",
+          "CPA-WB1-19-5-S07",
+          "CPA-WB1-19-5-S08"
+        ],
+        "change": "数値・文章を独自再構成、有利・不利差異の区分と絶対額入力を分離、定率法・全2解答欄・当期仕訳を8小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+      "sourceSubquestion": "昇給率変更の判断",
+      "groupOrder": 2,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "前期末の昇給率が予想を下回ったことによる差異60は、有利差異か不利差異か。",
+      "form": {
+        "options": [
+          "有利差異",
+          "不利差異"
+        ]
+      },
+      "answer": {
+        "value": "有利差異"
+      },
+      "explanation": "予想より給付見込額が低くなると債務は減少する。債務減少は有利差異。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社の内部積立型退職一時金制度。金額は十万円単位。前期末の退職給付債務実績600、当期勤務費用60、利息費用30、当期末の実績債務690。前期末に割引率を引き下げたことにより数理差異20が発生し、また実際の昇給率が予想を下回ったことにより数理差異60が発生した。両差異とも発生翌年度から定率法（償却率25%）で費用処理する。ほかに未認識差異はなく、当期中の一時金支払・過去勤務費用の発生はない。"
+    },
+    {
+      "id": "CPA-WB1-19-5-S03",
+      "version": 1,
+      "title": "問題19-5｜期首引当金",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "定率法",
+        "数理計算上の差異",
+        "期首引当金"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 220,
+        "pdfPage": 234,
+        "bookPages": "220–221",
+        "pdfPages": "234–235",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-5",
+        "sourceTopic": "各種差異⑤",
+        "covered": "期首引当金",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-5-S01",
+          "CPA-WB1-19-5-S02",
+          "CPA-WB1-19-5-S04",
+          "CPA-WB1-19-5-S05",
+          "CPA-WB1-19-5-S06",
+          "CPA-WB1-19-5-S07",
+          "CPA-WB1-19-5-S08"
+        ],
+        "change": "数値・文章を独自再構成、有利・不利差異の区分と絶対額入力を分離、定率法・全2解答欄・当期仕訳を8小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+      "sourceSubquestion": "期首引当金",
+      "groupOrder": 3,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "前期末に発生した未認識数理差異を考慮し、純額の有利・不利と期首引当金を求める。差異の金額は絶対額で入力する。",
+      "form": {
+        "cells": [
+          {
+            "key": "kind",
+            "label": "期首純差異の区分",
+            "options": [
+              "有利差異",
+              "不利差異"
+            ]
+          },
+          {
+            "key": "net",
+            "label": "期首純差異の絶対額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "opening",
+            "label": "期首退職給付引当金",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "kind": "有利差異",
+          "net": 40,
+          "opening": 640
+        }
+      },
+      "explanation": "不利20と有利60を相殺すると有利40。個別財務諸表では未認識の不利差異を債務から控除、有利差異を加算するため、600−20＋60＝640。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社の内部積立型退職一時金制度。金額は十万円単位。前期末の退職給付債務実績600、当期勤務費用60、利息費用30、当期末の実績債務690。前期末に割引率を引き下げたことにより数理差異20が発生し、また実際の昇給率が予想を下回ったことにより数理差異60が発生した。両差異とも発生翌年度から定率法（償却率25%）で費用処理する。ほかに未認識差異はなく、当期中の一時金支払・過去勤務費用の発生はない。"
+    },
+    {
+      "id": "CPA-WB1-19-5-S04",
+      "version": 1,
+      "title": "問題19-5｜当期債務の分析",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "定率法",
+        "数理計算上の差異",
+        "当期債務の分析"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 220,
+        "pdfPage": 234,
+        "bookPages": "220–221",
+        "pdfPages": "234–235",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-5",
+        "sourceTopic": "各種差異⑤",
+        "covered": "当期債務の分析",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-5-S01",
+          "CPA-WB1-19-5-S02",
+          "CPA-WB1-19-5-S03",
+          "CPA-WB1-19-5-S05",
+          "CPA-WB1-19-5-S06",
+          "CPA-WB1-19-5-S07",
+          "CPA-WB1-19-5-S08"
+        ],
+        "change": "数値・文章を独自再構成、有利・不利差異の区分と絶対額入力を分離、定率法・全2解答欄・当期仕訳を8小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+      "sourceSubquestion": "当期債務の分析",
+      "groupOrder": 4,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期末の予測債務と、当期に新たに発生した数理差異の金額を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "expected",
+            "label": "当期末債務予測額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "difference",
+            "label": "当期発生数理差異（絶対額）",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "expected": 690,
+          "difference": 0
+        }
+      },
+      "explanation": "600＋60＋30−0＝690。実績と同額なので当期の新規数理差異は0。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社の内部積立型退職一時金制度。金額は十万円単位。前期末の退職給付債務実績600、当期勤務費用60、利息費用30、当期末の実績債務690。前期末に割引率を引き下げたことにより数理差異20が発生し、また実際の昇給率が予想を下回ったことにより数理差異60が発生した。両差異とも発生翌年度から定率法（償却率25%）で費用処理する。ほかに未認識差異はなく、当期中の一時金支払・過去勤務費用の発生はない。"
+    },
+    {
+      "id": "CPA-WB1-19-5-S05",
+      "version": 1,
+      "title": "問題19-5｜定率法の費用処理",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "定率法",
+        "数理計算上の差異",
+        "定率法の費用処理"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 220,
+        "pdfPage": 234,
+        "bookPages": "220–221",
+        "pdfPages": "234–235",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-5",
+        "sourceTopic": "各種差異⑤",
+        "covered": "定率法の費用処理",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-5-S01",
+          "CPA-WB1-19-5-S02",
+          "CPA-WB1-19-5-S03",
+          "CPA-WB1-19-5-S04",
+          "CPA-WB1-19-5-S06",
+          "CPA-WB1-19-5-S07",
+          "CPA-WB1-19-5-S08"
+        ],
+        "change": "数値・文章を独自再構成、有利・不利差異の区分と絶対額入力を分離、定率法・全2解答欄・当期仕訳を8小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+      "sourceSubquestion": "定率法の費用処理",
+      "groupOrder": 5,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "前期末発生差異を定率法で費用処理する。当期費用処理額（差異ごと）、純額の区分・金額、期末未認識差異の純額を求める。金額はすべて絶対額で入力する。",
+      "form": {
+        "cells": [
+          {
+            "key": "lossAm",
+            "label": "不利差異の費用処理額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "gainAm",
+            "label": "有利差異の費用処理額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "kind",
+            "label": "費用処理額の純差異区分",
+            "options": [
+              "有利差異",
+              "不利差異"
+            ]
+          },
+          {
+            "key": "netAm",
+            "label": "費用処理額の純額",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "closeKind",
+            "label": "期末未認識差異の区分",
+            "options": [
+              "有利差異",
+              "不利差異"
+            ]
+          },
+          {
+            "key": "closeNet",
+            "label": "期末未認識差異の純額",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "lossAm": 5,
+          "gainAm": 15,
+          "kind": "有利差異",
+          "netAm": 10,
+          "closeKind": "有利差異",
+          "closeNet": 30
+        }
+      },
+      "explanation": "不利20×25%＝5、有利60×25%＝15。差引10は有利（費用の減額）。残りは不利15・有利45のため純額は有利30。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社の内部積立型退職一時金制度。金額は十万円単位。前期末の退職給付債務実績600、当期勤務費用60、利息費用30、当期末の実績債務690。前期末に割引率を引き下げたことにより数理差異20が発生し、また実際の昇給率が予想を下回ったことにより数理差異60が発生した。両差異とも発生翌年度から定率法（償却率25%）で費用処理する。ほかに未認識差異はなく、当期中の一時金支払・過去勤務費用の発生はない。"
+    },
+    {
+      "id": "CPA-WB1-19-5-S06",
+      "version": 1,
+      "title": "問題19-5｜費用の計上",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "定率法",
+        "数理計算上の差異",
+        "費用の計上"
+      ],
+      "type": "journal",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 220,
+        "pdfPage": 234,
+        "bookPages": "220–221",
+        "pdfPages": "234–235",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-5",
+        "sourceTopic": "各種差異⑤",
+        "covered": "費用の計上",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-5-S01",
+          "CPA-WB1-19-5-S02",
+          "CPA-WB1-19-5-S03",
+          "CPA-WB1-19-5-S04",
+          "CPA-WB1-19-5-S05",
+          "CPA-WB1-19-5-S07",
+          "CPA-WB1-19-5-S08"
+        ],
+        "change": "数値・文章を独自再構成、有利・不利差異の区分と絶対額入力を分離、定率法・全2解答欄・当期仕訳を8小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+      "sourceSubquestion": "費用の計上",
+      "groupOrder": 6,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期の退職給付費用を計上する仕訳を示す。",
+      "form": {},
+      "answer": {
+        "debit": [
+          {
+            "account": "退職給付費用",
+            "amount": 80
+          }
+        ],
+        "credit": [
+          {
+            "account": "退職給付引当金",
+            "amount": 80
+          }
+        ]
+      },
+      "explanation": "勤務費用60＋利息費用30＋不利差異費用化5−有利差異費用化15＝80。費用の相手勘定は退職給付引当金。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社の内部積立型退職一時金制度。金額は十万円単位。前期末の退職給付債務実績600、当期勤務費用60、利息費用30、当期末の実績債務690。前期末に割引率を引き下げたことにより数理差異20が発生し、また実際の昇給率が予想を下回ったことにより数理差異60が発生した。両差異とも発生翌年度から定率法（償却率25%）で費用処理する。ほかに未認識差異はなく、当期中の一時金支払・過去勤務費用の発生はない。"
+    },
+    {
+      "id": "CPA-WB1-19-5-S07",
+      "version": 1,
+      "title": "問題19-5｜一時金支払の処理",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "定率法",
+        "数理計算上の差異",
+        "一時金支払の処理"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 220,
+        "pdfPage": 234,
+        "bookPages": "220–221",
+        "pdfPages": "234–235",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-5",
+        "sourceTopic": "各種差異⑤",
+        "covered": "一時金支払の処理",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-5-S01",
+          "CPA-WB1-19-5-S02",
+          "CPA-WB1-19-5-S03",
+          "CPA-WB1-19-5-S04",
+          "CPA-WB1-19-5-S05",
+          "CPA-WB1-19-5-S06",
+          "CPA-WB1-19-5-S08"
+        ],
+        "change": "数値・文章を独自再構成、有利・不利差異の区分と絶対額入力を分離、定率法・全2解答欄・当期仕訳を8小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+      "sourceSubquestion": "一時金支払の処理",
+      "groupOrder": 7,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期の退職一時金支払に関する処理を選ぶ。",
+      "form": {
+        "options": [
+          "仕訳なし",
+          "退職給付引当金80／現金預金80"
+        ]
+      },
+      "answer": {
+        "value": "仕訳なし"
+      },
+      "explanation": "当期中に一時金の支払はない。費用認識と現金支払は別の取引。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社の内部積立型退職一時金制度。金額は十万円単位。前期末の退職給付債務実績600、当期勤務費用60、利息費用30、当期末の実績債務690。前期末に割引率を引き下げたことにより数理差異20が発生し、また実際の昇給率が予想を下回ったことにより数理差異60が発生した。両差異とも発生翌年度から定率法（償却率25%）で費用処理する。ほかに未認識差異はなく、当期中の一時金支払・過去勤務費用の発生はない。"
+    },
+    {
+      "id": "CPA-WB1-19-5-S08",
+      "version": 1,
+      "title": "問題19-5｜財務諸表計上額",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "定率法",
+        "数理計算上の差異",
+        "財務諸表計上額"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 220,
+        "pdfPage": 234,
+        "bookPages": "220–221",
+        "pdfPages": "234–235",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-5",
+        "sourceTopic": "各種差異⑤",
+        "covered": "財務諸表計上額",
+        "missing": "なし（原設問／現行試験適用は別途確認）",
+        "coverage": "完全変換（原設問・解答照合）",
+        "relatedIds": [
+          "CPA-WB1-19-5-S01",
+          "CPA-WB1-19-5-S02",
+          "CPA-WB1-19-5-S03",
+          "CPA-WB1-19-5-S04",
+          "CPA-WB1-19-5-S05",
+          "CPA-WB1-19-5-S06",
+          "CPA-WB1-19-5-S07"
+        ],
+        "change": "数値・文章を独自再構成、有利・不利差異の区分と絶対額入力を分離、定率法・全2解答欄・当期仕訳を8小問化"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-5",
+      "sourceSubquestion": "財務諸表計上額",
+      "groupOrder": 8,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／数値再計算済",
+      "prompt": "当期の個別財務諸表に計上する退職給付費用および期末退職給付引当金を求める。",
+      "form": {
+        "cells": [
+          {
+            "key": "expense",
+            "label": "退職給付費用",
+            "inputMode": "decimal"
+          },
+          {
+            "key": "allowance",
+            "label": "退職給付引当金",
+            "inputMode": "decimal"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "expense": 80,
+          "allowance": 720
+        }
+      },
+      "explanation": "退職給付費用＝60＋30−10＝80。引当金＝期首640＋費用80−支払0＝720。債務実績690に未認識有利差異30を加算しても720。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "sharedMaterial": "個別財務諸表を作成する会社の内部積立型退職一時金制度。金額は十万円単位。前期末の退職給付債務実績600、当期勤務費用60、利息費用30、当期末の実績債務690。前期末に割引率を引き下げたことにより数理差異20が発生し、また実際の昇給率が予想を下回ったことにより数理差異60が発生した。両差異とも発生翌年度から定率法（償却率25%）で費用処理する。ほかに未認識差異はなく、当期中の一時金支払・過去勤務費用の発生はない。"
+    },
+    {
+      "id": "CPA-WB1-19-6-S01",
+      "version": 1,
+      "title": "問題19-6｜空欄1",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "理論",
+        "空欄1"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-6",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 222,
+        "pdfPage": 236,
+        "bookPages": "222–223",
+        "pdfPages": "236–237",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-6",
+        "sourceTopic": "理論問題①",
+        "covered": "空欄1",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-19-6-S02",
+          "CPA-WB1-19-6-S03",
+          "CPA-WB1-19-6-S04",
+          "CPA-WB1-19-6-S05"
+        ],
+        "change": "全5空欄を独自表現の語句入力に再構成"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-6",
+      "sourceSubquestion": "空欄1",
+      "groupOrder": 1,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／現行試験適用未照合",
+      "prompt": "将来支給する退職給付のうち、評価日までの勤務に対応する部分を現在価値に換算したものを何というか。",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "退職給付債務"
+        }
+      },
+      "explanation": "将来の支給総額ではなく、認識時点までの発生分を割り引いた債務である。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "CPA-WB1-19-6-S02",
+      "version": 1,
+      "title": "問題19-6｜空欄2",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "理論",
+        "空欄2"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-6",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 222,
+        "pdfPage": 236,
+        "bookPages": "222–223",
+        "pdfPages": "236–237",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-6",
+        "sourceTopic": "理論問題①",
+        "covered": "空欄2",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-19-6-S01",
+          "CPA-WB1-19-6-S03",
+          "CPA-WB1-19-6-S04",
+          "CPA-WB1-19-6-S05"
+        ],
+        "change": "全5空欄を独自表現の語句入力に再構成"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-6",
+      "sourceSubquestion": "空欄2",
+      "groupOrder": 2,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／現行試験適用未照合",
+      "prompt": "将来の退職時に支給すると予測される給付額を表す会計用語は何か。",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "退職給付見込額"
+        }
+      },
+      "explanation": "退職給付見込額のうち当期の勤務に対応する発生額が勤務費用となる。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "CPA-WB1-19-6-S03",
+      "version": 1,
+      "title": "問題19-6｜空欄3",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "理論",
+        "空欄3"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-6",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 222,
+        "pdfPage": 236,
+        "bookPages": "222–223",
+        "pdfPages": "236–237",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-6",
+        "sourceTopic": "理論問題①",
+        "covered": "空欄3",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-19-6-S01",
+          "CPA-WB1-19-6-S02",
+          "CPA-WB1-19-6-S04",
+          "CPA-WB1-19-6-S05"
+        ],
+        "change": "全5空欄を独自表現の語句入力に再構成"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-6",
+      "sourceSubquestion": "空欄3",
+      "groupOrder": 3,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／現行試験適用未照合",
+      "prompt": "退職給付見込額のうち当期の勤務によって発生したと認められる額を何というか。",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "勤務費用"
+        }
+      },
+      "explanation": "勤務費用は当期の労働サービスに対応し、退職給付債務の増加要因となる。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "CPA-WB1-19-6-S04",
+      "version": 1,
+      "title": "問題19-6｜空欄4",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "理論",
+        "空欄4"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-6",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 222,
+        "pdfPage": 236,
+        "bookPages": "222–223",
+        "pdfPages": "236–237",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-6",
+        "sourceTopic": "理論問題①",
+        "covered": "空欄4",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-19-6-S01",
+          "CPA-WB1-19-6-S02",
+          "CPA-WB1-19-6-S03",
+          "CPA-WB1-19-6-S05"
+        ],
+        "change": "全5空欄を独自表現の語句入力に再構成"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-6",
+      "sourceSubquestion": "空欄4",
+      "groupOrder": 4,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／現行試験適用未照合",
+      "prompt": "期首の退職給付債務について、支給時点に近づくことで生じる計算上の利息を何というか。",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "利息費用"
+        }
+      },
+      "explanation": "時の経過に伴う現在価値の増加であり、勤務費用と同じく債務の増加要因となる。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "CPA-WB1-19-6-S05",
+      "version": 1,
+      "title": "問題19-6｜空欄5",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計",
+      "tags": [
+        "退職給付会計",
+        "理論",
+        "空欄5"
+      ],
+      "type": "table",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "B",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-6",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 222,
+        "pdfPage": 236,
+        "bookPages": "222–223",
+        "pdfPages": "236–237",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-6",
+        "sourceTopic": "理論問題①",
+        "covered": "空欄5",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-19-6-S01",
+          "CPA-WB1-19-6-S02",
+          "CPA-WB1-19-6-S03",
+          "CPA-WB1-19-6-S04"
+        ],
+        "change": "全5空欄を独自表現の語句入力に再構成"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-6",
+      "sourceSubquestion": "空欄5",
+      "groupOrder": 5,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／現行試験適用未照合",
+      "prompt": "給付制度の改訂により、既に発生している退職給付債務が増減した部分を何というか。",
+      "form": {
+        "cells": [
+          {
+            "key": "term",
+            "label": "該当する語句",
+            "inputMode": "text"
+          }
+        ]
+      },
+      "answer": {
+        "cells": {
+          "term": "過去勤務費用"
+        }
+      },
+      "explanation": "給付水準の改訂等に起因する債務の増減であり、数理計算上の差異とは区別する。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "CPA-WB1-19-7-S01",
+      "version": 1,
+      "title": "問題19-7｜判断1",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計の理論",
+      "tags": [
+        "退職給付会計",
+        "理論",
+        "数理計算上の差異の費用化",
+        "判断1"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-7",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 224,
+        "pdfPage": 238,
+        "bookPages": "224–225",
+        "pdfPages": "238–239",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-7",
+        "sourceTopic": "理論問題②",
+        "covered": "判断1：数理計算上の差異の費用化",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-19-7-S02",
+          "CPA-WB1-19-7-S03",
+          "CPA-WB1-19-7-S04",
+          "CPA-WB1-19-7-S05",
+          "CPA-WB1-19-7-S06"
+        ],
+        "change": "全6正誤判断を独自表現で再構成"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-7",
+      "sourceSubquestion": "判断1",
+      "groupOrder": 1,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／現行試験適用未照合",
+      "prompt": "数理計算上の差異を処理するとき、平均残存勤務期間を上限とする年数を設定して各期へ配分するのが原則だが、発生年度で一括処理する方法も選べる。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "○"
+      },
+      "explanation": "数理計算上の差異は平均残存勤務期間以内の一定期間で規則的に費用化するのが原則。発生年度で全額を費用処理する方法も認められる。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "CPA-WB1-19-7-S02",
+      "version": 1,
+      "title": "問題19-7｜判断2",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計の理論",
+      "tags": [
+        "退職給付会計",
+        "理論",
+        "過去勤務費用の配分方法",
+        "判断2"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-7",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 224,
+        "pdfPage": 238,
+        "bookPages": "224–225",
+        "pdfPages": "238–239",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-7",
+        "sourceTopic": "理論問題②",
+        "covered": "判断2：過去勤務費用の配分方法",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-19-7-S01",
+          "CPA-WB1-19-7-S03",
+          "CPA-WB1-19-7-S04",
+          "CPA-WB1-19-7-S05",
+          "CPA-WB1-19-7-S06"
+        ],
+        "change": "全6正誤判断を独自表現で再構成"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-7",
+      "sourceSubquestion": "判断2",
+      "groupOrder": 2,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／現行試験適用未照合",
+      "prompt": "過去勤務費用の未処理残高に一定率を掛けて毎期の費用化額を求めることはできず、必ず均等額で費用化する必要がある。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "定額法が原則だが、定率法による費用処理も認められる。平均残存勤務期間以内の一定年数で規則的に処理する点に注意する。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "CPA-WB1-19-7-S03",
+      "version": 1,
+      "title": "問題19-7｜判断3",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計の理論",
+      "tags": [
+        "退職給付会計",
+        "理論",
+        "利息費用の測定基礎",
+        "判断3"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-7",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 224,
+        "pdfPage": 238,
+        "bookPages": "224–225",
+        "pdfPages": "238–239",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-7",
+        "sourceTopic": "理論問題②",
+        "covered": "判断3：利息費用の測定基礎",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-19-7-S01",
+          "CPA-WB1-19-7-S02",
+          "CPA-WB1-19-7-S04",
+          "CPA-WB1-19-7-S05",
+          "CPA-WB1-19-7-S06"
+        ],
+        "change": "全6正誤判断を独自表現で再構成"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-7",
+      "sourceSubquestion": "判断3",
+      "groupOrder": 3,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／現行試験適用未照合",
+      "prompt": "退職給付債務の時の経過による増加額を計算する際は、当年度末に測定した債務残高に割引率を適用する。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "当期の利息費用は期首の退職給付債務×割引率で算定する。期末債務には当期の勤務費用や支払などの影響が既に含まれるため、基礎にしない。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "CPA-WB1-19-7-S04",
+      "version": 1,
+      "title": "問題19-7｜判断4",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計の理論",
+      "tags": [
+        "退職給付会計",
+        "理論",
+        "退職給付費用の表示",
+        "判断4"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-7",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 224,
+        "pdfPage": 238,
+        "bookPages": "224–225",
+        "pdfPages": "238–239",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-7",
+        "sourceTopic": "理論問題②",
+        "covered": "判断4：退職給付費用の表示",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-19-7-S01",
+          "CPA-WB1-19-7-S02",
+          "CPA-WB1-19-7-S03",
+          "CPA-WB1-19-7-S05",
+          "CPA-WB1-19-7-S06"
+        ],
+        "change": "全6正誤判断を独自表現で再構成"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-7",
+      "sourceSubquestion": "判断4",
+      "groupOrder": 4,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／現行試験適用未照合",
+      "prompt": "勤務費用と利息費用を営業費用（原則として売上原価または販売費及び一般管理費）とする一方で、年金資産の期待運用収益は営業外収益として別に表示する。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "×"
+      },
+      "explanation": "期待運用収益は退職給付費用を減らす構成要素であり、原則として退職給付費用の中で控除する。別個の営業外収益とはしない。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "CPA-WB1-19-7-S05",
+      "version": 1,
+      "title": "問題19-7｜判断5",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計の理論",
+      "tags": [
+        "退職給付会計",
+        "理論",
+        "勤務費用の測定",
+        "判断5"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-7",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 224,
+        "pdfPage": 238,
+        "bookPages": "224–225",
+        "pdfPages": "238–239",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-7",
+        "sourceTopic": "理論問題②",
+        "covered": "判断5：勤務費用の測定",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-19-7-S01",
+          "CPA-WB1-19-7-S02",
+          "CPA-WB1-19-7-S03",
+          "CPA-WB1-19-7-S04",
+          "CPA-WB1-19-7-S06"
+        ],
+        "change": "全6正誤判断を独自表現で再構成"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-7",
+      "sourceSubquestion": "判断5",
+      "groupOrder": 5,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／現行試験適用未照合",
+      "prompt": "当年度の勤務に帰属する将来の退職給付見込額を、対応する残存勤務期間と割引率により現在価値へ引き直した額が勤務費用となる。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "○"
+      },
+      "explanation": "勤務費用は当期の労働サービスで発生した退職給付の現在価値である。退職給付見込額全体や期首債務全体を当期費用にするわけではない。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "CPA-WB1-19-7-S06",
+      "version": 1,
+      "title": "問題19-7｜判断6",
+      "subject": "商業簿記・会計学",
+      "topic": "退職給付会計の理論",
+      "tags": [
+        "退職給付会計",
+        "理論",
+        "費用化の開始時期",
+        "判断6"
+      ],
+      "type": "choice",
+      "difficulty": 3,
+      "recommendedImportance": null,
+      "materialImportance": "A",
+      "origin": {
+        "kind": "workbook",
+        "materialId": "CPA-WORKBOOK-SHOKAI-I-2023",
+        "sourceId": "CPA-WORKBOOK-SHOKAI-I-2023-19-7",
+        "chapter": "第19章 退職給付会計",
+        "bookPage": 224,
+        "pdfPage": 238,
+        "bookPages": "224–225",
+        "pdfPages": "238–239",
+        "materialName": "CPA会計学院編著『いちばんわかる 日商簿記1級 商業簿記・会計学の問題集 第Ⅰ部』",
+        "part": "第Ⅰ部",
+        "exampleNumber": "問題19-7",
+        "sourceTopic": "理論問題②",
+        "covered": "判断6：費用化の開始時期",
+        "missing": "なし（親問題全設問の変換完了扱い。会計基準の現行適用は別途確認）",
+        "coverage": "完全変換（原設問・解答と照合）",
+        "relatedIds": [
+          "CPA-WB1-19-7-S01",
+          "CPA-WB1-19-7-S02",
+          "CPA-WB1-19-7-S03",
+          "CPA-WB1-19-7-S04",
+          "CPA-WB1-19-7-S05"
+        ],
+        "change": "全6正誤判断を独自表現で再構成"
+      },
+      "parentId": "CPA-WORKBOOK-SHOKAI-I-2023-19-7",
+      "sourceSubquestion": "判断6",
+      "groupOrder": 6,
+      "standardStatus": "教材基準／対象試験回適用未照合",
+      "verification": "教材本文・解答照合済／現行試験適用未照合",
+      "prompt": "数理計算上の差異を複数年度で費用化する場合、原則として差異が生じた年度に償却を始めるが、その翌年度を開始年度とすることも許容される。",
+      "form": {
+        "options": [
+          "○",
+          "×"
+        ]
+      },
+      "answer": {
+        "value": "○"
+      },
+      "explanation": "発生年度からの費用処理が原則だが、翌年度から費用処理を始める方法も認められる。問題の指定に従い、当期の費用化額と未認識額を区別する。",
+      "created": "2026-12-30",
+      "updated": "2026-12-30"
     }
   ],
   "archivePolicy": "Legacy items retained with archived=true; excluded from normal study."
