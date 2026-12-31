@@ -16,3 +16,30 @@ button,summary,select,input{touch-action:manipulation}input,select,textarea{font
 /* v0.64: wide desktop calculator rail, unchanged inline mobile layout */
 .answered-siblings{margin:12px 0;padding:10px;border:1px solid #cbd9e3;border-radius:10px}.answered-item{margin:8px 0;padding:8px;border-top:1px solid #e1eaf0;overflow-wrap:anywhere}.answered-item p{white-space:pre-wrap}
 @media(min-width:1100px){main:has(.question-panel){max-width:1160px;padding-right:350px;position:relative}.question-panel .calc{position:fixed;top:76px;right:max(18px,calc((100vw - 1160px)/2 + 18px));width:310px;max-height:calc(100dvh - 160px);overflow-y:auto;margin:0;background:#fff;z-index:4;box-shadow:0 3px 12px #183b5720}.question-panel .calc .actions{flex-wrap:wrap}.question-panel .calc .actions button{min-width:0}.question-panel .calc .calckeys button{min-height:40px;padding:8px 2px}}
+
+/* v0.65: structured calculation scratch, stacked on narrow screens */
+.workpad{border:1px solid #9abcb8;border-radius:12px;padding:10px;margin:12px 0;scroll-margin-top:70px;background:#f4faf8}
+.workpad>summary{color:#0b6c60}.wp-intro{font-size:13px;margin:4px 0 12px;color:#475e6e;line-height:1.6}
+.wp-group{border:1px solid #c7d9dd;background:#fff;border-radius:9px;padding:8px;margin:7px 0}
+.wp-group>summary{font-size:14px}
+.wp-parts{display:grid;gap:8px;min-width:0}
+.wp-part{min-width:0;border:1px solid #d0dde2;border-radius:7px;padding:7px}
+.wp-part h4{font-size:13px;margin:0 0 6px;color:#355769}
+.wp-box{grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border:1px solid #9cb0bd;border-radius:7px;overflow:hidden}
+.wp-box .wp-part{border:0;border-radius:0;padding:7px}
+.wp-box .wp-part:nth-child(2){border-left:2px solid #9cb0bd}
+.wp-box .wp-part:nth-child(3){grid-column:1/-1;border-top:2px solid #9cb0bd;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.wp-box .wp-part:nth-child(3) h4{grid-column:1/-1}
+.wp-field{min-width:0;margin:4px 0 8px}
+.wp-field label{display:block;font-size:12px;font-weight:600;line-height:1.4;overflow-wrap:anywhere;margin-bottom:3px}
+.wp-entry{display:flex;gap:3px;align-items:center;min-width:0}
+.wp-entry input{min-width:0;margin:0;text-align:right;padding:6px;font-variant-numeric:tabular-nums}
+.wp-sign{flex:0 0 33px;border:1px solid #cbd9e3;border-radius:8px;min-height:44px;background:#e5eff5;color:#17415d;padding:0}
+.wp-timeline .wp-part{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.wp-timeline .wp-part h4{grid-column:1/-1}
+.wp-fields .wp-part{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.wp-fields .wp-part h4{grid-column:1/-1}
+.wp-footer{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap;margin-top:10px}
+#wpSaved{font-size:12px;color:#475e6e}
+@media(max-width:450px){.wp-timeline .wp-part{grid-template-columns:repeat(2,minmax(0,1fr))}.wp-timeline .wp-part .wp-field:last-child:nth-child(4){grid-column:1/-1}.wp-field label{min-height:2.8em}.wp-box .wp-part .wp-field label{min-height:2.8em}}
+@media(prefers-color-scheme:dark){.workpad{background:#17362f;border-color:#416c63}.workpad>summary{color:#90dfc8}.wp-intro,#wpSaved,.wp-part h4{color:#adc0cd}.wp-group,.wp-part{background:#1b2c3b;border-color:#456075}.wp-box,.wp-box .wp-part:nth-child(2),.wp-box .wp-part:nth-child(3){border-color:#6e8998}.wp-sign{background:#30495c;color:white;border-color:#456075}}
